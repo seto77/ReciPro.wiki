@@ -3,9 +3,9 @@ The software “ReciPro” supports many crystallographic calculations, simulati
 Main features of ReciPro
 
 * ReciPro provides many crystallographic calculations for 530 (Hall symbol) space groups
-* * General conditions (or extinction rules), Wyckoff positions, multiplicities.  
-* * Geometrical calculation of periodicity and/or angle between planes and/or axes 
-* * Generation of equivalent atomic positions
+** General conditions (or extinction rules), Wyckoff positions, multiplicities.  
+** Geometrical calculation of periodicity and/or angle between planes and/or axes 
+** Generation of equivalent atomic positions
 ReciPro includes many atomic properties
 Characteristic X-ray wavelength/energy
 Atomic scattering factor for X-ray, electron and neutron
