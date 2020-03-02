@@ -37,6 +37,6 @@ The software “ReciPro” makes crystallographic calculations, simulation of/in
 ![](https://github.com/seto77/ReciPro/blob/master/Screenshots/DiffractionSimulator1.png?raw=true)
 ![](https://github.com/seto77/ReciPro/blob/master/Screenshots/DiffractionSimulator2.png?raw=true)
 ![](https://github.com/seto77/ReciPro/blob/master/Screenshots/StructureViewer1.png?raw=true)
-![](https://github.com/seto77/ReciPro/blob/master/Screenshots/StructureViewer1.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/StructureViewer2.png?raw=true)
 ![](https://github.com/seto77/ReciPro/blob/master/Screenshots/Stereonet.png?raw=true)
-![](https://github.com/seto77/ReciPro/blob/master/Screenshots/ScatteringFactors.png.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/ScatteringFactors.png?raw=true)
