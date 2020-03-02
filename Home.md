@@ -1,6 +1,6 @@
 The software “ReciPro” makes crystallographic calculations, simulation of/indexing diffraction pattern, and so on.
 
-Main features of ReciPro
+# Main features of ReciPro
 
 * ReciPro provides many crystallographic calculations for 530 (Hall symbol) space groups
   * General conditions (or extinction rules), Wyckoff positions, multiplicities.  
@@ -32,4 +32,11 @@ Main features of ReciPro
   * Import from CIF, AMC format files
   * Import from COD and AMCSD database through CSManager
 
-![Structure viewer](https://github.com/seto77/ReciPro/blob/master/Screenshots/DiffractionSimulator1.png?raw=true)
+# Screenshots
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/Main.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/DiffractionSimulator1.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/DiffractionSimulator2.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/StructureViewer1.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/StructureViewer1.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/Stereonet.png?raw=true)
+![](https://github.com/seto77/ReciPro/blob/master/Screenshots/ScatteringFactors.png.png?raw=true)
