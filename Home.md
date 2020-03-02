@@ -32,4 +32,4 @@ Main features of ReciPro
   * Import from CIF, AMC format files
   * Import from COD and AMCSD database through CSManager
 
-![Structure viewer](http://pmsl.planet.sci.kobe-u.ac.jp/~seto/wp-content/uploads/2019/01/StructureViewer1-232x300.png)
+![Structure viewer](https://github.com/seto77/ReciPro/blob/master/Screenshots/DiffractionSimulator1.png?raw=true)
