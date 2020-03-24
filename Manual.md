@@ -1,13 +1,8 @@
-# ReciPro Manual
-
-## Overview
+# Overview
 ReciPro is a free software for those who make a crystallographic investigation with electron microscopes. This software performs various geometrical and crystallographical calculations based on the crystal structures. Some of features of this software are drawing of
-
-　　　 Crystal structure (Bonds, polyhedrons, or crystal faces also can be drawn).
-
-　　　 Crystal orientation by a stereo projection.
-
-　　　 Diffraction patterns.
+* Crystal structure (Bonds, polyhedrons, or crystal faces also can be drawn).
+* Crystal orientation by a stereo projection.
+* Diffraction patterns.
 
 ReciPro has a space group database, and in addition to the 230 space groups contained in the International Tables for Crystallography Volume A, 530 space-group symmetrical element, Wicoff position, and extinction rule which are took account of axis transformation, are available. Atomic information such as valence, radius and scattering amplitude are also contained.
 
@@ -27,63 +22,39 @@ In this software multithreaded calculations are frequently used. Therefore, it w
 Cooperative software
 If you use ‛CS Manager‘, another database which contains more than 30 thousands of crystal structures will be available.
 
- 
-
-Main Window
-
-
-File Menu
-File
-
-
+# Main Window
+## File Menu
+### File
 For reading and exporting files.
-
-Read Crystal List (as new list)
+### Read Crystal List (as new list)
 Click this to read a new crystal list (xml file). The list will be read after present data list has been cleared.
-
-Read Crystal List (and add to the present data)
+### Read Crystal List (and add to the present data)
 Click this to read a new crystal list (xml file). The new list will be added to the end of present data list.
-
-Save Crystal Data
+### Save Crystal Data
 Click this to save the crystal list (xml file).
-
-　Export selected crystal to CIF format
+### Export selected crystal to CIF format
 Click this to export a selected crystal to CIF format.
-
-Clear Crystal List
+### Clear Crystal List
 Click this to clear the crystal list.
-
-Exit
+### Exit
 Click this to finish this program.
 
-Option
-
-
-ToolTip
+## Option
+### ToolTip
 　　　 Check this option to display tool tips (explanations or hints) on buttons and text boxes.
-
-Reset registry
-　　　 Check this option to reset the registry after restarted the program.
-
-Help
-
-
-About Me
+### Reset registry
+Check this option to reset the registry after restarted the program.
+### Help
+### About Me
 Click this to check the authority or version information.
-
-Program Updates
+### Program Updates
 Click this to update the ReciPro to the latest version.
-
-Hint
+### Hint
 Click this to display tips for using this program or development information.
-
-Help (Web)
+### Help (Web)
 Click this to display the online help page (what you currently viewing).
 
- 
-
-Tool Menu
-
+## Tool Menu
 
 ReciPro has 4 main features, and its’ control window will be open by clicking the icons. The rotation of the crystal is synchronized among the windows. If you change the crystal rotation on a window, the change will be reflected to the crystal information in all other windows.
 
