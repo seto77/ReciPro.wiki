@@ -1,6 +1,6 @@
 Welcome to the ReciPro wiki!
 
-The wiki provide usages and fundamental mathematical principle of ReciPro.
+The wiki provide usages and fundamental mathematical principles of ReciPro.
 
 Please access the following links.
 
