@@ -25,7 +25,7 @@ If you use ‛CS Manager‘, another database which contains more than 30 thousa
 # Main Window
 ## File Menu
 
-<img src="../blob/master/Screenshots/MenuFile.png">
+[](../blob/master/Screenshots/MenuFile.png)
 
 ### File
 For reading and exporting files.
