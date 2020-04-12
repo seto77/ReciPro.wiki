@@ -1,8 +1,10 @@
 ReciPro is a free software with the MIT licence, which provide various crystallographic calculations. 
 
 Now, the author plan to make a manual of Japanese version first and then an English version.
+Japanese version:
 https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(ja).pdf
-
+English version:
+https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(en).pdf
 
 ## Brief introduction
 1. Install and run ReciPro
