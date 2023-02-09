@@ -20,29 +20,3 @@ ReciPro is a free software with the MIT licence, which provide various crystallo
 4. Rotate crystal.
 * Crystal orientation can be rotated by mouse operation.
 * Specific zone axes/crystal planes can be set by the input of uvw/hkl indices. 
-
-## Built-in theories and physical constants 
-* Space groups
-  * Space group database is built-in, that cover not only standard 230 symbols in "International Tables for Crystallography Vol. A", but also extended 530 symbols with Hall notation. 
-  * For the all space groups, ReciPro can provide information about Wykcoff positions and extinction rules.
-
-* Atomic information. 
-  * ReciPro contains coefficients for analytical approximation to the elastic atomic scattering factors of electron and X-ray. The coefficients are taken from  "International Tables for Crystallography Vol. C". 
-  * Neutron scattering lengths are also available, which are taken from NIST homepage (https://www.nist.gov/ncnr/neutron-scattering-lengths-list).
-
-* Diffraction theory
-  * ReciPro simulates a diffraction pattern for monochrome electron beam, X-ray and neutron beam. 
-  * For electron diffraction, a dynamic theory using the Bethe method is supported.
-
-## Basic Functions
-### Structure Viewer
-Use this function to draw a 3-dimentional structure of crystals. Crystal planes, unit cells, or coordination polyhedra are also can be drawn. Details are given in the section on Structure Viewer.
-
-### Stereo Net
-Use this function to plot the direction of crystal plane or axis on the stereographic net. Details are given in the section on Stereo Net.
-
-### Diffraction
-Click the Single Crystal Diffraction (D) icon or the Powder Diffraction (P) icon to draw electron diffraction spot pattern and Kikuchi line pattern. Details are given in the section on Single crystal Diffraction and Powder Diffraction.
-
-### TEM ID
-Use this function to index the electron diffraction patterns which you took by a TEM. Details are given in the section on 
