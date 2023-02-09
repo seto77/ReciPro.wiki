@@ -6,20 +6,20 @@ ReciPro is a free software with the MIT licence, which provide various crystallo
 ## Brief introduction
 1. Install and run ReciPro
 * Access https://github.com/seto77/ReciPro/releases/latest, download ReciProSetup.msi, and execute it.
-* ReciPro runs only on 32/64bit Windows system with .Net Framework 4.8 (or higher). For comfortable use, 8GB (or more) memory and 4 (or more) cores CPU would be required. 
+* ReciPro runs only on 32/64bit Windows systems with .Net Desktop Runtimme 7.0 (or higher). For comfortable use, 8GB (or more) memory and 4 (or more) cores CPU would be required. 
 2. Select a crystal.
 * ReciPro automatically read a crystal database at the startup. 
 * The database contains initially ~80 crystals after installation. If you modify the database, it is automatically saved when closing.
-* You can import a crystal from the CIF file, or thorough the software "CSManager".
+* You can import a crystal from the CIF file, or through the software "CSManager".
 3. Call functions e.g.,
 * "Symmetry information" provides information of a space group.
 * "Scattering factor" provides a sorted list of crystal planes and their scattering factors.
-* "Structure Viewer" draws the three dimensional structure.
-* "Stereonet" draws the directions of zone axes / crystal planes on stereonet.
+* "Structure Viewer" draws the three-dimensional structure.
+* "Stereonet" draws the directions of zone axes/crystal planes on stereonet.
 * "Crystal Diffraction" simulates the diffraction pattern.
 4. Rotate crystal.
 * Crystal orientation can be rotated by mouse operation.
-* Specific zone axes / crystal planes can be set by input of uvw / hkl indices. 
+* Specific zone axes/crystal planes can be set by the input of uvw/hkl indices. 
 
 ## Built-in theories and physical constants 
 * Space groups
