@@ -1,6 +1,8 @@
 ## Brief introduction
 ReciPro is a free software with the MIT licence, which provide various crystallographic calculations. 
 
+[Various simulations being performed in real time (sample: SrTiO3)](https://user-images.githubusercontent.com/44538886/123412384-7e20a980-d5ec-11eb-86fd-921c37ce460c.mp4)
+
 ## Manual
 * Japanese version: https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(ja).pdf
 * English version: https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(en).pdf
