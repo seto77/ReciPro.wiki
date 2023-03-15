@@ -10,7 +10,7 @@ ReciPro is a free software with the MIT licence, which provide various crystallo
 ## How to use ReciPro
 1. Install and run ReciPro
 * Access https://github.com/seto77/ReciPro/releases/latest, download ReciProSetup.msi, and execute it.
-* ReciPro runs only on 64bit Windows systems with [.Net Desktop Runtimme 7.0] (https://dotnet.microsoft.com/download/dotnet/7.0) (NOT .Net Runtimme 7.0). For comfortable use, 8GB (or more) memory and 4 (or more) cores CPU would be required. 
+* ReciPro runs only on 64bit Windows systems with [.Net Desktop Runtimme 7.0](https://dotnet.microsoft.com/download/dotnet/7.0) (NOT .Net Runtimme 7.0). For comfortable use, 8GB (or more) memory and 4 (or more) cores CPU would be required. 
 2. Select a crystal.
 * ReciPro automatically read a crystal database at the startup. 
 * The database contains initially ~80 crystals after installation. If you modify the database, it is automatically saved when closing.
