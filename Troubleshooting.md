@@ -10,7 +10,7 @@ Before launching ReciPro, try to clear all registries in "\HKEY_CURRENT_USER\Sof
 
 ### Issue with OpenGL compatibility
 Try to launch ReciPro with the CTRL key held down. By this operation, ReciPro will be launched with OpenGL disabled.
-(To enable OpenGL again, uncheck "Disable OpenGL" in "Option" menu and restart.)
+  (To enable OpenGL again, uncheck "Disable OpenGL" in "Option" menu and restart.)
 
 ### Issue with loading the initial crystal list
 1. Uninstall ReciPro
