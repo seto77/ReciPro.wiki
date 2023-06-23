@@ -15,12 +15,12 @@ In this case, there are the following possible causes.
 
 
 ### Issue with loading the initial crystal list
-1. Uninstall ReciPro
-2. If the following folders exist, please delete them:
-   * C:\Users\###\AppData\Local\Crystallography Software\ReciPro
-   * C:\Users\###\AppData\Roaming\ReciPro\ReciPro
-(### should be replaced by your username)
-3. Re-install ReciPro
+    1. Uninstall ReciPro
+    2. If the following folders exist, please delete them:
+    * C:\Users\###\AppData\Local\Crystallography Software\ReciPro
+    * C:\Users\###\AppData\Roaming\ReciPro\ReciPro
+    (### should be replaced by your username)
+    3. Re-install ReciPro
 
 ***
 
