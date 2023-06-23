@@ -1,5 +1,7 @@
-## It doesn't start at all. ("Now Loading..." window does not appear)
+## ReciPro installation is complete but doesn't start at all (the "Now Loading..." window does not appear). 
 Install (or re-install) .Net Desktop Runtime 7.0. 
 
 
-## "Now Loading..." window appears, but it stops in the middle of the process.
+## The "Now Loading..." window appears, but it stops in the middle of the process.
+In this case, there are several possible causes.
+1. Registry problem
