@@ -18,4 +18,9 @@ Try to launch ReciPro with the CTRL key held down. By this operation, ReciPro wi
 (### should be replaced by your username)
 3. Re-install ReciPro
 
+***
+
+## The main screen appears, but there is a problem with the crystal list
+Try "File" => "Reset to initial crystal list"
+
 
