@@ -7,8 +7,11 @@ Install (or re-install) [.Net Desktop Runtime 7.0](https://dotnet.microsoft.com/
 In this case, there are the following possible causes.
 ### Issue with loading the registry
 Before launching ReciPro, try to clear all registries in "\HKEY_CURRENT_USER\Software\Crystallography\ReciPro"
+
 ### Issue with OpenGL compatibility
 Try to launch ReciPro with the CTRL key held down. By this operation, ReciPro will be launched with OpenGL disabled.
+(To enable OpenGL again, uncheck "Disable OpenGL" in "Option" menu and restart.)
+
 ### Issue with loading the initial crystal list
 1. Uninstall ReciPro
 2. If the following folders exist, please delete them:
