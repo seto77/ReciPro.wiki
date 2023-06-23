@@ -1,5 +1,6 @@
 ## ReciPro installation is complete but doesn't start at all (the "Now Loading..." window does not appear). 
-Install (or re-install) .Net Desktop Runtime 7.0. 
+Install (or re-install) [.Net Desktop Runtime 7.0](https://dotnet.microsoft.com/download/dotnet/7.0).
+Manual 
 
 ***
 
