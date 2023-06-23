@@ -15,12 +15,12 @@
 :: (Note: I have verified that the OpenGL rendering works properly with Intel UHD series and NVIDIA GeForce series.)
 
 === Issue with loading the initial crystal list ===
-:: #. Uninstall ReciPro
-:: #. If the following folders exist, please delete them:
+:: # Uninstall ReciPro
+:: # If the following folders exist, please delete them:
 :: * C:\Users\###\AppData\Local\Crystallography Software\ReciPro
 :: * C:\Users\###\AppData\Roaming\ReciPro\ReciPro
 :: (### should be replaced by your username)
-:: #. Re-install ReciPro
+:: # Re-install ReciPro
 
 ----
 
