@@ -17,8 +17,8 @@ Try to launch ReciPro with the CTRL key held down. By this operation, ReciPro wi
 ### Issue with loading the initial crystal list
 1. Uninstall ReciPro
 2. If the following folders exist, please delete them:
- * C:\Users\###\AppData\Local\Crystallography Software\ReciPro
- * C:\Users\###\AppData\Roaming\ReciPro\ReciPro
+  * C:\Users\###\AppData\Local\Crystallography Software\ReciPro
+  * C:\Users\###\AppData\Roaming\ReciPro\ReciPro
 (### should be replaced by your username)
 3. Re-install ReciPro
 
