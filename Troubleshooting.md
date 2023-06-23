@@ -12,7 +12,7 @@
 ### Issue with OpenGL compatibility
     Try to launch ReciPro with the CTRL key held down. By this operation, it will be launched with OpenGL disabled.  
     To enable OpenGL again, uncheck "Disable OpenGL" in "Option" menu and restart.
-    (Note: I have verified that the OpenGL rendering works properly only with Intel UHD series and NVIDIA GeForce series.)
+    (Note: I have verified that the OpenGL rendering works properly with Intel UHD series and NVIDIA GeForce series.)
 
 ### Issue with loading the initial crystal list
     1. Uninstall ReciPro
