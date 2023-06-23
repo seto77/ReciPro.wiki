@@ -1,4 +1,5 @@
 ## ReciPro installation is complete but doesn't start at all (the "Now Loading..." window does not appear). 
+
     Install (or re-install) [.Net Desktop Runtime 7.0](https://dotnet.microsoft.com/download/dotnet/7.0).
 
 ***
@@ -10,7 +11,8 @@ In this case, there are the following possible causes.
 
 ### Issue with OpenGL compatibility
     Try to launch ReciPro with the CTRL key held down. By this operation, it will be launched with OpenGL disabled.  
-    (To enable OpenGL again, uncheck "Disable OpenGL" in "Option" menu and restart.)
+    To enable OpenGL again, uncheck "Disable OpenGL" in "Option" menu and restart.
+    
 
 
 ### Issue with loading the initial crystal list
