@@ -1,5 +1,5 @@
 == ReciPro installation is complete but doesn't start at all (the "Now Loading..." window does not appear) ==
-: Install (or re-install) .Net Desktop Runtime 7.0. (https://dotnet.microsoft.com/download/dotnet/7.0).
+: Install (or re-install) .Net Desktop Runtime 8.0. (https://dotnet.microsoft.com/download/dotnet/8.0).
 
 ----
 
@@ -10,8 +10,8 @@
 :: Before launching ReciPro, try to clear all registries in "\HKEY_CURRENT_USER\Software\Crystallography\ReciPro"
 
 === Issue with OpenGL compatibility ===
-:: Try to launch ReciPro with the CTRL key held down. By this operation, it will be launched with OpenGL disabled.  
-:: To enable OpenGL again, uncheck "Disable OpenGL" in "Option" menu and restart.
+:: Try to launch ReciPro with the CTRL key held down. With this operation, it will be launched with OpenGL disabled.  
+:: To enable OpenGL again, uncheck "Disable OpenGL" in the "Option" menu and restart.
 :: (Note: I have verified that the OpenGL rendering works properly with Intel UHD series and NVIDIA GeForce series.)
 
 === Issue with loading the initial crystal list ===
