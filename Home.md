@@ -1,7 +1,3 @@
-```math
-\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
-```
-
 ## Brief introduction
 * ReciPro is MIT-licensed free software that provides a variety of crystallographic calculations and electron microscopy simulations.
 * ReciPro has been downloaded more than 10,000 times in total since its release on github (Mar 2020) and is used by many crystallographers and electron microscopists.
