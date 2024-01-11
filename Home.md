@@ -1,8 +1,4 @@
-\(r^2\)
-
-\[r^2\]
-
-$ r^2 $
+This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
 ## Brief introduction
 * ReciPro is MIT-licensed free software that provides a variety of crystallographic calculations and electron microscopy simulations.
