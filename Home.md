@@ -8,7 +8,7 @@
 * Japanese version: https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(ja).pdf
 * English version: https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(en).pdf
 
-## How to use ReciPro
+## Very brief tutorial
 1. Install and run ReciPro
 * Access https://github.com/seto77/ReciPro/releases/latest, download ReciProSetup.msi, and execute it.
 * ReciPro runs only on 64bit Windows systems with [.Net Desktop Runtimme 9.0](https://dotnet.microsoft.com/download/dotnet/9.0) (NOT .Net Runtimme 9.0). For comfortable use, 8GB (or more) memory and 4 (or more) cores CPU would be required. 
