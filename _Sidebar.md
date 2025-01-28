@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Main window]]
-* [[011. Crystal database]]
+* [[01. Crystal database]]
 * [[07. Diffraction simulator]]
   * [[071. SAED simulation]]
   * [[072. X-ray diffraction]]
