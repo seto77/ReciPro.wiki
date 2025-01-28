@@ -6,7 +6,7 @@
 * [[6. Stereonet]]
 * [[7. Diffraction simulator]]
   * [[7.1. SAED simulation]]
-  * [[7.2. X-ray diffraction]]
+  * [[7.2. X ray diffraction]]
   * [[7.3. PED Simulation]]
   * [[7.4: CBED simulation]]
 * [[8. HRTEM/STEM simulator]]
