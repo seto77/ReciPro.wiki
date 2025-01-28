@@ -1,5 +1,5 @@
 == ReciPro installation is complete but doesn't start at all (the "Now Loading..." window does not appear) ==
-: Install (or re-install) .Net Desktop Runtime 8.0. (https://dotnet.microsoft.com/download/dotnet/8.0).
+: Install (or re-install) .Net Desktop Runtime 9.0. (https://dotnet.microsoft.com/download/dotnet/9.0).
 
 ----
 
