@@ -15,6 +15,6 @@
   * [[8.3. Potential simulation]]
 * [[10. Indexing SAED pattern: Spot ID v2]]
 * [[20. Macro]]
-  * [[Built‐in functions]]
-  * [[Examples]]
+  * [[20.1. Built‐in functions]]
+  * [[20.2. Examples]]
 * [[Troubleshooting]]
