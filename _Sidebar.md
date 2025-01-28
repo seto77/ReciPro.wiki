@@ -1,6 +1,8 @@
 * [[Home]]
 * [[Main window]]
 * [[01. Crystal database]]
+* [[05. Structure viewer]]
+* [[06. Stereonet]]
 * [[07. Diffraction simulator]]
   * [[071. SAED simulation]]
   * [[072. X-ray diffraction]]
