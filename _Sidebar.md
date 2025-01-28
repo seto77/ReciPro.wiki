@@ -13,4 +13,5 @@
   * [[8.2. STEM simulation]]
   * [[8.3. Potential simulation]]
 * [[10. Indexing SAED pattern: Spot ID v2]]
-* [[11. Macro]]
+* [[20. Macro]]
+* [[20. Troubleshoothing]]
