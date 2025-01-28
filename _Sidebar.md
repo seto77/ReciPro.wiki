@@ -1,6 +1,6 @@
 * [[Home]]
 * [[0. Main window]]
-  *[[0.1. Crystal orientation control]]
+  * [[0.1. Crystal orientation control]]
 * [[1. Crystal database]]
 * [[5. Structure viewer]]
 * [[6. Stereonet]]
