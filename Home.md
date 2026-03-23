@@ -4,24 +4,37 @@
 
 [Various simulations being performed in real time (sample: SrTiO3)](https://user-images.githubusercontent.com/44538886/123412384-7e20a980-d5ec-11eb-86fd-921c37ce460c.mp4)
 
-## Manual
-* Japanese version: https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(ja).pdf
-* English version: https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(en).pdf
+## Features
+* **Full GUI** — All operations are performed through a graphical interface. Most file I/O supports drag & drop.
+* **Crystal list** — Handle multiple crystals at once; no need to open separate windows for each crystal.
+* **Space group database** — Built-in database covering 230 space groups from International Tables Volume A, plus 530 Hall symbols, with symmetry elements, Wyckoff positions, and extinction rules.
+* **Atomic information** — Scattering factors (X-ray, electron, neutron), characteristic X-ray energies, isotope ratios, etc. for elements H (1) - Cf (98).
+* **Flexible crystal rotation** — Set orientation by zone-axis/crystal-plane indices or by mouse drag. Rotation state is synchronised across all simulation windows.
+* **Diffraction simulation** — Kinematical and dynamical (Bloch wave) electron diffraction, X-ray diffraction, precession electron diffraction (PED), and convergent-beam electron diffraction (CBED).
+* **HRTEM / STEM simulation** — High-resolution TEM image simulation with partial-coherence models; STEM with thermal diffuse scattering.
+* **Spot indexing** — Automatic detection, fitting, and indexing of diffraction spots from experimental images.
+* **Macro** — Python-syntax macro for automating operations (see [[20. Macro]]).
 
-## Very brief tutorial
-1. Install and run ReciPro
-* Access https://github.com/seto77/ReciPro/releases/latest, download ReciProSetup.msi, and execute it.
-* ReciPro runs only on 64bit Windows systems with [.Net Desktop Runtimme 9.0](https://dotnet.microsoft.com/download/dotnet/9.0) (NOT .Net Runtimme 9.0). For comfortable use, 8GB (or more) memory and 4 (or more) cores CPU would be required. 
-2. Select a crystal.
-* ReciPro automatically reads a crystal database at the startup. 
-* The database contains initially ~80 crystals after installation. If you modify the database, it is automatically saved when closing.
-* You can import a crystal from the CIF file, or through the software "CSManager".
-3. Call functions e.g.,
-* "Symmetry information" provides information of space groups.
-* "Scattering factor" provides a sorted list of crystal planes and their scattering factors.
-* "Structure Viewer" draws the three-dimensional structure.
-* "Stereonet" draws the directions of zone axes/crystal planes on stereonet.
-* "Crystal Diffraction" simulates the diffraction pattern.
-4. Rotate crystal.
-* Crystal orientation can be rotated by mouse operation.
-* Specific zone axes/crystal planes can be set by the input of uvw/hkl indices. 
+## System requirements
+| Item | Minimum | Recommended |
+|------|---------|-------------|
+| OS | Windows with [.NET Desktop Runtime 9.0](https://dotnet.microsoft.com/download/dotnet/9.0) | Windows 11 |
+| GPU | OpenGL 1.3 | External GPU with OpenGL 1.5 |
+| Memory | - | 16 GB or more |
+| CPU | - | 8+ cores (for dynamical calculations) |
+
+## Manual
+* **English (PDF):** https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(en).pdf
+* **Japanese (PDF):** https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/ReciProManual(ja).pdf
+
+## Quick start
+1. Download and install from [Releases](https://github.com/seto77/ReciPro/releases/latest).
+2. Select a crystal from the built-in list (~80 crystals). You can also import CIF files or use [CSManager](https://github.com/seto77/CSManager).
+3. Call functions from the right-hand panel: Structure Viewer, Stereonet, Crystal Diffraction, HRTEM simulation, etc.
+4. Rotate the crystal by mouse drag or by entering zone-axis/plane indices.
+
+## Reference
+> Y. Seto, "ReciPro: free and open-source multipurpose crystallographic software integrating a crystal operation interface and diffraction simulators," *J. Appl. Cryst.* **55**, 397-410 (2022). https://doi.org/10.1107/S1600576722000139
+
+## License
+ReciPro is distributed under the [MIT License](https://github.com/seto77/ReciPro/blob/master/LICENSE.md).
