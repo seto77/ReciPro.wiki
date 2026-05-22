@@ -7,18 +7,20 @@
 ## Features
 * **Full GUI** — All operations are performed through a graphical interface. Most file I/O supports drag & drop.
 * **Crystal list** — Handle multiple crystals at once; no need to open separate windows for each crystal.
-* **Space group database** — Built-in database covering 230 space groups from International Tables Volume A, plus 530 Hall symbols, with symmetry elements, Wyckoff positions, and extinction rules.
+* **Space group database** — Built-in database covering 230 space groups from International Tables Volume A, plus 530 Hall symbols, with symmetry elements, Wyckoff positions, and extinction rules. Symmetry elements and general positions can be drawn as *International Tables* Vol. A-style schematic diagrams (see [[11. Symmetry information]]).
 * **Atomic information** — Scattering factors (X-ray, electron, neutron), characteristic X-ray energies, isotope ratios, etc. for elements H (1) - Cf (98).
-* **Flexible crystal rotation** — Set orientation by zone-axis/crystal-plane indices or by mouse drag. Rotation state is synchronised across all simulation windows.
-* **Diffraction simulation** — Kinematical and dynamical (Bloch wave) electron diffraction, X-ray diffraction, precession electron diffraction (PED), and convergent-beam electron diffraction (CBED).
+* **Flexible crystal rotation** — Set orientation by zone-axis/crystal-plane indices or by mouse drag. Miller–Bravais (4-index *hkil*) notation is supported for trigonal/hexagonal systems. Rotation state is synchronised across all simulation windows.
+* **Diffraction simulation** — Kinematical and dynamical (Bloch wave) electron diffraction, X-ray diffraction (including precession and back-Laue cameras), precession electron diffraction (PED), and convergent-beam electron diffraction (CBED). A TEM-holder simulation links the diffraction pattern to holder tilt angles.
 * **HRTEM / STEM simulation** — High-resolution TEM image simulation with partial-coherence models; STEM with thermal diffuse scattering.
-* **Spot indexing** — Automatic detection, fitting, and indexing of diffraction spots from experimental images.
+* **EBSD & electron trajectory** — EBSD pattern simulation and Monte-Carlo electron-trajectory simulation (see [[13. Electron trajectory]]).
+* **Spot indexing** — Automatic detection, fitting, and indexing of diffraction spots from experimental images (Spot ID v1/v2).
 * **Macro** — Python-syntax macro for automating operations (see [[20. Macro]]).
+* **Light / dark theme** — The interface follows a selectable light or dark colour mode.
 
 ## System requirements
 | Item | Minimum | Recommended |
 |------|---------|-------------|
-| OS | Windows with [.NET Desktop Runtime 9.0](https://dotnet.microsoft.com/download/dotnet/9.0) | Windows 11 |
+| OS | Windows with [.NET Desktop Runtime 10.0](https://dotnet.microsoft.com/download/dotnet/10.0) (Windows on ARM64 supported) | Windows 11 |
 | GPU | OpenGL 1.3 | External GPU with OpenGL 1.5 |
 | Memory | - | 16 GB or more |
 | CPU | - | 8+ cores (for dynamical calculations) |
