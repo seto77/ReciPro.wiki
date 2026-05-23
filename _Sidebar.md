@@ -1,64 +1,64 @@
 **English**
-* [[Home]]
-* [[0. Main window]]
-  * [[0.1. Crystal orientation control]]
-* [[1. Crystal database]]
-* [[3. Rotation Geometry]]
-* [[5. Structure viewer]]
-* [[6. Stereonet]]
-* [[7. Diffraction simulator]]
-  * [[7.1. SAED simulation]]
-  * [[7.2. X ray diffraction]]
-  * [[7.3. PED Simulation]]
-  * [[7.4 CBED simulation]]
-* [[8. HRTEM/STEM simulator]]
-  * [[8.1. HRTEM simulation]]
-  * [[8.2. STEM simulation]]
-  * [[8.3. Potential simulation]]
-* [[9. TEM ID]]
-* [[10. Spot ID]]
-  * [[10.1 Spot ID v2]]
-* [[11. Symmetry information]]
-* [[12. Scattering factor]]
-* [[13. Electron trajectory]]
-* [[14. EBSD simulation]]
-* [[20. Macro]]
-  * [[20.1. Built-in functions]]
-  * [[20.2. Examples]]
+* [Home](https://github.com/seto77/ReciPro/wiki/en/Home)
+* [0. Main window](https://github.com/seto77/ReciPro/wiki/en/0.-Main-window)
+  * [0.1. Crystal orientation control](https://github.com/seto77/ReciPro/wiki/en/0.1.-Crystal-orientation-control)
+* [1. Crystal database](https://github.com/seto77/ReciPro/wiki/en/1.-Crystal-database)
+* [3. Rotation Geometry](https://github.com/seto77/ReciPro/wiki/en/3.-Rotation-Geometry)
+* [5. Structure viewer](https://github.com/seto77/ReciPro/wiki/en/5.-Structure-viewer)
+* [6. Stereonet](https://github.com/seto77/ReciPro/wiki/en/6.-Stereonet)
+* [7. Diffraction simulator](https://github.com/seto77/ReciPro/wiki/en/7.-Diffraction-simulator)
+  * [7.1. SAED simulation](https://github.com/seto77/ReciPro/wiki/en/7.1.-SAED-simulation)
+  * [7.2. X ray diffraction](https://github.com/seto77/ReciPro/wiki/en/7.2.-X-ray-diffraction)
+  * [7.3. PED Simulation](https://github.com/seto77/ReciPro/wiki/en/7.3.-PED-Simulation)
+  * [7.4 CBED simulation](https://github.com/seto77/ReciPro/wiki/en/7.4-CBED-simulation)
+* [8. HRTEM/STEM simulator](https://github.com/seto77/ReciPro/wiki/en/8.-HRTEM-STEM-simulator)
+  * [8.1. HRTEM simulation](https://github.com/seto77/ReciPro/wiki/en/8.1.-HRTEM-simulation)
+  * [8.2. STEM simulation](https://github.com/seto77/ReciPro/wiki/en/8.2.-STEM-simulation)
+  * [8.3. Potential simulation](https://github.com/seto77/ReciPro/wiki/en/8.3.-Potential-simulation)
+* [9. TEM ID](https://github.com/seto77/ReciPro/wiki/en/9.-TEM-ID)
+* [10. Spot ID](https://github.com/seto77/ReciPro/wiki/en/10.-Spot-ID)
+  * [10.1 Spot ID v2](https://github.com/seto77/ReciPro/wiki/en/10.1-Spot-ID-v2)
+* [11. Symmetry information](https://github.com/seto77/ReciPro/wiki/en/11.-Symmetry-information)
+* [12. Scattering factor](https://github.com/seto77/ReciPro/wiki/en/12.-Scattering-factor)
+* [13. Electron trajectory](https://github.com/seto77/ReciPro/wiki/en/13.-Electron-trajectory)
+* [14. EBSD simulation](https://github.com/seto77/ReciPro/wiki/en/14.-EBSD-simulation)
+* [20. Macro](https://github.com/seto77/ReciPro/wiki/en/20.-Macro)
+  * [20.1. Built-in functions](https://github.com/seto77/ReciPro/wiki/en/20.1.-Built-in-functions)
+  * [20.2. Examples](https://github.com/seto77/ReciPro/wiki/en/20.2.-Examples)
 * Appendix
-  * [[Appendix A1. Coordinate System]]
-  * [[Appendix A2. Detector Coordinate System]]
-* [[Troubleshooting]]
+  * [Appendix A1. Coordinate System](https://github.com/seto77/ReciPro/wiki/en/Appendix-A1.-Coordinate-System)
+  * [Appendix A2. Detector Coordinate System](https://github.com/seto77/ReciPro/wiki/en/Appendix-A2.-Detector-Coordinate-System)
+* [Troubleshooting](https://github.com/seto77/ReciPro/wiki/en/Troubleshooting)
 
 ---
 
 **日本語**
-* [[ホーム|Home-ja]]
-* [[メインウィンドウ|0. Main window-ja]]
-* [[結晶データベース|1. Crystal database-ja]]
-* [[回転ジオメトリ|3. Rotation Geometry-ja]]
-* [[Structure Viewer|5. Structure viewer-ja]]
-* [[ステレオネット|6. Stereonet-ja]]
-* [[回折シミュレータ|7. Diffraction simulator-ja]]
-  * [[SAEDシミュレーション|7.1. SAED simulation-ja]]
-  * [[X線回折シミュレーション|7.2. X ray diffraction-ja]]
-  * [[PEDシミュレーション|7.3. PED Simulation-ja]]
-  * [[CBEDシミュレーション|7.4 CBED simulation-ja]]
-* [[HRTEM/STEMシミュレータ|8. HRTEM/STEM simulator-ja]]
-  * [[HRTEMシミュレーション|8.1. HRTEM simulation-ja]]
-  * [[STEMシミュレーション|8.2. STEM simulation-ja]]
-  * [[ポテンシャルシミュレーション|8.3. Potential simulation-ja]]
-* [[TEM ID|9. TEM ID-ja]]
-* [[Spot ID|10. Spot ID-ja]]
-  * [[Spot ID v2|10.1 Spot ID v2-ja]]
-* [[対称性情報|11. Symmetry information-ja]]
-* [[散乱因子|12. Scattering factor-ja]]
-* [[電子飛程|13. Electron trajectory-ja]]
-* [[EBSDシミュレーション|14. EBSD simulation-ja]]
-* [[マクロ|20. Macro-ja]]
-  * [[組み込み関数一覧|20.1. Built-in functions-ja]]
-  * [[マクロの使用例|20.2. Examples-ja]]
+* [ホーム](https://github.com/seto77/ReciPro/wiki/ja/Home-ja)
+* [メインウィンドウ](https://github.com/seto77/ReciPro/wiki/ja/0.-Main-window-ja)
+* [結晶データベース](https://github.com/seto77/ReciPro/wiki/ja/1.-Crystal-database-ja)
+* [回転ジオメトリ](https://github.com/seto77/ReciPro/wiki/ja/3.-Rotation-Geometry-ja)
+* [Structure Viewer](https://github.com/seto77/ReciPro/wiki/ja/5.-Structure-viewer-ja)
+* [ステレオネット](https://github.com/seto77/ReciPro/wiki/ja/6.-Stereonet-ja)
+* [回折シミュレータ](https://github.com/seto77/ReciPro/wiki/ja/7.-Diffraction-simulator-ja)
+  * [SAEDシミュレーション](https://github.com/seto77/ReciPro/wiki/ja/7.1.-SAED-simulation-ja)
+  * [X線回折シミュレーション](https://github.com/seto77/ReciPro/wiki/ja/7.2.-X-ray-diffraction-ja)
+  * [PEDシミュレーション](https://github.com/seto77/ReciPro/wiki/ja/7.3.-PED-Simulation-ja)
+  * [CBEDシミュレーション](https://github.com/seto77/ReciPro/wiki/ja/7.4-CBED-simulation-ja)
+* [HRTEM/STEMシミュレータ](https://github.com/seto77/ReciPro/wiki/ja/8.-HRTEM-STEM-simulator-ja)
+  * [HRTEMシミュレーション](https://github.com/seto77/ReciPro/wiki/ja/8.1.-HRTEM-simulation-ja)
+  * [STEMシミュレーション](https://github.com/seto77/ReciPro/wiki/ja/8.2.-STEM-simulation-ja)
+  * [ポテンシャルシミュレーション](https://github.com/seto77/ReciPro/wiki/ja/8.3.-Potential-simulation-ja)
+* [TEM ID](https://github.com/seto77/ReciPro/wiki/ja/9.-TEM-ID-ja)
+* [Spot ID](https://github.com/seto77/ReciPro/wiki/ja/10.-Spot-ID-ja)
+  * [Spot ID v2](https://github.com/seto77/ReciPro/wiki/ja/10.1-Spot-ID-v2-ja)
+* [対称性情報](https://github.com/seto77/ReciPro/wiki/ja/11.-Symmetry-information-ja)
+* [散乱因子](https://github.com/seto77/ReciPro/wiki/ja/12.-Scattering-factor-ja)
+* [電子飛程](https://github.com/seto77/ReciPro/wiki/ja/13.-Electron-trajectory-ja)
+* [EBSDシミュレーション](https://github.com/seto77/ReciPro/wiki/ja/14.-EBSD-simulation-ja)
+* [マクロ](https://github.com/seto77/ReciPro/wiki/ja/20.-Macro-ja)
+  * [組み込み関数一覧](https://github.com/seto77/ReciPro/wiki/ja/20.1.-Built-in-functions-ja)
+  * [マクロの使用例](https://github.com/seto77/ReciPro/wiki/ja/20.2.-Examples-ja)
 * 付録
-  * [[座標系の定義|Appendix A1. Coordinate System-ja]]
-  * [[検出器座標系|Appendix A2. Detector Coordinate System-ja]]
-* [[トラブルシューティング|Troubleshooting-ja]]
+  * [座標系の定義](https://github.com/seto77/ReciPro/wiki/ja/Appendix-A1.-Coordinate-System-ja)
+  * [検出器座標系](https://github.com/seto77/ReciPro/wiki/ja/Appendix-A2.-Detector-Coordinate-System-ja)
+* [トラブルシューティング](https://github.com/seto77/ReciPro/wiki/ja/Troubleshooting-ja)
