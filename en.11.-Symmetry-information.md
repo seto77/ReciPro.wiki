@@ -2,7 +2,7 @@
 
 **Symmetry Information** displays the space-group symmetry of the selected crystal and renders *International Tables for Crystallography* Vol. A-style schematic diagrams of the symmetry elements and general positions.
 
-![Symmetry Information](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSymmetryInformation.png)
+![Symmetry Information](cap-en-auto/FormSymmetryInformation.png)
 
 The window is divided into a space-group identity area (top left), a calculation/table area with tabs (top right), and two schematic diagrams (bottom).
 
@@ -21,7 +21,7 @@ The top-left panel lists, for the current space group:
 
 ## Geometrics Calculation
 
-![Geometrics Calculation](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSymmetryInformation.png)
+![Geometrics Calculation](cap-en-auto/FormSymmetryInformation.png)
 
 Enter two planes (*h₁k₁l₁*, *h₂k₂l₂*) or two axes (*u₁v₁w₁*, *u₂v₂w₂*) to obtain:
 
@@ -35,7 +35,7 @@ These calculations respect the metric of the current unit cell.
 
 ## Wyckoff Positions
 
-![Wyckoff Positions](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSymmetryInformation.panel2.tabControl.tabPageWyckoff.png)
+![Wyckoff Positions](cap-en-auto/FormSymmetryInformation.panel2.tabControl.tabPageWyckoff.png)
 
 Lists every Wyckoff position with its multiplicity, Wyckoff letter, site symmetry, and representative coordinates (coset representatives for centred lattices are shown in the header row).
 
@@ -43,7 +43,7 @@ Lists every Wyckoff position with its multiplicity, Wyckoff letter, site symmetr
 
 ## Conditions
 
-![Conditions](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSymmetryInformation.panel2.tabControl.tabPageConditions.png)
+![Conditions](cap-en-auto/FormSymmetryInformation.panel2.tabControl.tabPageConditions.png)
 
 Reflection (extinction) conditions arising from the lattice centring and from the glide/screw symmetry operators.
 

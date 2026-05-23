@@ -2,7 +2,7 @@
 
 ReciProを起動すると、メインウィンドウが表示されます。このウィンドウで計算対象の結晶を選択し、回転させ、各種機能を呼び出します。
 
-![メインウィンドウ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.png)
+![メインウィンドウ](cap-ja-auto/FormMain.png)
 
 ウィンドウは以下の領域で構成されています：
 
@@ -20,7 +20,7 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ウィンドウ右側の縦並びボタンから、各解析・シミュレーションウィンドウを起動します（下表 [ファンクション](#ファンクション) を参照）。
 
-![ファンクションパネル](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.toolStrip1.png)
+![ファンクションパネル](cap-ja-auto/FormMain.toolStripContainer1.toolStrip1.png)
 
 ---
 
@@ -28,7 +28,7 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### ファイル
 
-![ファイルメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
+![ファイルメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -42,12 +42,12 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### オプション
 
-![オプションメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.menuStrip1.optionToolStripMenuItem.png)
+![オプションメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.optionToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
 | ツールチップを表示 | ツールチップの表示/非表示を切り替え |
-| Use Miller-Bravais (hkil) index | 三方晶・六方晶系で面指数をプログラム全体で4指数 *hkil* 表記にする |
+| Use Miller-Bravais (hkil) index | 三方晶・六方晶系で面指数をプログラム全体で4指数  \((hkil)\) 表記にする |
 | レジストリを初期化 (要再起動) | 次回起動時にウィンドウサイズ・波長・カメラ長等の設定をリセット |
 | Crystallography.Native.dll を無効化 (要再起動) | ネイティブ(C++)ライブラリの読込に失敗する場合にマネージドコードで代替 |
 | OpenGLによる全てのレンダリングを無効化 (要再起動) | 古いGPU/リモートデスクトップ環境向け |
@@ -59,7 +59,7 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### ヘルプ
 
-![ヘルプメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.menuStrip1.helpToolStripMenuItem.png)
+![ヘルプメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.helpToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -75,23 +75,23 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### Language
 
-![Languageメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.menuStrip1.languageToolStripMenuItem.png)
+![Languageメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.languageToolStripMenuItem.png)
 
 ### マクロ
 
-![マクロメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.menuStrip1.macroToolStripMenuItem.png)
+![マクロメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.macroToolStripMenuItem.png)
 
 ---
 
 ## 回転情報
 
-![回転情報パネル](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.panel1.png)
+![回転情報パネル](cap-ja-auto/FormMain.toolStripContainer1.panel1.png)
 
 選択中の結晶の回転状態を表示・設定します。
 
 ### 現在の結晶方位
 
-![現在の結晶方位](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.panel1.groupBoxCurrentDirection.png)
+![現在の結晶方位](cap-ja-auto/FormMain.toolStripContainer1.panel1.groupBoxCurrentDirection.png)
 
 結晶の回転状態がグラフィカルに表示されます。マウスドラッグで回転できます。
 
@@ -116,17 +116,17 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### 回転ボタン
 
-![回転ボタン](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.panel1.groupBoxArrows.png)
+![回転ボタン](cap-ja-auto/FormMain.toolStripContainer1.panel1.groupBoxArrows.png)
 
 矢印方向に角度**Step**分だけ回転します。**Animation**をチェックすると連続回転します。
 
 ### 軸・面投影
 
-![軸・面投影](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.panel1.groupBoxProjectAlong.png)
+![軸・面投影](cap-ja-auto/FormMain.toolStripContainer1.panel1.groupBoxProjectAlong.png)
 
 指定した晶帯軸や結晶面の方向に結晶方位を設定します。
 
-- **Fix**: チェックすると、指定した軸・面が空間的に固定された状態で回転
+- **固定**: チェックすると、指定した軸・面が空間的に固定された状態で回転
 - **晶帯軸**: 指定した晶帯軸 [*uvw*] をスクリーン垂直方向に設定。垂直なPlaneが設定されていれば、その方向が画面上向きに
 - **結晶面**: 指定した結晶面 (*hkl*) の法線をスクリーン垂直方向に設定。垂直なAxisが設定されていれば、その方向が画面上向きに
 
@@ -134,11 +134,11 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ## 結晶リスト
 
-![結晶リスト](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalList.png)
+![結晶リスト](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalList.png)
 
 読み込まれた結晶を表示（初期状態で約80結晶）。結晶を選択すると **Crystal Information** に詳細が表示され、計算対象に設定されます。
 
-![結晶編集ボタン](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.flowLayoutPanelCrystalEdit.png)
+![結晶編集ボタン](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.flowLayoutPanelCrystalEdit.png)
 
 | ボタン | 動作 |
 |--------|------|
@@ -151,33 +151,33 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ## 結晶情報
 
-![結晶情報](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.png)
+![結晶情報](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.png)
 
 格子定数・対称性・原子位置を設定・表示します。CIFファイルやAMCファイルをこの領域にドラッグ＆ドロップして結晶を読み込むこともできます。
 
 > **重要**: 変更を加えた場合は必ず**Add**または**Replace**ボタンを押してください。押さないと、別の結晶を選択した際に変更内容が失われます。
 
-![結晶コントロール](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.png)
+![結晶コントロール](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.png)
 
 ### Basic Info タブ
 
-![Basic Info](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageBasicInfo.png)
+![Basic Info](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageBasicInfo.png)
 
 ### Atom タブ
 
-![Atom](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageAtom.png)
+![Atom](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageAtom.png)
 
 ### Reference タブ
 
-![Reference](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageReference.png)
+![Reference](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageReference.png)
 
 ### EOS タブ
 
-![EOS](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageEOS.png)
+![EOS](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageEOS.png)
 
 ### Elasticity タブ
 
-![Elasticity](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageElasticity.png)
+![Elasticity](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageElasticity.png)
 
 ---
 

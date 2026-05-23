@@ -2,7 +2,7 @@
 
 **Symmetry Information** は、選択した結晶の空間群対称性を表示し、*International Tables for Crystallography* Vol. A 様式の対称要素・一般位置の模式図を描画します。
 
-![対称性情報](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSymmetryInformation.png)
+![対称性情報](cap-en-auto/FormSymmetryInformation.png)
 
 ウィンドウは、空間群の情報（左上）、計算・表のタブ領域（右上）、2つの模式図（下部）から構成されます。
 
@@ -35,7 +35,7 @@
 
 ## Wyckoff Positions（ワイコフ位置）
 
-![ワイコフ位置](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSymmetryInformation.panel2.tabControl.tabPageWyckoff.png)
+![ワイコフ位置](cap-en-auto/FormSymmetryInformation.panel2.tabControl.tabPageWyckoff.png)
 
 すべてのワイコフ位置について、多重度・ワイコフ記号・サイト対称性・代表座標を一覧表示します（複合格子では coset 代表がヘッダ行に示されます）。
 
@@ -43,7 +43,7 @@
 
 ## Conditions（反射条件）
 
-![反射条件](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSymmetryInformation.panel2.tabControl.tabPageConditions.png)
+![反射条件](cap-en-auto/FormSymmetryInformation.panel2.tabControl.tabPageConditions.png)
 
 格子の複合（centring）と、らせん・映進などの対称操作に由来する反射（消滅）条件を表示します。
 

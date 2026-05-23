@@ -22,19 +22,19 @@
 
 ## Menu bar
 
-![Menu bar](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.panelTop.menuStrip1.png)
+![Menu bar](cap-en-auto/FormStructureViewer.panelTop.menuStrip1.png)
 
 The **Size (W×H)** box at the top right of the window sets the pixel size used when saving or copying the rendered image.
 
 ### File menu
 
-![File menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.panelTop.menuStrip1.saveImageToolStripMenuItem.png)
+![File menu](cap-en-manual/FormStructureViewer.panelTop.menuStrip1.saveImageToolStripMenuItem.png)
 
 Save image, copy to clipboard (Ctrl+Shift+C), save movie (MP4).
 
 ### Tool menu
 
-![Tool menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.panelTop.menuStrip1.toolToolStripMenuItem.png)
+![Tool menu](cap-en-manual/FormStructureViewer.panelTop.menuStrip1.toolToolStripMenuItem.png)
 
 ---
 
@@ -42,55 +42,55 @@ Save image, copy to clipboard (Ctrl+Shift+C), save movie (MP4).
 
 ### Bounds
 
-![Bounds tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageBounds.png)
+![Bounds tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageBounds.png)
 
 Drawing range by unit cell or crystal planes. Bound planes, clipping, hide atoms.
 
 ### Atoms
 
-![Atoms tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageAtom.png)
+![Atoms tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageAtom.png)
 
 Coordinates, element, occupancy, radius, colour, material. **Apply to same elements**.
 
 ### Bonds (& Polyhedra)
 
-![Bonds tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageBond.png)
+![Bonds tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageBond.png)
 
 Bond length thresholds, polyhedron display, edges.
 
 ### Unit Cell
 
-![Unit Cell tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageUnitCell.png)
+![Unit Cell tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageUnitCell.png)
 
 Translation, cell planes, edges.
 
 ### Lattice Plane
 
-![Lattice Plane tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageLatticePlane.png)
+![Lattice Plane tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageLatticePlane.png)
 
 Miller index specification with crystallographic equivalents.
 
 ### Coordinates
 
-![Coordinates tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageCoordinateInformation.png)
+![Coordinates tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageCoordinateInformation.png)
 
 Coordination table and graph around target atom.
 
 ### Information
 
-![Information tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageInformation.png)
+![Information tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageInformation.png)
 
 Performance log and atom information.
 
 ### Projection
 
-![Projection tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageProjection.png)
+![Projection tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageProjection.png)
 
 Projection mode (orthographic/perspective), depth fading, rendering quality, transparency mode.
 
 ### Misc.
 
-![Misc tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.splitContainer1.tabControl.tabPageMisc.png)
+![Misc tab](cap-en-auto/FormStructureViewer.splitContainer1.tabControl.tabPageMisc.png)
 
 Accessory panel size, label settings, bonded atoms outside boundaries.
 
@@ -108,7 +108,7 @@ For each class you can adjust the symbol size, line width, and colour.
 
 ## Toolbar
 
-![Toolbar](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStructureViewer.toolStrip1.png)
+![Toolbar](cap-en-auto/FormStructureViewer.toolStrip1.png)
 
 | Button | Description |
 |--------|-------------|

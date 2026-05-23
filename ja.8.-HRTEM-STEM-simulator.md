@@ -2,7 +2,7 @@
 
 **HRTEM simulation** は、選択した結晶と方位に対するTEM格子縞像をシミュレーションします。**Simulate image** ボタンで実行します。
 
-![HRTEM/STEMシミュレータ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.png)
+![HRTEM/STEMシミュレータ](cap-ja-auto/FormImageSimulator.png)
 
 [HRTEM simulation](https://user-images.githubusercontent.com/44538886/224967658-41df6d2c-1247-4c45-84e8-210b8e5bb263.mp4)
 
@@ -10,21 +10,21 @@
 
 ## ファイルメニュー
 
-![ファイルメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.menuStrip1.fileToolStripMenuItem.png)
+![ファイルメニュー](cap-ja-manual/FormImageSimulator.menuStrip1.fileToolStripMenuItem.png)
 
 ### ヘルプメニュー
 
-![ヘルプメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.menuStrip1.helpToolStripMenuItem.png)
+![ヘルプメニュー](cap-ja-manual/FormImageSimulator.menuStrip1.helpToolStripMenuItem.png)
 
 ---
 
 ## 画像モード / 試料特性
 
-![画像モード](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxImageMode.png)
+![画像モード](cap-ja-auto/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxImageMode.png)
 
 **HRTEM**、**Potential**、**STEM** モードから選択。
 
-![試料特性](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxSampleProperty.png)
+![試料特性](cap-ja-auto/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxSampleProperty.png)
 
 ---
 
@@ -32,20 +32,20 @@
 
 ### TEM条件
 
-![TEM条件](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxTEMConditions.png)
+![TEM条件](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxTEMConditions.png)
 
 - **Acc. Vol.**: 加速電圧。相対論補正波長が右に表示。
 - **Defocus**: デフォーカス値。シェルツァーデフォーカスが下に表示。
 
 ### HRTEM固有パラメータ
 
-![HRTEM固有パラメータ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxHREMoption1.png)
+![HRTEM固有パラメータ](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxHREMoption1.png)
 
 Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレンスエンベロープ）。対物絞り。
 
 ### STEM固有パラメータ
 
-![STEM固有パラメータ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxSTEMoption1.png)
+![STEM固有パラメータ](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxSTEMoption1.png)
 
 ---
 
@@ -53,7 +53,7 @@ Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレン�
 
 ### HRTEMシミュレーションオプション
 
-![HRTEMオプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxHREMoption2.png)
+![HRTEMオプション](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxHREMoption2.png)
 
 - **Max Bloch waves**: 計算に使用するブロッホ波の最大数
 - 部分コヒーレンスモデル: 準コヒーレント（高速）またはTCC（正確）
@@ -61,25 +61,25 @@ Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレン�
 
 ### STEMシミュレーションオプション
 
-![STEMオプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxSTEMoption2.png)
+![STEMオプション](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxSTEMoption2.png)
 
 ### ポテンシャルオプション
 
-![ポテンシャルオプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxPotentialOption.png)
+![ポテンシャルオプション](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxPotentialOption.png)
 
 ### 画像特性
 
-![画像特性](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxImageProperty.png)
+![画像特性](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxImageProperty.png)
 
 ### 回折波
 
-![回折波](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxDiffractedWaves.png)
+![回折波](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxDiffractedWaves.png)
 
 ---
 
 ## シミュレーション実行
 
-![シミュレーション実行](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.panelSimulationActions.png)
+![シミュレーション実行](cap-ja-auto/FormImageSimulator.splitContainer1.panelSimulationActions.png)
 
 ---
 
@@ -87,21 +87,21 @@ Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレン�
 
 ### 調整
 
-![調整](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxAdjust.png)
+![調整](cap-ja-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxAdjust.png)
 
 ### 正規化
 
-![正規化](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxNormalization.png)
+![正規化](cap-ja-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxNormalization.png)
 
 ### 表示オプション
 
-![表示オプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxDisplay.png)
+![表示オプション](cap-ja-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxDisplay.png)
 
 ラベル（厚さ・デフォーカス）、スケールバー、単位格子グリッドの設定。
 
 ### STEM表示オプション
 
-![STEM表示オプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxSTEMoption3.png)
+![STEM表示オプション](cap-ja-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxSTEMoption3.png)
 
 ---
 

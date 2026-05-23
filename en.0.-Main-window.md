@@ -2,7 +2,7 @@
 
 When ReciPro launches, the main window appears. From this window you select the crystal, control its rotation, and invoke various functions.
 
-![Main Window](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.png)
+![Main Window](cap-en-auto/FormMain.png)
 
 | Area | Location | Description |
 |------|----------|-------------|
@@ -18,7 +18,7 @@ When ReciPro launches, the main window appears. From this window you select the 
 
 The vertical button strip on the right launches the analysis and simulation windows (see the [Functions](#functions) table below).
 
-![Functions panel](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.toolStrip1.png)
+![Functions panel](cap-en-auto/FormMain.toolStripContainer1.toolStrip1.png)
 
 ---
 
@@ -26,7 +26,7 @@ The vertical button strip on the right launches the analysis and simulation wind
 
 ### File
 
-![File menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
+![File menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
 
 | Menu item | Description |
 |-----------|-------------|
@@ -40,7 +40,7 @@ The vertical button strip on the right launches the analysis and simulation wind
 
 ### Option
 
-![Option menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.menuStrip1.optionToolStripMenuItem.png)
+![Option menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.optionToolStripMenuItem.png)
 
 | Menu item | Description |
 |-----------|-------------|
@@ -59,27 +59,27 @@ The vertical button strip on the right launches the analysis and simulation wind
 
 ### Help
 
-![Help menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.menuStrip1.helpToolStripMenuItem.png)
+![Help menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.helpToolStripMenuItem.png)
 
 Check for updates, hints, version history, license, GitHub repository, bug/feature reports, and online help — **Help (Web)** and **Help (Wiki)**. Language is switched from the separate **Language** menu (English/Japanese, requires restart).
 
 ### Language
 
-![Language menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.menuStrip1.languageToolStripMenuItem.png)
+![Language menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.languageToolStripMenuItem.png)
 
 ### Macro
 
-![Macro menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.menuStrip1.macroToolStripMenuItem.png)
+![Macro menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.macroToolStripMenuItem.png)
 
 ---
 
 ## Rotation control
 
-![Rotation control panel](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.panel1.png)
+![Rotation control panel](cap-en-auto/FormMain.toolStripContainer1.panel1.png)
 
 ### Current direction
 
-![Current direction](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.panel1.groupBoxCurrentDirection.png)
+![Current direction](cap-en-auto/FormMain.toolStripContainer1.panel1.groupBoxCurrentDirection.png)
 
 Shows crystal orientation. Drag to rotate. Axes: red = *a*, green = *b*, blue = *c*.
 
@@ -95,13 +95,13 @@ Displays closest zone axis to screen normal (e.g., *u*+*v*+*w* < 30).
 
 ### Arrow buttons / Animation
 
-![Arrow buttons](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.panel1.groupBoxArrows.png)
+![Arrow buttons](cap-en-auto/FormMain.toolStripContainer1.panel1.groupBoxArrows.png)
 
 Rotate by angle Step. Check Animation for continuous rotation.
 
 ### Project along...
 
-![Project along](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.panel1.groupBoxProjectAlong.png)
+![Project along](cap-en-auto/FormMain.toolStripContainer1.panel1.groupBoxProjectAlong.png)
 
 Align a zone axis [*uvw*] or crystal plane (*hkl*) perpendicular to the screen.
 
@@ -109,11 +109,11 @@ Align a zone axis [*uvw*] or crystal plane (*hkl*) perpendicular to the screen.
 
 ## Crystal List
 
-![Crystal List](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalList.png)
+![Crystal List](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalList.png)
 
 ~80 crystals in default installation. Select to view details and set for calculations.
 
-![Crystal edit buttons](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.flowLayoutPanelCrystalEdit.png)
+![Crystal edit buttons](cap-en-auto/FormMain.toolStripContainer1.splitContainer.flowLayoutPanelCrystalEdit.png)
 
 | Button | Action |
 |--------|--------|
@@ -126,33 +126,33 @@ Align a zone axis [*uvw*] or crystal plane (*hkl*) perpendicular to the screen.
 
 ## Crystal Information
 
-![Crystal Information](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.png)
+![Crystal Information](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.png)
 
 Edit lattice parameters, symmetry, and atoms. Drag & drop CIF/AMC files.
 
 > **Important**: Press **Add** or **Replace** to save changes.
 
-![Crystal Control](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.png)
+![Crystal Control](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.png)
 
 ### Basic Info tab
 
-![Basic Info](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageBasicInfo.png)
+![Basic Info](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageBasicInfo.png)
 
 ### Atom tab
 
-![Atom](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageAtom.png)
+![Atom](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageAtom.png)
 
 ### Reference tab
 
-![Reference](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageReference.png)
+![Reference](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageReference.png)
 
 ### EOS tab
 
-![EOS](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageEOS.png)
+![EOS](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageEOS.png)
 
 ### Elasticity tab
 
-![Elasticity](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageElasticity.png)
+![Elasticity](cap-en-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageElasticity.png)
 
 ---
 

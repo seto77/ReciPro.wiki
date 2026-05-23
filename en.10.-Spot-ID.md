@@ -2,7 +2,7 @@
 
 **Spot ID** detects, fits, and indexes diffraction spots from experimental electron diffraction images.
 
-![Spot ID](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDv1.png)
+![Spot ID](cap-en-auto/FormSpotIDv1.png)
 
 ---
 

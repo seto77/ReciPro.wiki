@@ -2,7 +2,7 @@
 
 **Crystal Diffraction** simulates single-crystal X-ray and electron diffraction patterns.
 
-![Diffraction Simulator](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.png)
+![Diffraction Simulator](cap-en-auto/FormDiffractionSimulator.png)
 
 [](https://user-images.githubusercontent.com/44538886/225580329-849f129b-a4c1-485f-9ae3-b64509b5b415.mp4)
 
@@ -22,17 +22,17 @@
 
 ## File menu
 
-![File menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
+![File menu](cap-en-manual/FormDiffractionSimulator.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
 
 ### Preset
 
-![Preset menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.menuStrip1.presetToolStripMenuItem.png)
+![Preset menu](cap-en-manual/FormDiffractionSimulator.toolStripContainer1.menuStrip1.presetToolStripMenuItem.png)
 
 ---
 
 ## Toolbar
 
-![Toolbar](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.toolStrip3.png)
+![Toolbar](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.toolStrip3.png)
 
 Spots, Kikuchi lines, Debye rings, Scale, label options (Index/d/Distance/Excit.Err/|Fg|).
 
@@ -42,13 +42,13 @@ Spots, Kikuchi lines, Debye rings, Scale, label options (Index/d/Distance/Excit.
 
 ### Monitor
 
-![Monitor](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.groupBoxMonitor.png)
+![Monitor](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.groupBoxMonitor.png)
 
 Resolution, image **Size (W×H)**, *set centre* / *fix centre*, and **Horizontal flip / Vertical flip / Negative image** of the pattern. Tick **Reciprocal space** to draw the Ewald sphere and reciprocal-lattice vectors.
 
 ### Misc
 
-![Misc](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.panelDetectorAndMisc.groupBoxMisc.png)
+![Misc](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.panelDetectorAndMisc.groupBoxMisc.png)
 
 Includes the rotation-sensitivity slider and the **TEM holder simulation** button (see below).
 
@@ -58,7 +58,7 @@ Opens a window that links the diffraction pattern to a double-tilt (or rotation)
 
 ### Detector geometry
 
-![Detector geometry](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.panelDetectorAndMisc.groupBoxDetectorGeometry.png)
+![Detector geometry](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.panelDetectorAndMisc.groupBoxDetectorGeometry.png)
 
 ---
 
@@ -66,21 +66,21 @@ Opens a window that links the diffraction pattern to a double-tilt (or rotation)
 
 ### General
 
-![General tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageGeneral.png)
+![General tab](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageGeneral.png)
 
 ### Kikuchi lines
 
-![Kikuchi tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageKikuchi.png)
+![Kikuchi tab](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageKikuchi.png)
 
 Toggle from toolbar; set threshold, colour, labels.
 
 ### Debye rings
 
-![Debye tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageDebye.png)
+![Debye tab](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageDebye.png)
 
 ### Scale
 
-![Scale tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageScale.png)
+![Scale tab](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageScale.png)
 
 ---
 
@@ -88,19 +88,19 @@ Toggle from toolbar; set threshold, colour, labels.
 
 ### Wave Length
 
-![Wave Length](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelWaveLength.png)
+![Wave Length](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelWaveLength.png)
 
 X-ray (characteristic/synchrotron), Electron, Neutron. Set energy or wavelength.
 
 ### Incident beam mode
 
-![Beam mode](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelBeamMode.png)
+![Beam mode](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelBeamMode.png)
 
 **Parallel**, **Precession** (PED), **Convergence** (CBED)
 
 ### Intensity calculation
 
-![Intensity](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelIntensity.png)
+![Intensity](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelIntensity.png)
 
 - Only excitation error
 - Kinematical & excitation error
@@ -108,19 +108,19 @@ X-ray (characteristic/synchrotron), Electron, Neutron. Set energy or wavelength.
 
 ### Appearance
 
-![Appearance](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelAppearance.png)
+![Appearance](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelAppearance.png)
 
 Solid sphere or Gaussian. Opacity, radius, brightness, colour scale.
 
 ### Bloch wave parameters
 
-![Bethe parameters](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelBethe.png)
+![Bethe parameters](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelBethe.png)
 
 Number of waves, sample thickness.
 
 ### PED parameters
 
-![PED parameters](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelPED.png)
+![PED parameters](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelPED.png)
 
 Semi-angle and step.
 
@@ -130,11 +130,11 @@ Semi-angle and step.
 
 ### Detector geometry settings
 
-![Detector geometry settings](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulatorGeometry.panelDetectorGeometry.png)
+![Detector geometry settings](cap-en-auto/FormDiffractionSimulatorGeometry.panelDetectorGeometry.png)
 
 ### Detector area and overlapped image
 
-![Detector area](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulatorGeometry.panelDetectorAreaAndOverlappedImage.png)
+![Detector area](cap-en-auto/FormDiffractionSimulatorGeometry.panelDetectorAreaAndOverlappedImage.png)
 
 See [[Appendix A2. Detector Coordinate System|en.Appendix A2. Detector Coordinate System]].
 

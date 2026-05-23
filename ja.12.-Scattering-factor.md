@@ -2,10 +2,10 @@
 
 **Scattering Factor** は、選択した結晶の結晶面一覧と構造因子を計算します。
 
-![散乱因子](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormScatteringFactor.png)
+![散乱因子](cap-ja-auto/FormScatteringFactor.png)
 
 ---
 
 ## 波長コントロール
 
-![波長コントロール](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormScatteringFactor.waveLengthControl1.png)
+![波長コントロール](cap-ja-manual/FormScatteringFactor.waveLengthControl1.png)

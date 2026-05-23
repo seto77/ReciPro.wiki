@@ -2,7 +2,7 @@
 
 **EBSDシミュレータ** は、電子線後方散乱回折（EBSD）パターンをシミュレーションします。結晶の動力学（ブロッホ波法）**マスターパターン**を計算し、現在の結晶方位に対して検出器面へ投影します。後方散乱電子の方位・エネルギー・深さ分布（モンテカルロ）による重み付けも行えます。
 
-![EBSDシミュレータ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormEBSD.png)
+![EBSDシミュレータ](cap-ja-auto/FormEBSD.png)
 
 ウィンドウは、シミュレーション設定（左）、EBSDパターン（中央）、マスターパターン（右）の3列で構成されます。
 

@@ -2,7 +2,7 @@
 
 **Spot ID** は、実験電子回折像からスポットを検出、フィッティング、指数付けします。
 
-![Spot ID](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDv1.png)
+![Spot ID](cap-ja-auto/FormSpotIDv1.png)
 
 ---
 

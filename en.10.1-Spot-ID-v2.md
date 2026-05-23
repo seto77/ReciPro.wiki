@@ -2,19 +2,19 @@
 
 **Spot ID v2** is the enhanced version of [[Spot ID|en.10. Spot ID]] with improved spot detection, fitting algorithms, and a more powerful indexing engine.
 
-![Spot ID v2](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDV2.png)
+![Spot ID v2](cap-en-auto/FormSpotIDV2.png)
 
 ---
 
 ## File menu
 
-![File menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDV2.menuStrip.fileToolStripMenuItem.png)
+![File menu](cap-en-manual/FormSpotIDV2.menuStrip.fileToolStripMenuItem.png)
 
 ---
 
 ## Spot detection and manipulation
 
-![Spot controls](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDV2.splitContainer1.groupBoxSpot.png)
+![Spot controls](cap-en-auto/FormSpotIDV2.splitContainer1.groupBoxSpot.png)
 
 - **Find spots**: Automatic spot detection with advanced peak-finding using local maxima and background subtraction.
 - **Donut filter**: Applies a donut-shaped (annular) filter to enhance ring-shaped diffraction features and suppress the central beam.
@@ -26,7 +26,7 @@
 
 ## Indexing panel
 
-![Indexing](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDV2.splitContainer1.groupBoxIndex.png)
+![Indexing](cap-en-auto/FormSpotIDV2.splitContainer1.groupBoxIndex.png)
 
 - **Crystal selection**: Choose which crystals from the crystal list to use as candidates for indexing.
 - **Search**: Run the indexing algorithm to find the best-matching crystal and zone axis.
@@ -37,7 +37,7 @@
 
 ## Optics panel
 
-![Optics](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDV2.splitContainer1.panel1.groupBoxOptics.png)
+![Optics](cap-en-auto/FormSpotIDV2.splitContainer1.panel1.groupBoxOptics.png)
 
 ---
 

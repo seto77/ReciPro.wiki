@@ -26,11 +26,11 @@
 
 ## メニューバー
 
-![メニューバー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.menuStrip1.png)
+![メニューバー](cap-ja-manual/FormStructureViewer.menuStrip1.png)
 
 ### ファイルメニュー
 
-![ファイルメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.menuStrip1.saveImageToolStripMenuItem.png)
+![ファイルメニュー](cap-ja-manual/FormStructureViewer.menuStrip1.saveImageToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -41,7 +41,7 @@
 
 ### ツールメニュー
 
-![ツールメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.menuStrip1.toolToolStripMenuItem.png)
+![ツールメニュー](cap-ja-manual/FormStructureViewer.menuStrip1.toolToolStripMenuItem.png)
 
 ---
 
@@ -49,7 +49,7 @@
 
 ### 描画範囲 (Bounds)
 
-![Bounds タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageBounds.png)
+![Bounds タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageBounds.png)
 
 結晶の描画範囲を指定します。2つのモードがあります。
 
@@ -65,7 +65,7 @@
 
 ### 原子 (Atoms)
 
-![Atoms タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageAtom.png)
+![Atoms タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageAtom.png)
 
 原子の座標と外観を設定します。
 
@@ -79,13 +79,13 @@
 
 ### 結合と多面体 (Bonds & Polyhedra)
 
-![Bonds タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageBond.png)
+![Bonds タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageBond.png)
 
 結合と配位多面体を定義します。
 
 ### 単位格子 (Unit cell)
 
-![Unit Cell タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageUnitCell.png)
+![Unit Cell タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageUnitCell.png)
 
 - **Translation**: 空間群のデフォルト原点からの移動量
 - **格子面の表示**: 6つの格子面の描画
@@ -93,29 +93,29 @@
 
 ### 格子面 (Lattice plane)
 
-![Lattice Plane タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageLatticePlane.png)
+![Lattice Plane タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageLatticePlane.png)
 
 ミラー指数で指定した格子面を描画します。
 
 ### 配位情報 (Coordinate information)
 
-![Coordinate Information タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageCoordinateInformation.png)
+![Coordinate Information タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageCoordinateInformation.png)
 
 原子の配位情報を表示します。
 
 ### Information
 
-![Information タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageInformation.png)
+![Information タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageInformation.png)
 
 ### 投影法 (Projection)
 
-![Projection タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageProjection.png)
+![Projection タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageProjection.png)
 
 正射投影または透視投影。奥行きフェードアウト、描画品質、透明度モードの設定。
 
 ### その他 (Misc.)
 
-![Misc タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.splitContainer1.tabControl.tabPageMisc.png)
+![Misc タブ](cap-ja-auto/FormStructureViewer.splitContainer1.tabControl.tabPageMisc.png)
 
 - **アクセサリパネル**: サイズ設定。「元素でグループ化」で凡例表示を切替
 - **ラベル**: 原子ラベルのフォントサイズと色
@@ -134,7 +134,7 @@
 
 ## ツールバー
 
-![ツールバー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStructureViewer.toolStrip1.png)
+![ツールバー](cap-ja-auto/FormStructureViewer.toolStrip1.png)
 
 | ボタン | 説明 |
 |--------|------|

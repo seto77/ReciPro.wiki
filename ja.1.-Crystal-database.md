@@ -9,7 +9,7 @@ AMCSD を使用する際は、以下の文献を必ず引用してください�
 
 > Downs, R.T. and Hall-Wallace, M. (2003) The American Mineralogist Crystal Structure Database. *American Mineralogist* **88**, 247–250.
 
-![結晶データベース](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormCrystalDatabase.png)
+![結晶データベース](cap-ja-auto/FormCrystalDatabase.png)
 
 [結晶データベースの検索方法](https://user-images.githubusercontent.com/44538886/218979766-b9596f88-79d0-4b1f-b234-4288e62393c7.mp4)
 
@@ -17,7 +17,7 @@ AMCSD を使用する際は、以下の文献を必ず引用してください�
 
 ## テーブル
 
-![結晶テーブル](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormCrystalDatabase.crystalDatabaseControl.png)
+![結晶テーブル](cap-ja-auto/FormCrystalDatabase.crystalDatabaseControl.png)
 
 データベースに含まれる結晶が表示されます。検索条件を入力している場合は、条件に合う結晶のみが表示されます。
 
@@ -27,7 +27,7 @@ AMCSD を使用する際は、以下の文献を必ず引用してください�
 
 ## 検索オプション
 
-![検索オプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormCrystalDatabase.panelSearch.searchCrystalControl.png)
+![検索オプション](cap-ja-auto/FormCrystalDatabase.panelSearch.searchCrystalControl.png)
 
 検索条件を入力後、**検索**ボタンまたはEnterキーを押してください。
 
@@ -43,4 +43,4 @@ AMCSD を使用する際は、以下の文献を必ず引用してください�
 
 ### 格子定数検索
 
-![格子定数検索](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormCrystalDatabase.panelSearch.searchCrystalControl.flowLayoutPanel1.groupBoxCellParameter.png)
+![格子定数検索](cap-ja-auto/FormCrystalDatabase.panelSearch.searchCrystalControl.flowLayoutPanel1.groupBoxCellParameter.png)

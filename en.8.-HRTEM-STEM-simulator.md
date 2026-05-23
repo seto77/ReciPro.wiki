@@ -2,7 +2,7 @@
 
 **HRTEM simulation** simulates TEM lattice fringe images. Click **Simulate image** to run.
 
-![HRTEM/STEM Simulator](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.png)
+![HRTEM/STEM Simulator](cap-en-auto/FormImageSimulator.png)
 
 [HRTEM simulation](https://user-images.githubusercontent.com/44538886/224967658-41df6d2c-1247-4c45-84e8-210b8e5bb263.mp4)
 
@@ -10,21 +10,21 @@
 
 ## File menu
 
-![File menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.menuStrip1.fileToolStripMenuItem.png)
+![File menu](cap-en-manual/FormImageSimulator.menuStrip1.fileToolStripMenuItem.png)
 
 ### Help menu
 
-![Help menu](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.menuStrip1.helpToolStripMenuItem.png)
+![Help menu](cap-en-manual/FormImageSimulator.menuStrip1.helpToolStripMenuItem.png)
 
 ---
 
 ## Image mode / Sample property
 
-![Image mode](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxImageMode.png)
+![Image mode](cap-en-auto/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxImageMode.png)
 
 HRTEM, Potential, or STEM.
 
-![Sample property](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxSampleProperty.png)
+![Sample property](cap-en-auto/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxSampleProperty.png)
 
 ---
 
@@ -32,19 +32,19 @@ HRTEM, Potential, or STEM.
 
 ### TEM conditions
 
-![TEM conditions](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxTEMConditions.png)
+![TEM conditions](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxTEMConditions.png)
 
 Acc. voltage, defocus (Scherzer shown).
 
 ### HRTEM option (Inherent / Lens function / Aperture)
 
-![HRTEM option 1](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxHREMoption1.png)
+![HRTEM option 1](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxHREMoption1.png)
 
 Cs, Cc, beta, delta-E, PCTF, spatial/temporal coherence envelopes, objective aperture.
 
 ### STEM option (Convergence / Detector)
 
-![STEM option 1](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxSTEMoption1.png)
+![STEM option 1](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxSTEMoption1.png)
 
 ---
 
@@ -52,31 +52,31 @@ Cs, Cc, beta, delta-E, PCTF, spatial/temporal coherence envelopes, objective ape
 
 ### HRTEM simulation options
 
-![HRTEM option 2](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxHREMoption2.png)
+![HRTEM option 2](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxHREMoption2.png)
 
 Max Bloch waves, image pixels/resolution, partial coherence (quasi-coherent / TCC), Single/Serial mode.
 
 ### STEM simulation options
 
-![STEM option 2](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxSTEMoption2.png)
+![STEM option 2](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxSTEMoption2.png)
 
 ### Potential options
 
-![Potential option](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxPotentialOption.png)
+![Potential option](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.groupBoxPotentialOption.png)
 
 ### Image property
 
-![Image property](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxImageProperty.png)
+![Image property](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxImageProperty.png)
 
 ### Diffracted waves
 
-![Diffracted waves](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxDiffractedWaves.png)
+![Diffracted waves](cap-en-auto/FormImageSimulator.splitContainer1.groupBoxSimulation.panelModeOptions.panelImageProperties.groupBoxDiffractedWaves.png)
 
 ---
 
 ## Simulate
 
-![Simulation actions](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.panelSimulationActions.png)
+![Simulation actions](cap-en-auto/FormImageSimulator.splitContainer1.panelSimulationActions.png)
 
 ---
 
@@ -84,23 +84,23 @@ Max Bloch waves, image pixels/resolution, partial coherence (quasi-coherent / TC
 
 ### Adjust
 
-![Adjust](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxAdjust.png)
+![Adjust](cap-en-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxAdjust.png)
 
 Min/Max brightness, colour scale, Gaussian blur.
 
 ### Normalization
 
-![Normalization](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxNormalization.png)
+![Normalization](cap-en-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxNormalization.png)
 
 ### Display options
 
-![Display options](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxDisplay.png)
+![Display options](cap-en-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxDisplay.png)
 
 Label (thickness/defocus), scale bar, unit cell overlay.
 
 ### STEM display option
 
-![STEM option 3](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxSTEMoption3.png)
+![STEM option 3](cap-en-auto/FormImageSimulator.splitContainer1.panelDisplaySettings.groupBoxSTEMoption3.png)
 
 ---
 

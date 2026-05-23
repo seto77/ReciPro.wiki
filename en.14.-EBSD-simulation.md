@@ -2,7 +2,7 @@
 
 **EBSD Simulator** simulates electron backscatter diffraction (EBSD) patterns. A dynamical (Bloch-wave) **master pattern** is computed for the crystal and projected onto the detector for the current crystal orientation, optionally weighted by the Monte-Carlo angular/energy/depth distribution of backscattered electrons.
 
-![EBSD Simulator](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormEBSD.png)
+![EBSD Simulator](cap-en-auto/FormEBSD.png)
 
 The window has three columns: simulation settings (left), the EBSD pattern (centre), and the master pattern (right).
 

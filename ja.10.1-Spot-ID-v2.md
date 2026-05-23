@@ -2,19 +2,19 @@
 
 **Spot ID v2** は [[Spot ID|ja.10. Spot ID]] の強化版で、スポット検出、フィッティングアルゴリズム、指数付けエンジンが改善されています。
 
-![Spot ID v2](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDV2.png)
+![Spot ID v2](cap-ja-auto/FormSpotIDV2.png)
 
 ---
 
 ## ファイルメニュー
 
-![ファイルメニュー](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDV2.menuStrip.fileToolStripMenuItem.png)
+![ファイルメニュー](cap-ja-manual/FormSpotIDV2.menuStrip.fileToolStripMenuItem.png)
 
 ---
 
 ## スポット検出と操作
 
-![スポットコントロール](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDV2.splitContainer1.groupBoxSpot.png)
+![スポットコントロール](cap-ja-auto/FormSpotIDV2.splitContainer1.groupBoxSpot.png)
 
 - **Find spots（スポット検出）**: 局所最大値とバックグラウンド除去を用いた自動スポット検出。
 - **Donut filter（ドーナツフィルタ）**: ドーナツ型フィルタを適用してリング状の回折特徴を強調。
@@ -26,7 +26,7 @@
 
 ## 指数付けパネル
 
-![指数付け](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDV2.splitContainer1.groupBoxIndex.png)
+![指数付け](cap-ja-auto/FormSpotIDV2.splitContainer1.groupBoxIndex.png)
 
 - **Crystal selection（結晶選択）**: 指数付けの候補として結晶リストのどの結晶を使用するか選択。
 - **Search（検索）**: 指数付けアルゴリズムを実行して最適な結晶と晶帯軸を検索。
@@ -37,7 +37,7 @@
 
 ## 光学系パネル
 
-![光学系](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDV2.splitContainer1.panel1.groupBoxOptics.png)
+![光学系](cap-ja-auto/FormSpotIDV2.splitContainer1.panel1.groupBoxOptics.png)
 
 ---
 

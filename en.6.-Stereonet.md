@@ -2,7 +2,7 @@
 
 **Stereonet** displays crystal plane and axis directions using stereographic projection.
 
-![Stereonet](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStereonet.png)
+![Stereonet](cap-en-auto/FormStereonet.png)
 
 [](https://user-images.githubusercontent.com/44538886/225527569-53d4af64-e7e4-49b3-904a-e49a7ef63170.mp4)
 
@@ -21,7 +21,7 @@ Save or copy in raster or vector format. Vector format allows editing font/line 
 
 ## Mode
 
-![Mode](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStereonet.panel3.groupBoxMode.png)
+![Mode](cap-en-auto/FormStereonet.panel3.groupBoxMode.png)
 
 - **Projection target** — **Axis**, **Plane**, or **Kikuchi line** pairs
 - **Projection method** — **Wulff** (equal-angle) or **Schmidt** (equal-area)
@@ -32,7 +32,7 @@ Save or copy in raster or vector format. Vector format allows editing font/line 
 
 ## Indices
 
-![Indices](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStereonet.panel3.groupBoxIndices.png)
+![Indices](cap-en-auto/FormStereonet.panel3.groupBoxIndices.png)
 
 - **Range**: specify [uvw] or {hkl} range
 - **Specified**: add individual indices, with optional crystallographic equivalents
@@ -40,22 +40,22 @@ Save or copy in raster or vector format. Vector format allows editing font/line 
 
 ## 3D Options
 
-![3D Options](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStereonet.panel3.panel3DOptions.png)
+![3D Options](cap-en-auto/FormStereonet.panel3.panel3DOptions.png)
 
 ## Tab menu
 
 ### Appearance
 
-![Appearance tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStereonet.tabControl.tabPage1.png)
+![Appearance tab](cap-en-auto/FormStereonet.tabControl.tabPage1.png)
 
 String size, point size, colour, outline.
 
 ### Great and Small Circle
 
-![Great and Small Circle tab](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStereonet.tabControl.tabPage2.png)
+![Great and Small Circle tab](cap-en-auto/FormStereonet.tabControl.tabPage2.png)
 
 Specify by zone axis or crystal plane indices.
 
 ### Wave Length
 
-![Wave Length](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormStereonet.tabControl.tabPage4.waveLengthControl.png)
+![Wave Length](cap-en-manual/FormStereonet.tabControl.tabPage4.waveLengthControl.png)

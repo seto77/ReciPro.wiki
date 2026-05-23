@@ -4,13 +4,13 @@
 
 このウィンドウを開くには、[[回折シミュレータ|ja.7. Diffraction simulator]]の入射ビームモードで**Convergence (CBED)**を選択し、**Simulate**をクリックします。
 
-![CBEDシミュレーション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormDiffractionSimulatorCBED.png)
+![CBEDシミュレーション](cap-ja-auto/FormDiffractionSimulatorCBED.png)
 
 ---
 
 ## 入力パラメータ
 
-![入力パラメータ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormDiffractionSimulatorCBED.groupBoxInputParameters.png)
+![入力パラメータ](cap-ja-auto/FormDiffractionSimulatorCBED.groupBoxInputParameters.png)
 
 ### モード
 - **CBED**: 標準的な収束ビームパターン。各ディスクは一つの反射に対応し、透過ディスク (000) が中心にあります。
@@ -50,7 +50,7 @@
 
 ## 出力コントロール
 
-![出力コントロール](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormDiffractionSimulatorCBED.groupBoxOutput.png)
+![出力コントロール](cap-ja-auto/FormDiffractionSimulatorCBED.groupBoxOutput.png)
 
 ### 表示モード
 - **All disks**: すべてのディスクを含む完全なCBEDパターンを表示。

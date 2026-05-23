@@ -9,7 +9,7 @@ Please cite, when using AMCSD:
 
 > Downs, R.T. and Hall-Wallace, M. (2003) The American Mineralogist Crystal Structure Database. *American Mineralogist* **88**, 247-250.
 
-![Crystal Database](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormCrystalDatabase.png)
+![Crystal Database](cap-en-auto/FormCrystalDatabase.png)
 
 [How to search for crystals in the embedded database](https://user-images.githubusercontent.com/44538886/218979766-b9596f88-79d0-4b1f-b234-4288e62393c7.mp4)
 
@@ -17,7 +17,7 @@ Please cite, when using AMCSD:
 
 ## Table
 
-![Crystal Database Table](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormCrystalDatabase.crystalDatabaseControl.png)
+![Crystal Database Table](cap-en-auto/FormCrystalDatabase.crystalDatabaseControl.png)
 
 Displays crystals matching search criteria. Select a crystal to transfer to Main window's Crystal Information. Press **Add** or **Replace** to add to Crystal List.
 
@@ -25,7 +25,7 @@ Displays crystals matching search criteria. Select a crystal to transfer to Main
 
 ## Search options
 
-![Search options](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormCrystalDatabase.panelSearch.searchCrystalControl.png)
+![Search options](cap-en-auto/FormCrystalDatabase.panelSearch.searchCrystalControl.png)
 
 | Criterion | Description |
 |-----------|-------------|
@@ -39,4 +39,4 @@ Displays crystals matching search criteria. Select a crystal to transfer to Main
 
 ### Cell parameter search
 
-![Cell parameter search](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormCrystalDatabase.panelSearch.searchCrystalControl.flowLayoutPanel1.groupBoxCellParameter.png)
+![Cell parameter search](cap-en-auto/FormCrystalDatabase.panelSearch.searchCrystalControl.flowLayoutPanel1.groupBoxCellParameter.png)

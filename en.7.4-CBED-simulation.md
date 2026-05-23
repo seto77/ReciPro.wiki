@@ -4,13 +4,13 @@
 
 To open this window, select **Convergence (CBED)** in the incident beam mode of the [[Diffraction Simulator|en.7. Diffraction simulator]], then click **Simulate**.
 
-![CBED Simulation](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulatorCBED.png)
+![CBED Simulation](cap-en-auto/FormDiffractionSimulatorCBED.png)
 
 ---
 
 ## Input parameters
 
-![Input parameters](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulatorCBED.groupBoxInputParameters.png)
+![Input parameters](cap-en-auto/FormDiffractionSimulatorCBED.groupBoxInputParameters.png)
 
 ### Mode
 - **CBED**: Standard convergent-beam pattern where each disk corresponds to one reflection. The transmitted disk (000) is at the center.
@@ -51,7 +51,7 @@ Click **Simulate** to start the CBED simulation. A progress bar shows the percen
 
 ## Output controls
 
-![Output controls](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormDiffractionSimulatorCBED.groupBoxOutput.png)
+![Output controls](cap-en-auto/FormDiffractionSimulatorCBED.groupBoxOutput.png)
 
 After the calculation completes, the output panel becomes available:
 

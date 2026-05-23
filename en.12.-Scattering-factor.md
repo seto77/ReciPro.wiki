@@ -2,10 +2,10 @@
 
 **Scattering Factor** lists crystal planes and calculates structure factors for the selected crystal.
 
-![Scattering Factor](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormScatteringFactor.png)
+![Scattering Factor](cap-en-auto/FormScatteringFactor.png)
 
 ---
 
 ## Wave Length Control
 
-![Wave Length Control](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormScatteringFactor.waveLengthControl1.png)
+![Wave Length Control](cap-en-manual/FormScatteringFactor.waveLengthControl1.png)

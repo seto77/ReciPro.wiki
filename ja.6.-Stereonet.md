@@ -2,7 +2,7 @@
 
 **Stereonet** は、結晶面や晶帯軸の方向をステレオネット投影で表示します。
 
-![ステレオネット](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStereonet.png)
+![ステレオネット](cap-ja-auto/FormStereonet.png)
 
 [](https://user-images.githubusercontent.com/44538886/225527569-53d4af64-e7e4-49b3-904a-e49a7ef63170.mp4)
 
@@ -34,7 +34,7 @@
 
 ## モード
 
-![モード](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStereonet.panel3.groupBoxMode.png)
+![モード](cap-ja-auto/FormStereonet.panel3.groupBoxMode.png)
 
 ### 投影対象
 **結晶軸**（晶帯軸 [*uvw*]）・**結晶面**（{*hkl*}）・**菊池線**（菊池線ペア）を選択。指数ラベルの表示、構造因子による重み付けも設定できます。
@@ -54,7 +54,7 @@
 
 ## 指数 (Indices)
 
-![指数](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStereonet.panel3.groupBoxIndices.png)
+![指数](cap-ja-auto/FormStereonet.panel3.groupBoxIndices.png)
 
 描画する結晶面/晶帯軸を設定します。
 
@@ -70,7 +70,7 @@
 
 ## 3Dオプション
 
-![3Dオプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStereonet.panel3.panel3DOptions.png)
+![3Dオプション](cap-ja-auto/FormStereonet.panel3.panel3DOptions.png)
 
 ---
 
@@ -78,7 +78,7 @@
 
 ### 外観 (Appearance)
 
-![外観タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStereonet.tabControl.tabPage1.png)
+![外観タブ](cap-ja-auto/FormStereonet.tabControl.tabPage1.png)
 
 | 設定 | 説明 |
 |------|------|
@@ -89,10 +89,10 @@
 
 ### 大円と小円 (Great and Small Circle)
 
-![大円と小円タブ](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStereonet.tabControl.tabPage2.png)
+![大円と小円タブ](cap-ja-auto/FormStereonet.tabControl.tabPage2.png)
 
 大円や小円を描画します。晶帯軸指数または2つの結晶面指数で指定します。
 
 ### 波長 (Wave Length)
 
-![波長](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormStereonet.tabControl.tabPage4.waveLengthControl.png)
+![波長](cap-ja-manual/FormStereonet.tabControl.tabPage4.waveLengthControl.png)
