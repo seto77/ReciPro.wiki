@@ -21,7 +21,7 @@ The top-left panel lists, for the current space group:
 
 ## Geometrics Calculation
 
-![Geometrics Calculation](cap-en-auto/FormSymmetryInformation.png)
+![Geometrics Calculation](cap-en-auto/FormSymmetryInformation.panel2.tabControl.tabPageGeometrics.png)
 
 Enter two planes (*h₁k₁l₁*, *h₂k₂l₂*) or two axes (*u₁v₁w₁*, *u₂v₂w₂*) to obtain:
 

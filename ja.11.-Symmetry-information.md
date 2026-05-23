@@ -23,6 +23,8 @@
 
 ## Geometrics Calculation（幾何計算）
 
+![幾何計算](cap-en-auto/FormSymmetryInformation.panel2.tabControl.tabPageGeometrics.png)
+
 2つの面（*h₁k₁l₁*, *h₂k₂l₂*）または2つの軸（*u₁v₁w₁*, *u₂v₂w₂*）を入力すると、次が得られます。
 
 - 各面の面間隔／各軸の長さ
