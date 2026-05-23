@@ -2,6 +2,8 @@
 
 This window represents the rotational state of a crystal as a 3×3 matrix and converts between different Eulerian coordinate systems.
 
+![Rotation Geometry](cap-en-auto/FormRotationMatrix.png)
+
 ReciPro uses three Euler angles — **Ψ**, **θ**, and **Φ** — applied in **Z–X–Z** order. However, this convention does not necessarily match the goniometer axes of your actual instrument. The **Rotation Geometry** window lets you convert ReciPro's Euler angles to an arbitrarily defined coordinate system, supporting goniometer adjustment in the laboratory.
 
 ---

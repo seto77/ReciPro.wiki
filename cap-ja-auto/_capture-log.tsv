@@ -1,84 +1,79 @@
-07:40:14.823	capture start -> C:\Users\seto\source\repos\ReciPro.wiki\cap-ja-auto
-07:40:14.833	==================================================================================
-07:40:14.833	[CAUTION] Capture uses CopyFromScreen. Keep the screen VISIBLE and FOCUSED until done.
-07:40:14.833	          Over Remote Desktop (RDP): keep the RDP window in the foreground, and do NOT
-07:40:14.833	          minimize or disconnect. A hidden/minimized session yields blank/failed shots.
-07:40:14.833	[注意] 画面キャプチャ中はウィンドウを前面・表示のまま保ってください。RDP の場合は RDP ウィンドウを
-07:40:14.833	       前面に出したまま最小化・切断しないでください (非表示だと撮影が失敗/真っ黒になります)。
-07:40:14.833	==================================================================================
-07:40:14.873	24 form types (parameterless ctor)
-07:40:25.602	FormMain	INFO	capture crystal=MgAl2O4 (spinel)
-07:40:27.958	FormMain	OK	753x786	Crops=14
-07:40:28.896	FormAtom	OK	469x230	Crops=0
-07:40:29.053		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:30.869	FormCrystalDatabase	OK	917x432	Crops=5
-07:40:30.871		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:31.019		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:31.899	FormCTF	OK	714x518	Crops=0
-07:40:31.901		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:33.778		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:37.114	FormDiffractionSimulator	OK	834x807	Crops=14
-07:40:37.119		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:37.454		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:38.397	FormDiffractionSimulatorCBED	OK	789x233	Crops=2
-07:40:38.399		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:38.769		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:39.719	FormDiffractionSimulatorDynamicCompression	OK	558x824	Crops=0
-07:40:40.864	FormDiffractionSimulatorGeometry	OK	625x230	Crops=2
-07:40:41.107		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:40:42.209	FormDiffractionSimulatorHolder	OK	602x545	Crops=4
-07:40:43.156	FormDiffractionSpotInfo	OK	1147x624	Crops=0
-07:40:44.681	FormEBSD	INFO	triggered EBSD master pattern build
-07:40:57.566		ThreadException	GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:40:58.482		ThreadException	GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:41:00.888	FormEBSD	WARN	GL render glControlAxes: GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:41:05.930	FormEBSD	WARN	GL render glControlAxes: GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:41:05.965	FormEBSD	INFO	screen stable after ~20s
-07:41:06.015	FormEBSD	WARN	GL render glControlAxes: GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:41:06.514	FormEBSD	OK	1430x761	Crops=0
-07:41:06.728		ThreadException	GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:41:06.746		ThreadException	GLFWException: WGL: Failed to clear current context: 繝上Φ繝峨Ν縺檎┌蜉ｹ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:41:08.333	FormImageSimulator	INFO	triggered image simulation
-07:41:18.400	FormImageSimulator	INFO	screen stable after ~10s
-07:41:20.643	FormImageSimulator	OK	926x844	Crops=15
-07:41:21.648	FormMovie	OK	178x442	Crops=0
-07:41:23.669		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:23.670		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:23.670		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:23.802		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:23.815	FormPolycrystallineDiffractionSimulator	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-07:41:24.764	FormPolycrystallineDiffractionSimulator	OK	1540x965	Crops=0
-07:41:24.766		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:24.804		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:25.677	FormPresets	OK	243x351	Crops=0
-07:41:25.679		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:26.551	FormResolution	OK	304x127	Crops=0
-07:41:26.690		ThreadException	GLFWException: WGL: Failed to make context current: 繝上Φ繝峨Ν縺檎┌蜉ｹ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
-07:41:26.941		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:26.958	FormRotationMatrix	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-07:41:27.901	FormRotationMatrix	OK	950x422	Crops=0
-07:41:27.904		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:28.997	FormSpotIDv1	OK	395x581	Crops=0
-07:41:28.999		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:29.962	FormSpotIDv1Results	OK	978x373	Crops=0
-07:41:31.992	FormSpotIDV2	OK	1287x859	Crops=3
-07:41:31.995		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:32.198		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:33.089	FormSpotIDv2Details	OK	921x506	Crops=0
-07:41:33.091		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:33.419		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:33.437	FormStereonet	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-07:41:33.463		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:34.929	FormStereonet	OK	926x878	Crops=5
-07:41:34.931		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:35.369		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:35.386	FormStructureViewer	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-07:41:36.592	FormStructureViewer	WARN	crop tabPageAtom: NullReferenceException: Object reference not set to an instance of an object.
-07:41:40.082	FormStructureViewer	OK	572x844	Crops=11
-07:41:40.085		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-07:41:42.058	FormTrajectory	INFO	prepared trajectory simulation
-07:41:42.804	FormTrajectory	OK	1276x719	Crops=6
-07:41:45.865	FormSymmetryInformation	OK	1030x799	Crops=3
-07:41:46.807	FormScatteringFactor	OK	884x430	Crops=0
-07:41:51.678	FormStructureViewer	OK	572x844	Crops=13
-07:41:51.923	done: ok=27 fail=0
+08:13:15.413	capture start -> C:\Users\seto\source\repos\ReciPro.wiki\cap-ja-auto
+08:13:15.422	==================================================================================
+08:13:15.422	[CAUTION] Capture uses CopyFromScreen. Keep the screen VISIBLE and FOCUSED until done.
+08:13:15.422	          Over Remote Desktop (RDP): keep the RDP window in the foreground, and do NOT
+08:13:15.422	          minimize or disconnect. A hidden/minimized session yields blank/failed shots.
+08:13:15.422	[注意] 画面キャプチャ中はウィンドウを前面・表示のまま保ってください。RDP の場合は RDP ウィンドウを
+08:13:15.422	       前面に出したまま最小化・切断しないでください (非表示だと撮影が失敗/真っ黒になります)。
+08:13:15.422	==================================================================================
+08:13:15.466	24 form types (parameterless ctor)
+08:13:25.616	FormMain	INFO	capture crystal=MgAl2O4 (spinel)
+08:13:27.927	FormMain	OK	753x786	Crops=14
+08:13:28.865	FormAtom	OK	469x230	Crops=0
+08:13:28.998		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:30.809	FormCrystalDatabase	OK	917x432	Crops=5
+08:13:30.811		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:30.963		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:31.838	FormCTF	OK	714x518	Crops=0
+08:13:31.841		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:33.132		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:36.519	FormDiffractionSimulator	OK	834x807	Crops=14
+08:13:36.523		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:36.796		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:37.742	FormDiffractionSimulatorCBED	OK	789x233	Crops=2
+08:13:37.744		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:38.007		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:38.965	FormDiffractionSimulatorDynamicCompression	OK	558x824	Crops=0
+08:13:40.115	FormDiffractionSimulatorGeometry	OK	625x230	Crops=2
+08:13:40.325		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:13:41.425	FormDiffractionSimulatorHolder	OK	602x545	Crops=4
+08:13:42.406	FormDiffractionSpotInfo	OK	1147x624	Crops=0
+08:13:43.894	FormEBSD	INFO	triggered EBSD master pattern build
+08:13:56.577		ThreadException	GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:13:57.461		ThreadException	GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:13:59.276	FormEBSD	WARN	GL render glControlAxes: GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:14:04.322	FormEBSD	WARN	GL render glControlAxes: GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:14:04.340	FormEBSD	INFO	screen stable after ~20s
+08:14:04.387	FormEBSD	WARN	GL render glControlAxes: GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:14:04.890	FormEBSD	OK	1430x761	Crops=0
+08:14:05.106		ThreadException	GLFWException: WGL: Failed to make context current: 隕∵ｱゅ＆繧後◆繝ｪ繧ｽ繝ｼ繧ｹ縺ｯ菴ｿ逕ｨ荳ｭ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:14:05.123		ThreadException	GLFWException: WGL: Failed to clear current context: 繝上Φ繝峨Ν縺檎┌蜉ｹ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:14:06.516	FormImageSimulator	INFO	triggered image simulation
+08:14:16.618	FormImageSimulator	INFO	screen stable after ~10s
+08:14:18.800	FormImageSimulator	OK	926x844	Crops=15
+08:14:19.834	FormMovie	OK	178x442	Crops=0
+08:14:21.566		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:21.567		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:21.567		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:21.719		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:21.736	FormPolycrystallineDiffractionSimulator	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+08:14:22.669	FormPolycrystallineDiffractionSimulator	OK	1540x965	Crops=0
+08:14:22.673		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:22.705		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:23.553	FormPresets	OK	243x351	Crops=0
+08:14:23.555		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:24.458	FormResolution	OK	304x127	Crops=0
+08:14:24.591		ThreadException	GLFWException: WGL: Failed to make context current: 繝上Φ繝峨Ν縺檎┌蜉ｹ縺ｧ縺吶・ (this is thrown from OpenTKs default GLFW error handler, if you find this exception inconvenient set your own error callback using GLFWProvider.SetErrorCallback)
+08:14:25.293	FormRotationMatrix	INFO	prepared rotation geometry
+08:14:25.776	FormRotationMatrix	OK	950x422	Crops=0
+08:14:26.808	FormSpotIDv1	OK	395x581	Crops=0
+08:14:26.810		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:27.744	FormSpotIDv1Results	OK	978x373	Crops=0
+08:14:29.460	FormSpotIDV2	OK	1287x859	Crops=3
+08:14:29.463		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:29.636		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:30.527	FormSpotIDv2Details	OK	921x506	Crops=0
+08:14:30.529		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:31.461	FormStereonet	INFO	prepared stereonet plot
+08:14:33.301	FormStereonet	OK	926x878	Crops=6
+08:14:33.707		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:33.722	FormStructureViewer	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+08:14:34.903	FormStructureViewer	WARN	crop tabPageAtom: NullReferenceException: Object reference not set to an instance of an object.
+08:14:38.394	FormStructureViewer	OK	572x844	Crops=11
+08:14:38.398		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+08:14:40.332	FormTrajectory	INFO	prepared trajectory simulation
+08:14:41.086	FormTrajectory	OK	1276x719	Crops=6
+08:14:44.084	FormSymmetryInformation	OK	1030x799	Crops=3
+08:14:45.083	FormScatteringFactor	OK	884x430	Crops=1
+08:14:49.741	FormStructureViewer	OK	572x844	Crops=13
+08:14:49.948	done: ok=27 fail=0

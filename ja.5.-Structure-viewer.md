@@ -2,6 +2,8 @@
 
 **Structure Viewer** は、選択した結晶をOpenGLを使って3次元的に描画します。
 
+![結晶構造ビューア](cap-ja-auto/FormStructureViewer.png)
+
 [](https://user-images.githubusercontent.com/44538886/225242717-879da50c-0e84-487f-aace-eb6ed835dcc4.mp4)
 
 ---
