@@ -8,7 +8,6 @@
 
 ## File menu
 
-![File menu](cap-en-manual/FormSpotIDV2.menuStrip.fileToolStripMenuItem.png)
 
 ---
 

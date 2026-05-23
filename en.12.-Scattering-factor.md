@@ -8,4 +8,3 @@
 
 ## Wave Length Control
 
-![Wave Length Control](cap-en-manual/FormScatteringFactor.waveLengthControl1.png)

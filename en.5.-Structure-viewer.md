@@ -28,13 +28,11 @@ The **Size (W×H)** box at the top right of the window sets the pixel size used 
 
 ### File menu
 
-![File menu](cap-en-manual/FormStructureViewer.panelTop.menuStrip1.saveImageToolStripMenuItem.png)
 
 Save image, copy to clipboard (Ctrl+Shift+C), save movie (MP4).
 
 ### Tool menu
 
-![Tool menu](cap-en-manual/FormStructureViewer.panelTop.menuStrip1.toolToolStripMenuItem.png)
 
 ---
 

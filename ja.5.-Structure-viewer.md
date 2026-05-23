@@ -26,11 +26,10 @@
 
 ## メニューバー
 
-![メニューバー](cap-ja-manual/FormStructureViewer.menuStrip1.png)
+![メニューバー](cap-ja-auto/FormStructureViewer.panelTop.menuStrip1.png)
 
 ### ファイルメニュー
 
-![ファイルメニュー](cap-ja-manual/FormStructureViewer.menuStrip1.saveImageToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -41,7 +40,6 @@
 
 ### ツールメニュー
 
-![ツールメニュー](cap-ja-manual/FormStructureViewer.menuStrip1.toolToolStripMenuItem.png)
 
 ---
 

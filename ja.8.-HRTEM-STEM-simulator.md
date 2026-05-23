@@ -10,11 +10,9 @@
 
 ## ファイルメニュー
 
-![ファイルメニュー](cap-ja-manual/FormImageSimulator.menuStrip1.fileToolStripMenuItem.png)
 
 ### ヘルプメニュー
 
-![ヘルプメニュー](cap-ja-manual/FormImageSimulator.menuStrip1.helpToolStripMenuItem.png)
 
 ---
 

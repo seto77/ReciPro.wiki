@@ -28,7 +28,6 @@
 
 ## ファイルメニュー
 
-![ファイルメニュー](cap-ja-manual/FormDiffractionSimulator.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -37,7 +36,6 @@
 
 ### プリセット
 
-![プリセット](cap-ja-manual/FormDiffractionSimulator.toolStripContainer1.menuStrip1.presetToolStripMenuItem.png)
 
 ---
 

@@ -28,7 +28,6 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### ファイル
 
-![ファイルメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -42,7 +41,6 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### オプション
 
-![オプションメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.optionToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -59,7 +57,6 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### ヘルプ
 
-![ヘルプメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.helpToolStripMenuItem.png)
 
 | メニュー項目 | 説明 |
 |-------------|------|
@@ -75,11 +72,9 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ### Language
 
-![Languageメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.languageToolStripMenuItem.png)
 
 ### マクロ
 
-![マクロメニュー](cap-ja-manual/FormMain.toolStripContainer1.menuStrip1.macroToolStripMenuItem.png)
 
 ---
 

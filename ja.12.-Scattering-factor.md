@@ -8,4 +8,3 @@
 
 ## 波長コントロール
 
-![波長コントロール](cap-ja-manual/FormScatteringFactor.waveLengthControl1.png)

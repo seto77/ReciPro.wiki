@@ -58,4 +58,3 @@ Specify by zone axis or crystal plane indices.
 
 ### Wave Length
 
-![Wave Length](cap-en-manual/FormStereonet.tabControl.tabPage4.waveLengthControl.png)

@@ -95,4 +95,3 @@
 
 ### 波長 (Wave Length)
 
-![波長](cap-ja-manual/FormStereonet.tabControl.tabPage4.waveLengthControl.png)

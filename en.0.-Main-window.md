@@ -26,7 +26,6 @@ The vertical button strip on the right launches the analysis and simulation wind
 
 ### File
 
-![File menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
 
 | Menu item | Description |
 |-----------|-------------|
@@ -40,7 +39,6 @@ The vertical button strip on the right launches the analysis and simulation wind
 
 ### Option
 
-![Option menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.optionToolStripMenuItem.png)
 
 | Menu item | Description |
 |-----------|-------------|
@@ -59,17 +57,14 @@ The vertical button strip on the right launches the analysis and simulation wind
 
 ### Help
 
-![Help menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.helpToolStripMenuItem.png)
 
 Check for updates, hints, version history, license, GitHub repository, bug/feature reports, and online help — **Help (Web)** and **Help (Wiki)**. Language is switched from the separate **Language** menu (English/Japanese, requires restart).
 
 ### Language
 
-![Language menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.languageToolStripMenuItem.png)
 
 ### Macro
 
-![Macro menu](cap-en-manual/FormMain.toolStripContainer1.menuStrip1.macroToolStripMenuItem.png)
 
 ---
 

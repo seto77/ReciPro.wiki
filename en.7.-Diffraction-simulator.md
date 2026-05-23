@@ -22,11 +22,9 @@
 
 ## File menu
 
-![File menu](cap-en-manual/FormDiffractionSimulator.toolStripContainer1.menuStrip1.fileToolStripMenuItem.png)
 
 ### Preset
 
-![Preset menu](cap-en-manual/FormDiffractionSimulator.toolStripContainer1.menuStrip1.presetToolStripMenuItem.png)
 
 ---
 
