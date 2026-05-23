@@ -1,78 +1,78 @@
-22:21:34.562	capture start -> C:/Users/seto/source/repos/ReciPro.wiki/cap-ja-auto
-22:21:34.581	24 form types (parameterless ctor)
-22:21:46.349	FormMain	INFO	capture crystal=MgAl2O4 (spinel)
-22:21:47.380	FormMain	OK	767x793	OpenGL=1	Crops=14
-22:21:47.471	FormAtom	OK	483x237	OpenGL=0	Crops=0
-22:21:47.631		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:47.918	FormCrystalDatabase	OK	931x439	OpenGL=0	Crops=5
-22:21:47.918		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:47.996		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:48.004		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:48.004		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:48.022	FormCTF	OK	728x525	OpenGL=0	Crops=0
-22:21:48.022		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:50.788		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:50.798		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:50.798		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:50.798		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:50.798		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:50.799		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:51.237	FormDiffractionSimulator	OK	848x814	OpenGL=0	Crops=14
-22:21:51.237		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:51.636		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:51.713	FormDiffractionSimulatorCBED	OK	803x240	OpenGL=0	Crops=2
-22:21:51.714		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:52.262		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:52.331	FormDiffractionSimulatorDynamicCompression	OK	572x831	OpenGL=0	Crops=0
-22:21:52.666	FormDiffractionSimulatorGeometry	OK	639x237	OpenGL=0	Crops=2
-22:21:53.012		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:53.148	FormDiffractionSimulatorHolder	OK	616x552	OpenGL=0	Crops=4
-22:21:53.257	FormDiffractionSpotInfo	OK	1161x631	OpenGL=0	Crops=0
-22:21:54.235		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:54.242	FormEBSD	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-22:21:54.416	FormEBSD	OK	1444x768	OpenGL=3	Crops=0
-22:21:54.417		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:55.786		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:55.796	FormImageSimulator	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-22:21:56.350	FormImageSimulator	OK	940x851	OpenGL=0	Crops=15
-22:21:56.351		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:56.549	FormMovie	OK	192x449	OpenGL=0	Crops=0
-22:21:59.768		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:59.769		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:59.769		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:59.965		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:21:59.970	FormPolycrystallineDiffractionSimulator	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-22:22:00.115	FormPolycrystallineDiffractionSimulator	OK	1554x972	OpenGL=0	Crops=0
-22:22:00.115		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:00.157		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:00.167	FormPresets	OK	257x358	OpenGL=0	Crops=0
-22:22:00.168		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:00.206	FormResolution	OK	318x134	OpenGL=0	Crops=0
-22:22:00.637		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:00.644	FormRotationMatrix	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-22:22:00.691	FormRotationMatrix	OK	964x429	OpenGL=6	Crops=0
-22:22:00.691		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:00.909	FormSpotIDv1	OK	409x588	OpenGL=0	Crops=0
-22:22:00.910		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:01.030	FormSpotIDv1Results	OK	992x380	OpenGL=0	Crops=0
-22:22:02.278	FormSpotIDV2	OK	1301x866	OpenGL=0	Crops=3
-22:22:02.278		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:02.524		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:02.549	FormSpotIDv2Details	OK	935x513	OpenGL=0	Crops=0
-22:22:02.549		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:02.968		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:02.975	FormStereonet	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-22:22:02.990		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:03.299	FormStereonet	OK	940x885	OpenGL=1	Crops=5
-22:22:03.299		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:03.685		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:03.695	FormStructureViewer	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
-22:22:03.792	FormStructureViewer	WARN	crop tabPageAtom: NullReferenceException: Object reference not set to an instance of an object.
-22:22:04.410	FormStructureViewer	OK	586x851	OpenGL=3	Crops=11
-22:22:04.410		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
-22:22:06.146	FormTrajectory	INFO	prepared trajectory simulation
-22:22:06.261	FormTrajectory	OK	1290x726	OpenGL=1	Crops=6
-22:22:08.179	FormSymmetryInformation	OK	1044x806	OpenGL=0	Crops=2
-22:22:08.270	FormScatteringFactor	OK	898x437	OpenGL=0	Crops=0
-22:22:10.520	FormStructureViewer	OK	638x819	OpenGL=8	Crops=13
-22:22:10.758	done: ok=27 fail=0
+23:47:43.115	capture start -> C:\Users\seto\source\repos\ReciPro.wiki\cap-ja-auto
+23:47:43.124	==================================================================================
+23:47:43.124	[CAUTION] Capture uses CopyFromScreen. Keep the screen VISIBLE and FOCUSED until done.
+23:47:43.124	          Over Remote Desktop (RDP): keep the RDP window in the foreground, and do NOT
+23:47:43.124	          minimize or disconnect. A hidden/minimized session yields blank/failed shots.
+23:47:43.124	[注意] 画面キャプチャ中はウィンドウを前面・表示のまま保ってください。RDP の場合は RDP ウィンドウを
+23:47:43.124	       前面に出したまま最小化・切断しないでください (非表示だと撮影が失敗/真っ黒になります)。
+23:47:43.124	==================================================================================
+23:47:43.142	24 form types (parameterless ctor)
+23:47:53.632	FormMain	INFO	capture crystal=MgAl2O4 (spinel)
+23:47:56.008	FormMain	OK	753x786	Crops=14
+23:47:56.947	FormAtom	OK	469x230	Crops=0
+23:47:57.093		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:47:58.920	FormCrystalDatabase	OK	917x432	Crops=5
+23:47:58.922		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:47:59.069		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:47:59.919	FormCTF	OK	714x518	Crops=0
+23:47:59.921		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:01.777		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:05.165	FormDiffractionSimulator	OK	834x807	Crops=14
+23:48:05.168		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:05.477		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:06.417	FormDiffractionSimulatorCBED	OK	789x233	Crops=2
+23:48:06.419		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:06.786		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:07.734	FormDiffractionSimulatorDynamicCompression	OK	558x824	Crops=0
+23:48:08.882	FormDiffractionSimulatorGeometry	OK	625x230	Crops=2
+23:48:09.116		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:10.198	FormDiffractionSimulatorHolder	OK	602x545	Crops=4
+23:48:11.143	FormDiffractionSpotInfo	OK	1147x624	Crops=0
+23:48:11.814		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:11.845	FormEBSD	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+23:48:12.871	FormEBSD	OK	1430x761	Crops=0
+23:48:12.873		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:13.876		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:13.911	FormImageSimulator	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+23:48:16.634	FormImageSimulator	OK	926x844	Crops=15
+23:48:16.638		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:17.635	FormMovie	OK	178x442	Crops=0
+23:48:19.672		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:19.673		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:19.673		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:19.821		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:19.834	FormPolycrystallineDiffractionSimulator	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+23:48:20.753	FormPolycrystallineDiffractionSimulator	OK	1540x965	Crops=0
+23:48:20.756		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:20.789		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:21.634	FormPresets	OK	243x351	Crops=0
+23:48:21.636		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:22.509	FormResolution	OK	304x127	Crops=0
+23:48:22.890		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:22.907	FormRotationMatrix	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+23:48:23.827	FormRotationMatrix	OK	950x422	Crops=0
+23:48:23.829		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:24.861	FormSpotIDv1	OK	395x581	Crops=0
+23:48:24.863		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:25.826	FormSpotIDv1Results	OK	978x373	Crops=0
+23:48:27.762	FormSpotIDV2	OK	1287x859	Crops=3
+23:48:27.764		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:27.961		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:28.859	FormSpotIDv2Details	OK	921x506	Crops=0
+23:48:28.862		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:29.171		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:29.193	FormStereonet	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+23:48:29.219		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:30.700	FormStereonet	OK	926x878	Crops=5
+23:48:30.703		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:31.110		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:31.127	FormStructureViewer	WARN	Show: NullReferenceException: Object reference not set to an instance of an object.
+23:48:32.329	FormStructureViewer	WARN	crop tabPageAtom: NullReferenceException: Object reference not set to an instance of an object.
+23:48:35.789	FormStructureViewer	OK	572x844	Crops=11
+23:48:35.793		ThreadException	NullReferenceException: Object reference not set to an instance of an object.
+23:48:38.139	FormTrajectory	INFO	prepared trajectory simulation
+23:48:38.886	FormTrajectory	OK	1276x719	Crops=6
+23:48:41.948	FormSymmetryInformation	OK	1030x799	Crops=2
+23:48:42.889	FormScatteringFactor	OK	884x430	Crops=0
+23:48:47.666	FormStructureViewer	OK	572x844	Crops=13
+23:48:47.887	done: ok=27 fail=0
