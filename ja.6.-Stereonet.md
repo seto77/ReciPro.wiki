@@ -95,3 +95,7 @@
 
 ### 波長 (Wave Length)
 
+![波長タブ](cap-ja-auto/FormStereonet.tabControl.tabPage4.png)
+
+投影に用いる線源 (X線 / 電子線 / 中性子線) と波長 (またはエネルギー) を設定します。
+

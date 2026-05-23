@@ -58,3 +58,7 @@ Specify by zone axis or crystal plane indices.
 
 ### Wave Length
 
+![Wave Length tab](cap-en-auto/FormStereonet.tabControl.tabPage4.png)
+
+Set the wave source (X-ray / electron / neutron) and the wavelength or energy used for the projection.
+
