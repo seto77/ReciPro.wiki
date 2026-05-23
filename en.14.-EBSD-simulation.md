@@ -10,7 +10,7 @@ The window has three columns: simulation settings (left), the EBSD pattern (cent
 
 ## SEM & sample conditions
 
-- **Energy** (kV) / wavelength of the incident beam
+- **Energy** (keV) / wavelength of the incident beam
 - **Sample tilt** (typically 70°)
 
 A 3D view shows the sample, detector, and reference directions; the buttons **Bird's-Eye View**, **Surface Normal**, **X Axis (Rotation Axis)** and **Z Axis (beam direction)** snap the view to standard directions.

@@ -37,7 +37,7 @@
 
 ## 光学系パネル
 
-![光学系](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDV2.splitContainer1.groupBoxOptics.png)
+![光学系](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormSpotIDV2.splitContainer1.panel1.groupBoxOptics.png)
 
 ---
 

@@ -37,7 +37,7 @@
 
 ## Optics panel
 
-![Optics](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDV2.splitContainer1.groupBoxOptics.png)
+![Optics](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormSpotIDV2.splitContainer1.panel1.groupBoxOptics.png)
 
 ---
 

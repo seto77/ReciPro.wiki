@@ -16,7 +16,7 @@ Beam energy, number of incident electrons, sample/material, and other Monte-Carl
 
 ## Stereonet Options
 
-![Stereonet Options](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormTrajectory.panelStereonetOptions.png)
+![Stereonet Options](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-en/FormTrajectory.panelDrawingOptions.png)
 
 Display options for the angular distribution drawn on the stereographic projection.
 

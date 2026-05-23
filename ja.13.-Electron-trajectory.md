@@ -16,7 +16,7 @@
 
 ## ステレオネットオプション
 
-![ステレオネットオプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormTrajectory.panelStereonetOptions.png)
+![ステレオネットオプション](https://raw.githubusercontent.com/seto77/ReciPro/master/ReciPro/doc/cap-ja/FormTrajectory.panelDrawingOptions.png)
 
 ステレオネット投影に描画する角度分布の表示オプション。
 
