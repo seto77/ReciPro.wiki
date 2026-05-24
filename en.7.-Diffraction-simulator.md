@@ -54,6 +54,10 @@ Includes the rotation-sensitivity slider and the **TEM holder simulation** butto
 
 Opens a window that links the diffraction pattern to a double-tilt (or rotation) **TEM holder**: set the holder tilt angles and the pattern/orientation updates accordingly, and the reachable orientations can be shown on a stereonet. Added in v4.914.
 
+![TEM holder simulation](cap-en-auto/FormDiffractionSimulatorHolder.png)
+
+The stereonet (left) plots crystal axes/zone axes with the holder's tilt directions (Tilt-X, Tilt-Y arrows). Set the primary/secondary tilt angles under **Holder angles**; **Link to Current Direction** couples the holder to the current crystal orientation, and the TEM-specific settings define each tilt axis direction and polarity for your instrument.
+
 ### Detector geometry
 
 ![Detector geometry](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.panelDetectorAndMisc.groupBoxDetectorGeometry.png)
@@ -140,4 +144,8 @@ See [[Appendix A2. Detector Coordinate System|en.Appendix A2. Detector Coordinat
 
 ## Diffraction spot information
 
-Detailed Bethe dynamical theory spot data with schematic.
+Detailed Bethe dynamical theory spot data with schematic. Open it with the **Spot Details** button (intensity-calculation panel) or the **Details** check box.
+
+![Diffraction spot information](cap-en-auto/FormDiffractionSpotInfo.png)
+
+The schematic (top left) defines, on the Ewald sphere, the excitation error *S_g* and the auxiliary quantities *P_g* / *Q_g*. The table lists, per reflection *hkl*: the reciprocal vector components and |g|, the d-spacing, the crystal-potential Fourier coefficients (*U_g* / *V_g*, real and imaginary — the imaginary part is the absorption potential for thermal diffuse scattering), the excitation error *S_g*, and the dynamical diffracted-wave amplitude Φ with |Φ|². Use **Copy to clipboard** to export the table.
