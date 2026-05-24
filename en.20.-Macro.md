@@ -2,6 +2,10 @@
 
 ReciPro includes an **IronPython**-based macro system for automating crystal operations, diffraction simulations, and image simulations through scripting.
 
+![Macro editor](cap-en-auto/FormMacro.png)
+
+The screenshot above has **Show samples** turned on, displaying the built-in sample macros. The macro list is on the left, the code editor on the right, and a built-in-function help table at the bottom.
+
 ---
 
 ## Overview
@@ -23,10 +27,15 @@ The macro editor has four main areas:
 | **Macro list** (left) | Stored macros. `Add` appends a new macro, `Replace` overwrites the selected one, `Delete` removes it. Up/Down reorder. |
 | **Name field** (top) | Identifier of the macro being edited. |
 | **Code area** (right) | Python code editor with line-number gutter, auto-indent, syntax help popup. |
-| **Status bar** (bottom) | Shows the current caret position as `Line N, Col M`. |
+| **Built-in function table** (bottom) | List of the built-in functions/properties provided by ReciPro, with a Help description for each. A reference while writing code. |
+| **Status bar** (very bottom) | Shows the current caret position as `Line N, Col M`. |
 | **Debug panel** (visible during Step execution) | Lists local variables at the current line. |
 
 The title bar shows **`Macro*`** (with an asterisk) while there are unsaved edits, and reverts to **`Macro`** after Add / Replace / Ctrl+S.
+
+### Sample macros
+
+Turning on **Show samples** (top-left) temporarily replaces your macro list with the built-in sample macros (basic loop and conditionals, math functions, rotation/alignment, scanning the crystal list, diffraction/image simulation, tilt/energy series, spot info, and more). The samples are read-only and shown in the current UI language; use them for learning or as a starting point to copy. Turning it off restores your own macros.
 
 ---
 
