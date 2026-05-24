@@ -66,10 +66,10 @@ Turning on **Show samples** (top-left) temporarily replaces your macro list with
 
 Two run modes:
 
-- **Run**: Execute the code to the end. Errors pop up a dialog showing the Python traceback and highlight the offending line in the editor.
-- **Step by step**: Pause before each line. The debug panel shows local variables. Use `F10` (or the **Next** button) to advance, or **Cancel** to abort.
+- **Run macro**: Execute the code to the end. Errors pop up a dialog showing the Python traceback and highlight the offending line in the editor.
+- **Step by step**: Pause before each line. The debug panel shows local variables. Use `F10` (or the **Next step (F10)** button) to advance, or **Stop** to abort.
 
-**Cancel** only works during Step mode (standard Run cannot be interrupted because IronPython does not honour `CancellationToken` and everything runs on the UI thread).
+**Stop** only works during Step mode (standard Run macro execution cannot be interrupted because IronPython does not honour `CancellationToken` and everything runs on the UI thread).
 
 ---
 

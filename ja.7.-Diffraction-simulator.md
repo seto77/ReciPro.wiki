@@ -20,7 +20,7 @@
 | 右クリック | ズームアウト |
 | 左ダブルクリック | 選択スポットの詳細情報表示 |
 
-**マウス位置**: カーソル位置に対応する情報が表示されます。**More details** をチェックするとより詳細な情報を表示。
+**マウス位置**: カーソル位置に対応する情報が表示されます。**詳細** をチェックするとより詳細な情報を表示。
 
 ---
 
@@ -43,11 +43,11 @@
 
 | ボタン | 説明 |
 |--------|------|
-| Spots | 回折スポットの表示/非表示 |
-| Kikuchi lines | 菊池線の表示/非表示 |
-| Debye rings | デバイリングの表示/非表示 |
-| Scale | スケール線の表示/非表示 |
-| Index / d / Distance / Excit. Err / \|Fg\| | スポットラベルの選択 |
+| 回折斑点 | 回折スポットの表示/非表示 |
+| 菊池線 | 菊池線の表示/非表示 |
+| デバイリング | デバイリングの表示/非表示 |
+| 目盛線 | スケール線の表示/非表示 |
+| 面指数 / d値 / 距離 / 励起誤差 / 構造因子 | スポットラベルの選択 |
 
 ---
 
@@ -57,7 +57,7 @@
 
 ![モニター](cap-ja-auto/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.groupBoxMonitor.png)
 
-- **Resolution**: 1ピクセルのサイズ (mm)。表示スケールのパラメータであり、マウスズームで変化。
+- **解像度**: 1ピクセルのサイズ (mm)。表示スケールのパラメータであり、マウスズームで変化。
 - **Size (W×H)**: 描画領域のピクセル数 (幅×高さ)。
 - **中心をセット / 中心を固定**: パターン中心の設定・固定。
 - **水平反転 / 垂直反転 / ネガティブ画像**: パターンの反転・白黒反転。
@@ -80,8 +80,8 @@
 
 ![検出器ジオメトリ](cap-ja-auto/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.panelDetectorAndMisc.groupBoxDetectorGeometry.png)
 
-- **Camera length 2**: 試料から検出器までの距離 (mm)。
-- **Detailed geometry**: 光学系設定ウィンドウを開く。
+- **カメラ長2**: 試料から検出器までの距離 (mm)。
+- **詳細**: 光学系設定ウィンドウを開く。
 
 ---
 
@@ -97,8 +97,7 @@
 
 ![菊池線タブ](cap-ja-auto/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageKikuchi.png)
 
-ツールバーで菊池線が有効の場合にアクティブ。
-- **Threshold**: この値以上の *d* 値を持つ菊池線を計算。
+ツールバーで菊池線が有効の場合にアクティブ。描画する菊池線の選定基準を **結晶構造因子**（**トップ** N 本）または **1/d の閾値**（< X nm⁻¹）で指定します。**線の太さ**・**菊池線の色**、**運動学的な回折強度に従って描画する** も設定できます。
 
 ### デバイリング (Debye rings)
 
@@ -114,7 +113,7 @@
 
 ## スポット特性 (Spot property)
 
-ツールバーで **Spots** が有効の場合にアクティブ。
+ツールバーで **回折斑点** が有効の場合にアクティブ。
 
 ### 波長
 
@@ -126,9 +125,9 @@
 
 | モード | 説明 |
 |--------|------|
-| **Parallel** | 平行入射ビーム |
-| **Precession** | 歳差電子回折 (PED)。自動的に動力学理論に設定 |
-| **Convergence** | 収束ビーム (CBED)。自動的に動力学理論に設定、CBED設定ウィンドウが開く |
+| **平行** | 平行入射ビーム |
+| **歳差 (電子)** | 歳差電子回折 (PED)。自動的に動力学理論に設定 |
+| **収束 (CBED, 電子線のみ)** | 収束ビーム (CBED)。自動的に動力学理論に設定、CBED設定ウィンドウが開く |
 
 ### 強度計算
 
@@ -136,9 +135,9 @@
 
 | 方法 | 説明 |
 |------|------|
-| **Only excitation error** | エワルド球と逆格子点の幾何学的距離に基づく強度 |
-| **Kinematical & excitation error** | 励起誤差に加え結晶構造因子を反映 |
-| **Dynamical theory** | ブロッホ波法（電子線のみ） |
+| **励起誤差のみ考慮** | エワルド球と逆格子点の幾何学的距離に基づく強度 |
+| **運動学的効果** | 励起誤差に加え結晶構造因子を反映 |
+| **動力学的効果** | ブロッホ波法（電子線のみ） |
 
 ### 外観
 
@@ -148,15 +147,15 @@
 
 ![ブロッホ波パラメータ](cap-ja-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelBethe.png)
 
-- **No. of Bloch waves**: 動力学計算に含めるブロッホ波の数
-- **Thickness**: 試料の厚さ
+- **回折波の数**: 動力学計算に含めるブロッホ波の数
+- **試料厚み**: 試料の厚さ
 
 ### 歳差パラメータ
 
 ![歳差パラメータ](cap-ja-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelPED.png)
 
-- **Semi-angle**: 歳差の半角
-- **Step**: サンプリングするビーム方向数
+- **半頂角**: 歳差の半角
+- **ステップ**: サンプリングするビーム方向数
 
 ---
 
@@ -212,4 +211,4 @@
 - **Unit of potential** — ポテンシャルの表示単位を **Vg [eV]**（電位、eV）と **Ug [nm⁻²]**（ブロッホ波方程式に入る換算量 *U_g* = 2m₀/h² · *V_g*）で切り替えます。単位に応じて表の列見出しも *Vg / V'g* ↔ *Ug / U'g* に変わります。
 - 表上部に、加速電圧・波長（= 1/k_vac）・相対論的質量比 *m/m₀*・速度比 *v/c*・格子体積・試料厚さ・（CBEDモードの）電子線の最大半角が表示されます。
 - **Note 1:** 長さの単位は Å ではなく **nm**。**Note 2:** 波数の単位は 2π/nm ではなく **1/nm**。
-- **Effective digit** — 表に表示する有効桁数。**Auto resize row width** — 列幅の自動調整。**クリップボードにコピー** — 表を表計算ソフトへ貼り付け可能なテキストとして出力します。
+- **Effective digit** — 表に表示する有効桁数。**Auto resize row width** — 列幅の自動調整。**Copy to clipboard** — 表を表計算ソフトへ貼り付け可能なテキストとして出力します（このフォームは日本語UIでも英語表示です）。

@@ -30,7 +30,7 @@
 
 ![Toolbar](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.toolStrip3.png)
 
-Spots, Kikuchi lines, Debye rings, Scale, label options (Index/d/Distance/Excit.Err/|Fg|).
+Spots, Kikuchi Lines, Debye rings, Scale, label options (Index / d / Distance / Excit. Err. / |Fg|).
 
 ---
 
@@ -40,7 +40,7 @@ Spots, Kikuchi lines, Debye rings, Scale, label options (Index/d/Distance/Excit.
 
 ![Monitor](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.flowLayoutPanel6.groupBoxMonitor.png)
 
-Resolution, image **Size (W×H)**, *set centre* / *fix centre*, and **Horizontal flip / Vertical flip / Negative image** of the pattern. Tick **Reciprocal space** to draw the Ewald sphere and reciprocal-lattice vectors.
+**Resolution**, image **Size (W×H)**, **Set the center to** / **Fix**, and **Horizontal flip / Vertical flip / Negative image** of the pattern. Tick **Reciprocal space** to draw the Ewald sphere and reciprocal-lattice vectors.
 
 ### Misc
 
@@ -72,7 +72,7 @@ The stereonet (left) plots crystal axes/zone axes with the holder's tilt directi
 
 ![Kikuchi tab](cap-en-auto/FormDiffractionSimulator.toolStripContainer1.panelMain.tabControl.tabPageKikuchi.png)
 
-Toggle from toolbar; set threshold, colour, labels.
+Toggle from the toolbar; choose the reflections by **Structure factor** (Top N) or **1/d Cutoff**, and set the line width and colour.
 
 ### Debye rings
 
@@ -96,7 +96,7 @@ X-ray (characteristic/synchrotron), Electron, Neutron. Set energy or wavelength.
 
 ![Beam mode](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelBeamMode.png)
 
-**Parallel**, **Precession** (PED), **Convergence** (CBED)
+**Parallel beam**, **Precession (electron)** (PED), **Convergence (electron)** (CBED)
 
 ### Intensity calculation
 
@@ -116,7 +116,7 @@ Solid sphere or Gaussian. Opacity, radius, brightness, colour scale.
 
 ![Bethe parameters](cap-en-auto/FormDiffractionSimulator.groupBoxSpotProperty.panelSimulationOptions.flowLayoutPanelBethe.png)
 
-Number of waves, sample thickness.
+**Number of Diffracted Waves** and **Thickness**.
 
 ### PED parameters
 
