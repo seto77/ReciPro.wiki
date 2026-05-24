@@ -1,8 +1,8 @@
-# Spot ID
+# Spot ID v1
 
-**Spot ID** detects, fits, and indexes diffraction spots from experimental electron diffraction images.
+**Spot ID v1** detects, fits, and indexes diffraction spots from experimental electron diffraction images. It also supports manual zone-axis search from a numerically entered spot geometry (the former **TEM ID**).
 
-![Spot ID](cap-en-auto/FormSpotIDv1.png)
+![Spot ID v1](cap-en-auto/FormSpotIDv1.png)
 
 ---
 
@@ -78,3 +78,24 @@ Press **Identify spots** to index detected spots against the crystal selected in
 | Single grain / Multi grains | Index as single crystal or multiple grains (set max grain count) |
 | Show label/symbol | Overlay indexed labels on image |
 | Refine thickness and direction | Apply dynamical theory (Bethe method) to refine sample thickness and crystal orientation that best matches the detected intensities |
+
+---
+
+## Zone-axis search from spot geometry (former TEM ID)
+
+When you do not have an image to load, you can still search for candidate zone axes by entering the geometry of a selected-area electron diffraction (SAED) pattern by hand. Enter the TEM observation conditions and the spot geometry, then press **Search zone axes** to find candidate crystal orientations.
+
+### TEM condition
+
+Enter the TEM observation conditions (acceleration voltage, camera length, etc.).
+
+### Photo 1, 2, 3
+
+Enter the geometry of the diffraction spots.
+
+- To enter spot-to-spot distance on the detector, use the **mm** box.
+- If you know the *d*-value, enter it in **Å** or **nm⁻¹** units.
+
+**Three sides mode** — Enter the lengths of the three sides of a triangle with the direct spot as one vertex.
+
+**Two sides and an angle mode** — Enter the lengths of two sides (including the direct spot) and the angle between them.

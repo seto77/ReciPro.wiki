@@ -4,8 +4,6 @@
 
 ![HRTEM/STEMシミュレータ](cap-ja-auto/FormImageSimulator.png)
 
-[HRTEM simulation](https://user-images.githubusercontent.com/44538886/224967658-41df6d2c-1247-4c45-84e8-210b8e5bb263.mp4)
-
 ---
 
 ## ファイルメニュー
@@ -104,8 +102,6 @@ Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレン�
 ---
 
 ## STEMシミュレーション
-
-[](https://user-images.githubusercontent.com/44538886/225196071-ff81d19f-ef3b-4238-a7aa-0804203b0f13.mp4)
 
 | 検出器 | 範囲 | 主な寄与 |
 |--------|------|---------|

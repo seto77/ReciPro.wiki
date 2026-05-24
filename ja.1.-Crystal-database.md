@@ -11,8 +11,6 @@ AMCSD を使用する際は、以下の文献を必ず引用してください�
 
 ![結晶データベース](cap-ja-auto/FormCrystalDatabase.png)
 
-[結晶データベースの検索方法](https://user-images.githubusercontent.com/44538886/218979766-b9596f88-79d0-4b1f-b234-4288e62393c7.mp4)
-
 ---
 
 ## テーブル

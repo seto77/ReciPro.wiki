@@ -189,7 +189,7 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 | 回折シミュレータ | 電子線・X線の単結晶回折シミュレーション | [[回折シミュレータ|ja.7. Diffraction simulator]] |
 | 電子飛程シミュレータ | モンテカルロ法による電子飛程（電子軌道）シミュレーション | [[電子飛程|ja.13. Electron trajectory]] |
 | HRTEM/STEMシミュレータ | 高分解能TEM/STEM像シミュレーション | [[HRTEM/STEMシミュレータ|ja.8. HRTEM/STEM simulator]] |
-| スポットID v1 | 制限視野回折パターンの指数付け（旧「TEM ID」） | [[TEM ID|ja.9. TEM ID]] |
+| スポットID v1 | 制限視野回折パターンの指数付け（旧「TEM ID」） | [[Spot ID v1|ja.10. Spot ID]] |
 | スポットID v2 | 回折スポットの検出・指数付け | [[Spot ID v2|ja.10.1 Spot ID v2]] |
 | EBSDシミュレータ | EBSDパターンシミュレーション | [[EBSDシミュレーション|ja.14. EBSD simulation]] |
 | 粉末回折 | 多結晶（粉末）回折。**オプション ▸ Powder diffraction function** で有効化 | — |

@@ -2,8 +2,6 @@
 * ReciPro is MIT-licensed free software that provides a variety of crystallographic calculations and electron microscopy simulations.
 * ReciPro has been downloaded more than 27,000 times in total since its release on github (Mar 2020) and is used by many crystallographers and electron microscopists.
 
-[Various simulations being performed in real time (sample: SrTiO3)](https://user-images.githubusercontent.com/44538886/123412384-7e20a980-d5ec-11eb-86fd-921c37ce460c.mp4)
-
 ## Features
 * **Full GUI** — All operations are performed through a graphical interface. Most file I/O supports drag & drop.
 * **Crystal list** — Handle multiple crystals at once; no need to open separate windows for each crystal.

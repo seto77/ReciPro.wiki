@@ -4,8 +4,6 @@
 
 ![Stereonet](cap-en-auto/FormStereonet.png)
 
-[](https://user-images.githubusercontent.com/44538886/225527569-53d4af64-e7e4-49b3-904a-e49a7ef63170.mp4)
-
 ---
 
 ## Mouse operations

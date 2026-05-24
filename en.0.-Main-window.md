@@ -164,7 +164,7 @@ Edit lattice parameters, symmetry, and atoms. Drag & drop CIF/AMC files.
 | Diffraction Simulator | Single-crystal X-ray / electron diffraction | [[7. Diffraction simulator|en.7. Diffraction simulator]] |
 | Trajectory Simulator | Monte-Carlo electron-trajectory simulation | [[13. Electron trajectory|en.13. Electron trajectory]] |
 | HRTEM/STEM Simulator | HRTEM / STEM image simulation | [[8. HRTEM/STEM simulator|en.8. HRTEM/STEM simulator]] |
-| Spot ID v1 | SAED pattern indexing (formerly "TEM ID") | [[9. TEM ID|en.9. TEM ID]] |
+| Spot ID v1 | SAED pattern indexing (formerly "TEM ID") | [[10. Spot ID v1|en.10. Spot ID]] |
 | Spot ID v2 | Spot detection & indexing | [[10.1 Spot ID v2|en.10.1 Spot ID v2]] |
 | EBSD Simulator | EBSD pattern simulation | [[14. EBSD simulation|en.14. EBSD simulation]] |
 | Powder Diffraction | Polycrystalline (powder) diffraction — enable via **Option ▸ Powder diffraction function** | - |

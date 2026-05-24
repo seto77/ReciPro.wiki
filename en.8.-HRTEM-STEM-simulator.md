@@ -4,8 +4,6 @@
 
 ![HRTEM/STEM Simulator](cap-en-auto/FormImageSimulator.png)
 
-[HRTEM simulation](https://user-images.githubusercontent.com/44538886/224967658-41df6d2c-1247-4c45-84e8-210b8e5bb263.mp4)
-
 ---
 
 ## File menu
@@ -103,8 +101,6 @@ Label (thickness/defocus), scale bar, unit cell overlay.
 ---
 
 ## STEM simulation
-
-[](https://user-images.githubusercontent.com/44538886/225196071-ff81d19f-ef3b-4238-a7aa-0804203b0f13.mp4)
 
 Computation depends on: convergence angle, Bloch wave count, angular resolution.
 

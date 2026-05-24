@@ -4,8 +4,6 @@
 
 ![Diffraction Simulator](cap-en-auto/FormDiffractionSimulator.png)
 
-[](https://user-images.githubusercontent.com/44538886/225580329-849f129b-a4c1-485f-9ae3-b64509b5b415.mp4)
-
 ---
 
 ## Main area
