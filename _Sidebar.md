@@ -1,5 +1,5 @@
 **English**
-* [[Home|en.Home]]
+* [[Home]]
 * [[0. Main window|en.0. Main window]]
   * [[0.1. Crystal orientation control|en.0.1. Crystal orientation control]]
 * [[1. Crystal database|en.1. Crystal database]]
