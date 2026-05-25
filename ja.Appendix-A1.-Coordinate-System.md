@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.Appendix A1. Coordinate System]]  |  **日本語**
+
+[[← How to use（動画）|ja.Appendix A0. How to use]]  |  [[🏠 ホーム|ja.Home]]  |  [[Appendix A2. 検出器座標系 →|ja.Appendix A2. Detector Coordinate System]]
+
 # 付録 A1. 座標系の定義
 
 ## 方位の定義
@@ -42,3 +48,7 @@ ReciProでは **Φ**、**θ**、**Ψ** のオイラー角で結晶方位を表�
 - **Ψ** → Z軸（3rd、最下位の回転）
 
 三つのオイラー角には**上下関係（階層）**があります：Φが最上位、次にθ、最下位がΨです。下位の回転軸の方向は上位の回転状態に依存します。例えば Φ = θ = Ψ = 15° のとき、Φの回転軸はZ軸と一致しますが、θとΨの回転軸は一般にX, Y, Zのいずれとも一致しません。
+
+---
+
+[[← How to use（動画）|ja.Appendix A0. How to use]]  |  [[🏠 ホーム|ja.Home]]  |  [[Appendix A2. 検出器座標系 →|ja.Appendix A2. Detector Coordinate System]]

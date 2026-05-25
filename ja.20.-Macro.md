@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.20. Macro]]  |  **日本語**
+
+[[← 12. EBSDシミュレーション|ja.14. EBSD simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[20.1. 組み込み関数一覧 →|ja.20.1. Built in functions]]
+
 # マクロ
 
 ReciPro は **IronPython** ベースのマクロ機能を搭載しており、結晶操作・回折シミュレーション・画像シミュレーションなどの操作をスクリプトで自動化できます。
@@ -138,3 +144,7 @@ NameError: name 'abc' is not defined
 
 - [[組み込み関数一覧|ja.20.1. Built-in functions]]
 - [[マクロの使用例|ja.20.2. Examples]]
+
+---
+
+[[← 12. EBSDシミュレーション|ja.14. EBSD simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[20.1. 組み込み関数一覧 →|ja.20.1. Built in functions]]

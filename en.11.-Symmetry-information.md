@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.11. Symmetry information]]
+
+[[← 1. Crystal database|en.1. Crystal database]]  |  [[🏠 Home|Home]]  |  [[3. Scattering factor →|en.12. Scattering factor]]
+
 # Symmetry Information
 
 **Symmetry Information** displays the space-group symmetry of the selected crystal and renders *International Tables for Crystallography* Vol. A-style schematic diagrams of the symmetry elements and general positions.
@@ -63,3 +69,7 @@ Controls below the diagrams:
 - **Copy** each diagram to the clipboard as a vector image (**EMF**) or raster image (**BMP**); EMF can be ungrouped and edited in PowerPoint.
 
 > The same symmetry elements can also be drawn directly onto the 3D model in the [[5. Structure viewer|en.5. Structure viewer]].
+
+---
+
+[[← 1. Crystal database|en.1. Crystal database]]  |  [[🏠 Home|Home]]  |  [[3. Scattering factor →|en.12. Scattering factor]]

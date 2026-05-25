@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.20.2. Examples]]  |  **日本語**
+
+[[← 20.1. 組み込み関数一覧|ja.20.1. Built in functions]]  |  [[🏠 ホーム|ja.Home]]  |  [[How to use（動画） →|ja.Appendix A0. How to use]]
+
 # マクロの使用例
 
 ReciPro マクロの具体的な使用例を紹介します。最初のいくつかは Python 初心者向けの導入例で、後半はバッチ処理の例です。
@@ -164,3 +170,7 @@ ReciPro.File.SaveText(info, "spot_info.csv")
 
 - [[マクロ|ja.20. Macro]]
 - [[組み込み関数一覧|ja.20.1. Built-in functions]]
+
+---
+
+[[← 20.1. 組み込み関数一覧|ja.20.1. Built in functions]]  |  [[🏠 ホーム|ja.Home]]  |  [[How to use（動画） →|ja.Appendix A0. How to use]]

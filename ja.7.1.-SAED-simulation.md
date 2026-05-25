@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.7.1. SAED simulation]]  |  **日本語**
+
+[[← 7. 回折シミュレータ|ja.7. Diffraction simulator]]  |  [[🏠 ホーム|ja.Home]]  |  [[7.2. X線回折シミュレーション →|ja.7.2. X ray diffraction]]
+
 # 制限視野電子回折 (SAED) シミュレーション
 
 **SAED (Selected Area Electron Diffraction)** シミュレーションは、平行ビームによる電子回折パターンを計算します。[[回折シミュレータ|ja.7. Diffraction simulator]] の基本モードです。
@@ -85,3 +91,7 @@
 - [[X線回折シミュレーション|ja.7.2. X ray diffraction]]
 - [[歳差電子回折 (PED) シミュレーション|ja.7.3. PED Simulation]]
 - [[座標系の定義|ja.Appendix A1. Coordinate System]]
+
+---
+
+[[← 7. 回折シミュレータ|ja.7. Diffraction simulator]]  |  [[🏠 ホーム|ja.Home]]  |  [[7.2. X線回折シミュレーション →|ja.7.2. X ray diffraction]]

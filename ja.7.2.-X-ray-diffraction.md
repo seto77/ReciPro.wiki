@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.7.2. X ray diffraction]]  |  **日本語**
+
+[[← 7.1. SAEDシミュレーション|ja.7.1. SAED simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[7.3. PEDシミュレーション →|ja.7.3. PED Simulation]]
+
 # X線回折シミュレーション
 
 **X線回折シミュレーション**は、単結晶X線回折パターンを計算します。[[回折シミュレータ|ja.7. Diffraction simulator]] のWaveタブでX線を選択すると有効になります。
@@ -77,3 +83,7 @@ X線回折では運動学的理論で十分な精度が得られます（動力�
 - [[回折シミュレータ|ja.7. Diffraction simulator]]
 - [[SAED シミュレーション|ja.7.1. SAED simulation]]
 - [[歳差電子回折 (PED) シミュレーション|ja.7.3. PED Simulation]]
+
+---
+
+[[← 7.1. SAEDシミュレーション|ja.7.1. SAED simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[7.3. PEDシミュレーション →|ja.7.3. PED Simulation]]

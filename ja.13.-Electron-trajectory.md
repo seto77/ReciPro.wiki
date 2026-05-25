@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.13. Electron trajectory]]  |  **日本語**
+
+[[← 7.4 CBEDシミュレーション|ja.7.4 CBED simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[9. HRTEM/STEMシミュレータ →|ja.8. HRTEM STEM simulator]]
+
 # 電子軌道 (Electron Trajectory)
 
 **電子飛程シミュレータ** は、試料内部の電子の軌跡を **モンテカルロ法** で計算します。入射電子は弾性・非弾性散乱を受け、後方散乱電子の分布（方向・エネルギー・侵入深さ）が集計されます。これらの分布は [[EBSDシミュレーション|ja.14. EBSD simulation]] の方位・エネルギー・深さの重み付けにも利用されます。
@@ -47,3 +53,7 @@
 ### エネルギー分布
 
 ![エネルギー分布](cap-ja-auto/FormTrajectory.flowLayoutPanelProfiles.groupBoxEnergyDistribution.png)
+
+---
+
+[[← 7.4 CBEDシミュレーション|ja.7.4 CBED simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[9. HRTEM/STEMシミュレータ →|ja.8. HRTEM STEM simulator]]

@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.7.4 CBED simulation]]
+
+[[← 7.3. PED Simulation|en.7.3. PED Simulation]]  |  [[🏠 Home|Home]]  |  [[8. Electron trajectory →|en.13. Electron trajectory]]
+
 # CBED Simulation
 
 **CBED (Convergent-Beam Electron Diffraction)** simulation computes and displays convergent-beam patterns using the Bloch wave (Bethe) method. CBED patterns show diffraction disks instead of spots, and contain rich information about crystal symmetry, thickness, and structure.
@@ -89,3 +95,7 @@ In CBED, the incident beam is a cone of plane waves with different directions. F
 The intensity at each pixel in a CBED disk is I_g(k) = |sum_j C_g^j * C_0^j * exp(2*pi*i*gamma_j*t)|^2, where j runs over Bloch waves, C are eigenvector components, gamma are eigenvalues, and t is thickness.
 
 HOLZ (Higher-Order Laue Zone) lines appear as fine dark/bright lines within the CBED disks, arising from reflections in upper Laue zones. They are sensitive to the c-axis lattice parameter and are useful for 3D structure analysis.
+
+---
+
+[[← 7.3. PED Simulation|en.7.3. PED Simulation]]  |  [[🏠 Home|Home]]  |  [[8. Electron trajectory →|en.13. Electron trajectory]]

@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.11. Symmetry information]]  |  **日本語**
+
+[[← 1. 結晶データベース|ja.1. Crystal database]]  |  [[🏠 ホーム|ja.Home]]  |  [[3. 散乱因子 →|ja.12. Scattering factor]]
+
 # 対称性情報 (Symmetry Information)
 
 **Symmetry Information** は、選択した結晶の空間群対称性を表示し、*International Tables for Crystallography* Vol. A 様式の対称要素・一般位置の模式図を描画します。
@@ -65,3 +71,7 @@
 - 各模式図を **EMF**（ベクター画像）または **BMP**（ラスター画像）でクリップボードにコピーできます。EMFはPowerPointでグループ解除して編集できます。
 
 > 同じ対称要素は [[Structure Viewer|ja.5. Structure viewer]] の3Dモデル上にも直接描画できます。
+
+---
+
+[[← 1. 結晶データベース|ja.1. Crystal database]]  |  [[🏠 ホーム|ja.Home]]  |  [[3. 散乱因子 →|ja.12. Scattering factor]]

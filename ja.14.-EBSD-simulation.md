@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.14. EBSD simulation]]  |  **日本語**
+
+[[← 11. Spot ID v2|ja.10.1 Spot ID v2]]  |  [[🏠 ホーム|ja.Home]]  |  [[20. マクロ →|ja.20. Macro]]
+
 # EBSDシミュレーション (EBSD Simulation)
 
 **EBSDシミュレータ** は、走査電子顕微鏡（SEM）で得られる電子線後方散乱回折（EBSD）パターン（菊池パターン）を、第一原理的にシミュレーションします。後方散乱電子（BSE）の方位・エネルギー・侵入深さの分布をモンテカルロ法で求め、結晶の動力学回折（ブロッホ波法）による **マスターパターン** を計算し、現在の結晶方位に対して検出器面へ投影します。
@@ -127,3 +133,7 @@
 - [[電子飛程|ja.13. Electron trajectory]] — 方位・エネルギー・深さの重み付けに用いるモンテカルロ電子飛程（BSE）シミュレーション。
 - [[回折シミュレータ|ja.7. Diffraction simulator]] — 動力学（ブロッホ波法）電子回折。
 - [[Appendix A2. 検出器座標系|ja.Appendix A2. Detector Coordinate System]] — 試料・検出器の座標系の定義。
+
+---
+
+[[← 11. Spot ID v2|ja.10.1 Spot ID v2]]  |  [[🏠 ホーム|ja.Home]]  |  [[20. マクロ →|ja.20. Macro]]

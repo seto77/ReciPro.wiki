@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.1. Crystal database]]  |  **日本語**
+
+[[← 0. メインウィンドウ|ja.0. Main window]]  |  [[🏠 ホーム|ja.Home]]  |  [[2. 対称性情報 →|ja.11. Symmetry information]]
+
 # 結晶データベース
 
 **結晶データベース** は、2つのデータソースから結晶構造を検索・インポートできます。**AMCSD** と **COD** のチェックボックスで切り替えます。
@@ -42,3 +48,7 @@ AMCSD を使用する際は、以下の文献を必ず引用してください�
 ### 格子定数検索
 
 ![格子定数検索](cap-ja-auto/FormCrystalDatabase.panelSearch.searchCrystalControl.flowLayoutPanel1.groupBoxCellParameter.png)
+
+---
+
+[[← 0. メインウィンドウ|ja.0. Main window]]  |  [[🏠 ホーム|ja.Home]]  |  [[2. 対称性情報 →|ja.11. Symmetry information]]

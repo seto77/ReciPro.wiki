@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.6. Stereonet]]  |  **日本語**
+
+[[← 5. Structure Viewer|ja.5. Structure viewer]]  |  [[🏠 ホーム|ja.Home]]  |  [[7. 回折シミュレータ →|ja.7. Diffraction simulator]]
+
 # ステレオネット (Stereonet)
 
 **ステレオネット** は、結晶面や晶帯軸の方向をステレオネット投影で表示します。
@@ -97,3 +103,6 @@
 
 投影に用いる線源 (X線 / 電子線 / 中性子線) と波長 (またはエネルギー) を設定します。
 
+---
+
+[[← 5. Structure Viewer|ja.5. Structure viewer]]  |  [[🏠 ホーム|ja.Home]]  |  [[7. 回折シミュレータ →|ja.7. Diffraction simulator]]

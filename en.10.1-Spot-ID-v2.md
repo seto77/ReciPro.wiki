@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.10.1 Spot ID v2]]
+
+[[← 10. Spot ID v1|en.10. Spot ID]]  |  [[🏠 Home|Home]]  |  [[12. EBSD simulation →|en.14. EBSD simulation]]
+
 # Spot ID v2
 
 **Spot ID v2** is the enhanced version of [[Spot ID|en.10. Spot ID]] with improved spot detection, fitting algorithms, and a more powerful indexing engine.
@@ -46,3 +52,7 @@
 - More robust fitting algorithms with multiple profile shapes.
 - Faster indexing with optimized search algorithms.
 - Support for overlapping spots and satellite reflections.
+
+---
+
+[[← 10. Spot ID v1|en.10. Spot ID]]  |  [[🏠 Home|Home]]  |  [[12. EBSD simulation →|en.14. EBSD simulation]]

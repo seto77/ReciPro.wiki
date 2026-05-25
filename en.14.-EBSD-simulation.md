@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.14. EBSD simulation]]
+
+[[← 11. Spot ID v2|en.10.1 Spot ID v2]]  |  [[🏠 Home|Home]]  |  [[20. Macro →|en.20. Macro]]
+
 # EBSD Simulation
 
 **EBSD Simulator** simulates the electron backscatter diffraction (EBSD) patterns — Kikuchi patterns — obtained in a scanning electron microscope (SEM), from first principles. It computes the angular/energy/depth distribution of backscattered electrons (BSE) by a Monte-Carlo simulation, builds a dynamical (Bloch-wave) **master pattern** of the crystal, and projects it onto the detector for the current crystal orientation.
@@ -127,3 +133,7 @@ The **Overlays** tab configures the annotations drawn on the pattern.
 - [[Electron trajectory|en.13. Electron trajectory]] — Monte-Carlo electron-trajectory / BSE simulation used for the angular/energy/depth weighting.
 - [[Diffraction simulator|en.7. Diffraction simulator]] — dynamical (Bloch-wave) electron diffraction.
 - [[Appendix A2. Detector Coordinate System|en.Appendix A2. Detector Coordinate System]] — definitions of the sample/detector coordinate systems.
+
+---
+
+[[← 11. Spot ID v2|en.10.1 Spot ID v2]]  |  [[🏠 Home|Home]]  |  [[20. Macro →|en.20. Macro]]

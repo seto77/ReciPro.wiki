@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.8.2. STEM simulation]]
+
+[[← 9.1. HRTEM simulation|en.8.1. HRTEM simulation]]  |  [[🏠 Home|Home]]  |  [[9.3. Potential simulation →|en.8.3. Potential simulation]]
+
 # STEM Simulation
 
 Simulates scanning transmission electron microscopy images using the Bloch-wave method.
@@ -71,3 +77,7 @@ A more detailed report is available as a PDF: [Comparison of STEM simulations by
 - [[8. HRTEM/STEM simulator|en.8. HRTEM/STEM simulator]]
 - [[8.1. HRTEM simulation|en.8.1. HRTEM simulation]]
 - [[8.3. Potential simulation|en.8.3. Potential simulation]]
+
+---
+
+[[← 9.1. HRTEM simulation|en.8.1. HRTEM simulation]]  |  [[🏠 Home|Home]]  |  [[9.3. Potential simulation →|en.8.3. Potential simulation]]

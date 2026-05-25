@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.20. Macro]]
+
+[[← 12. EBSD simulation|en.14. EBSD simulation]]  |  [[🏠 Home|Home]]  |  [[20.1. Built-in functions →|en.20.1. Built in functions]]
+
 # Macro
 
 ReciPro includes an **IronPython**-based macro system for automating crystal operations, diffraction simulations, and image simulations through scripting.
@@ -139,3 +145,7 @@ The editor automatically selects the line reported in the traceback (the innermo
 
 - [[20.1. Built-in functions|en.20.1. Built-in functions]]
 - [[20.2. Examples|en.20.2. Examples]]
+
+---
+
+[[← 12. EBSD simulation|en.14. EBSD simulation]]  |  [[🏠 Home|Home]]  |  [[20.1. Built-in functions →|en.20.1. Built in functions]]

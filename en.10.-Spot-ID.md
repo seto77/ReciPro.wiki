@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.10. Spot ID]]
+
+[[← 9.3. Potential simulation|en.8.3. Potential simulation]]  |  [[🏠 Home|Home]]  |  [[11. Spot ID v2 →|en.10.1 Spot ID v2]]
+
 # Spot ID v1
 
 **Spot ID v1** detects, fits, and indexes diffraction spots from experimental electron diffraction images. It also supports manual zone-axis search from a numerically entered spot geometry (the former **TEM ID**).
@@ -99,3 +105,7 @@ Enter the geometry of the diffraction spots.
 **Three sides mode** — Enter the lengths of the three sides of a triangle with the direct spot as one vertex.
 
 **Two sides and an angle mode** — Enter the lengths of two sides (including the direct spot) and the angle between them.
+
+---
+
+[[← 9.3. Potential simulation|en.8.3. Potential simulation]]  |  [[🏠 Home|Home]]  |  [[11. Spot ID v2 →|en.10.1 Spot ID v2]]

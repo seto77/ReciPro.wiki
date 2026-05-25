@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.8.3. Potential simulation]]  |  **日本語**
+
+[[← 9.2. STEMシミュレーション|ja.8.2. STEM simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[10. Spot ID v1 →|ja.10. Spot ID]]
+
 # ポテンシャルシミュレーション
 
 **ポテンシャルシミュレーション**は、結晶ポテンシャルの2次元分布を計算・表示します。
@@ -43,3 +49,7 @@
 - [[HRTEM/STEMシミュレータ|ja.8. HRTEM/STEM simulator]]
 - [[HRTEMシミュレーション|ja.8.1. HRTEM simulation]]
 - [[STEMシミュレーション|ja.8.2. STEM simulation]]
+
+---
+
+[[← 9.2. STEMシミュレーション|ja.8.2. STEM simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[10. Spot ID v1 →|ja.10. Spot ID]]

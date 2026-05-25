@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.3. Rotation Geometry]]  |  **日本語**
+
+[[← 3. 散乱因子|ja.12. Scattering factor]]  |  [[🏠 ホーム|ja.Home]]  |  [[5. Structure Viewer →|ja.5. Structure viewer]]
+
 # 回転ジオメトリ (Rotation Geometry)
 
 このウィンドウは、結晶の回転状態を3×3行列で表現し、異なるオイラー座標系間の変換を行います。
@@ -64,3 +70,7 @@ ReciProでは **Ψ**、**θ**、**Φ** の三つのオイラー角を **Z–X–
 2. 実験座標系にゴニオメーターのオイラー角を入力する。
 3. メインウィンドウで結晶を回転し、*a* 軸をスクリーン法線方向、*b* 軸を水平方向に設定する。
 4. **リンク** をチェック — 以降、メインウィンドウで結晶方位を変えると、必要なゴニオメーター角度が自動表示される。
+
+---
+
+[[← 3. 散乱因子|ja.12. Scattering factor]]  |  [[🏠 ホーム|ja.Home]]  |  [[5. Structure Viewer →|ja.5. Structure viewer]]

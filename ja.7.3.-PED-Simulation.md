@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.7.3. PED Simulation]]  |  **日本語**
+
+[[← 7.2. X線回折シミュレーション|ja.7.2. X ray diffraction]]  |  [[🏠 ホーム|ja.Home]]  |  [[7.4 CBEDシミュレーション →|ja.7.4 CBED simulation]]
+
 # 歳差電子回折 (PED) シミュレーション
 
 **PED (Precession Electron Diffraction)** シミュレーションは、入射ビームを歳差運動させた際の回折パターンを計算します。
@@ -56,3 +62,7 @@ PEDでは、電子ビームを光軸を中心に円錐状に歳差運動させ�
 - [[回折シミュレータ|ja.7. Diffraction simulator]]
 - [[SAED シミュレーション|ja.7.1. SAED simulation]]
 - [[X線回折シミュレーション|ja.7.2. X ray diffraction]]
+
+---
+
+[[← 7.2. X線回折シミュレーション|ja.7.2. X ray diffraction]]  |  [[🏠 ホーム|ja.Home]]  |  [[7.4 CBEDシミュレーション →|ja.7.4 CBED simulation]]

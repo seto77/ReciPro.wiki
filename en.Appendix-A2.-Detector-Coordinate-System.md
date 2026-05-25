@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.Appendix A2. Detector Coordinate System]]
+
+[[← Appendix A1. Coordinate System|en.Appendix A1. Coordinate System]]  |  [[🏠 Home|Home]]  |  [[Troubleshooting →|en.Troubleshooting]]
+
 # Appendix A2. Detector Coordinate System
 
 **Crystal Diffraction** simulates a diffraction pattern on a detector. The detector is a finite-sized plane of pixels placed at a fixed distance from the sample, possibly tilted with respect to the incident beam. Accurate simulation requires knowledge of the geometric relationship between detector and sample.
@@ -47,3 +53,7 @@ After rotation:
 - The origin of Detector coordinates remains at the **foot**.
 - The origin of Pixel coordinates remains at the **upper-left corner**.
 - When tilted, X/Y directions do not coincide with X'/Y' directions.
+
+---
+
+[[← Appendix A1. Coordinate System|en.Appendix A1. Coordinate System]]  |  [[🏠 Home|Home]]  |  [[Troubleshooting →|en.Troubleshooting]]

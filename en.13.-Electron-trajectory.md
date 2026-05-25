@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.13. Electron trajectory]]
+
+[[← 7.4 CBED simulation|en.7.4 CBED simulation]]  |  [[🏠 Home|Home]]  |  [[9. HRTEM/STEM simulator →|en.8. HRTEM STEM simulator]]
+
 # Electron Trajectory
 
 **Trajectory Simulator** computes electron trajectories inside a sample by the **Monte-Carlo method**: incident electrons undergo elastic and inelastic scattering, and the resulting distributions of backscattered electrons (direction, energy, penetration depth) are accumulated. These distributions also feed the angular/energy/depth weighting used by the [[14. EBSD simulation|en.14. EBSD simulation]].
@@ -47,3 +53,7 @@ Depth and energy profiles of the simulated electrons.
 ### Energy Distribution
 
 ![Energy Distribution](cap-en-auto/FormTrajectory.flowLayoutPanelProfiles.groupBoxEnergyDistribution.png)
+
+---
+
+[[← 7.4 CBED simulation|en.7.4 CBED simulation]]  |  [[🏠 Home|Home]]  |  [[9. HRTEM/STEM simulator →|en.8. HRTEM STEM simulator]]

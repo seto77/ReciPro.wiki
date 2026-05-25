@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.3. Rotation Geometry]]
+
+[[← 3. Scattering factor|en.12. Scattering factor]]  |  [[🏠 Home|Home]]  |  [[5. Structure viewer →|en.5. Structure viewer]]
+
 # Rotation Geometry
 
 This window represents the rotational state of a crystal as a 3×3 matrix and converts between different Eulerian coordinate systems.
@@ -64,3 +70,7 @@ When **Link** is checked, the ReciPro coordinate system and the Experimental coo
 2. Enter the laboratory goniometer's Euler angles in the Experimental coordinate system.
 3. In the Main window, rotate the crystal so that the *a*-axis faces the screen normal and the *b*-axis faces horizontal.
 4. Check **Link** — now, whenever you point the crystal to a different orientation in the Main window, the required goniometer angles are automatically displayed.
+
+---
+
+[[← 3. Scattering factor|en.12. Scattering factor]]  |  [[🏠 Home|Home]]  |  [[5. Structure viewer →|en.5. Structure viewer]]

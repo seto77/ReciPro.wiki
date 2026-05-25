@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.7.2. X ray diffraction]]
+
+[[← 7.1. SAED simulation|en.7.1. SAED simulation]]  |  [[🏠 Home|Home]]  |  [[7.3. PED Simulation →|en.7.3. PED Simulation]]
+
 # X-ray Diffraction Simulation
 
 Simulates single-crystal X-ray diffraction patterns. Activated by selecting X-ray in the Wave tab of the [[diffraction simulator|en.7. Diffraction simulator]].
@@ -65,3 +71,7 @@ Enable **Debye rings** on the toolbar for polycrystalline patterns.
 - [[7. Diffraction simulator|en.7. Diffraction simulator]]
 - [[7.1. SAED simulation|en.7.1. SAED simulation]]
 - [[7.3. PED Simulation|en.7.3. PED Simulation]]
+
+---
+
+[[← 7.1. SAED simulation|en.7.1. SAED simulation]]  |  [[🏠 Home|Home]]  |  [[7.3. PED Simulation →|en.7.3. PED Simulation]]

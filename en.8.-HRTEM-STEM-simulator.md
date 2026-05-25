@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.8. HRTEM STEM simulator]]
+
+[[← 8. Electron trajectory|en.13. Electron trajectory]]  |  [[🏠 Home|Home]]  |  [[9.1. HRTEM simulation →|en.8.1. HRTEM simulation]]
+
 # HRTEM / STEM Simulator
 
 The **HRTEM/STEM Simulator** simulates TEM lattice-fringe (HRTEM) images, STEM images, and projected potentials. Click **Simulate** to run.
@@ -114,3 +120,7 @@ Computation depends on: convergence angle, Bloch wave count, angular resolution.
 ![STEM simulation comparison: Dr. Probe vs ReciPro](references/STEM_DrProbe_comparison.png)
 
 A more detailed report is available as a PDF: [Comparison of STEM simulations by Dr. Probe GUI (v1.10) and ReciPro (v4.854)](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf). See [[8.2. STEM simulation|en.8.2. STEM simulation]] for details.
+
+---
+
+[[← 8. Electron trajectory|en.13. Electron trajectory]]  |  [[🏠 Home|Home]]  |  [[9.1. HRTEM simulation →|en.8.1. HRTEM simulation]]

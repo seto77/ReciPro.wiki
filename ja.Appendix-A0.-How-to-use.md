@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.Appendix A0. How to use]]  |  **日本語**
+
+[[← 20.2. マクロの使用例|ja.20.2. Examples]]  |  [[🏠 ホーム|ja.Home]]  |  [[Appendix A1. 座標系の定義 →|ja.Appendix A1. Coordinate System]]
+
 # How to use（動画チュートリアル）
 
 ReciPro の主な機能を紹介する画面キャプチャ動画です。リンクをクリックすると再生します。
@@ -12,3 +18,7 @@ ReciPro の主な機能を紹介する画面キャプチャ動画です。リン
 | 回折シミュレータ — [[回折シミュレータ\|ja.7. Diffraction simulator]] | [▶ 再生](https://user-images.githubusercontent.com/44538886/225580329-849f129b-a4c1-485f-9ae3-b64509b5b415.mp4) |
 | HRTEM シミュレーション — [[HRTEM/STEMシミュレータ\|ja.8. HRTEM/STEM simulator]] | [▶ 再生](https://user-images.githubusercontent.com/44538886/224967658-41df6d2c-1247-4c45-84e8-210b8e5bb263.mp4) |
 | HRTEM / STEM シミュレーション — [[HRTEM/STEMシミュレータ\|ja.8. HRTEM/STEM simulator]] | [▶ 再生](https://user-images.githubusercontent.com/44538886/225196071-ff81d19f-ef3b-4238-a7aa-0804203b0f13.mp4) |
+
+---
+
+[[← 20.2. マクロの使用例|ja.20.2. Examples]]  |  [[🏠 ホーム|ja.Home]]  |  [[Appendix A1. 座標系の定義 →|ja.Appendix A1. Coordinate System]]

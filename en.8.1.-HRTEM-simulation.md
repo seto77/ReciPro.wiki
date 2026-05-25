@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.8.1. HRTEM simulation]]
+
+[[← 9. HRTEM/STEM simulator|en.8. HRTEM STEM simulator]]  |  [[🏠 Home|Home]]  |  [[9.2. STEM simulation →|en.8.2. STEM simulation]]
+
 # HRTEM Simulation
 
 Simulates high-resolution TEM lattice-fringe images. The primary mode of the [[8. HRTEM/STEM simulator|en.8. HRTEM/STEM simulator]].
@@ -82,3 +88,7 @@ Set aperture size (mrad) and position. **Open aperture** removes it. The number 
 - [[8. HRTEM/STEM simulator|en.8. HRTEM/STEM simulator]]
 - [[8.2. STEM simulation|en.8.2. STEM simulation]]
 - [[8.3. Potential simulation|en.8.3. Potential simulation]]
+
+---
+
+[[← 9. HRTEM/STEM simulator|en.8. HRTEM STEM simulator]]  |  [[🏠 Home|Home]]  |  [[9.2. STEM simulation →|en.8.2. STEM simulation]]

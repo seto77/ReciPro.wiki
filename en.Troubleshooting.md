@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.Troubleshooting]]
+
+[[← Appendix A2. Detector Coordinate System|en.Appendix A2. Detector Coordinate System]]  |  [[🏠 Home|Home]]
+
 # Troubleshooting
 
 Common issues and solutions for ReciPro.
@@ -82,3 +88,7 @@ Please include:
 - ReciPro version number
 - Steps to reproduce the problem
 - Any error messages or screenshots
+
+---
+
+[[← Appendix A2. Detector Coordinate System|en.Appendix A2. Detector Coordinate System]]  |  [[🏠 Home|Home]]

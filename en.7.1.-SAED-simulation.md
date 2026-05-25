@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.7.1. SAED simulation]]
+
+[[← 7. Diffraction simulator|en.7. Diffraction simulator]]  |  [[🏠 Home|Home]]  |  [[7.2. X ray diffraction →|en.7.2. X ray diffraction]]
+
 # SAED Simulation
 
 **SAED (Selected Area Electron Diffraction)** simulation calculates electron diffraction patterns with a parallel beam. This is the default mode of the [[diffraction simulator|en.7. Diffraction simulator]].
@@ -79,3 +85,7 @@ Select from the toolbar:
 - [[7. Diffraction simulator|en.7. Diffraction simulator]]
 - [[7.2. X ray diffraction|en.7.2. X ray diffraction]]
 - [[7.3. PED Simulation|en.7.3. PED Simulation]]
+
+---
+
+[[← 7. Diffraction simulator|en.7. Diffraction simulator]]  |  [[🏠 Home|Home]]  |  [[7.2. X ray diffraction →|en.7.2. X ray diffraction]]

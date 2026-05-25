@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.Troubleshooting]]  |  **日本語**
+
+[[← Appendix A2. 検出器座標系|ja.Appendix A2. Detector Coordinate System]]  |  [[🏠 ホーム|ja.Home]]
+
 # トラブルシューティング
 
 ReciProでよくある問題と解決方法です。
@@ -82,3 +88,7 @@ ReciProでよくある問題と解決方法です。
 - ReciProのバージョン番号
 - 問題を再現する手順
 - エラーメッセージやスクリーンショット
+
+---
+
+[[← Appendix A2. 検出器座標系|ja.Appendix A2. Detector Coordinate System]]  |  [[🏠 ホーム|ja.Home]]

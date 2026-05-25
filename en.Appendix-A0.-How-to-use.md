@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.Appendix A0. How to use]]
+
+[[← 20.2. Examples|en.20.2. Examples]]  |  [[🏠 Home|Home]]  |  [[Appendix A1. Coordinate System →|en.Appendix A1. Coordinate System]]
+
 # How to use — video tutorials
 
 Short screen-capture tutorials demonstrating the main features of ReciPro. Click a link to play the video.
@@ -12,3 +18,7 @@ Short screen-capture tutorials demonstrating the main features of ReciPro. Click
 | Diffraction simulator — [[Diffraction simulator\|en.7. Diffraction simulator]] | [▶ Play](https://user-images.githubusercontent.com/44538886/225580329-849f129b-a4c1-485f-9ae3-b64509b5b415.mp4) |
 | HRTEM simulation — [[HRTEM/STEM simulator\|en.8. HRTEM/STEM simulator]] | [▶ Play](https://user-images.githubusercontent.com/44538886/224967658-41df6d2c-1247-4c45-84e8-210b8e5bb263.mp4) |
 | HRTEM / STEM simulation — [[HRTEM/STEM simulator\|en.8. HRTEM/STEM simulator]] | [▶ Play](https://user-images.githubusercontent.com/44538886/225196071-ff81d19f-ef3b-4238-a7aa-0804203b0f13.mp4) |
+
+---
+
+[[← 20.2. Examples|en.20.2. Examples]]  |  [[🏠 Home|Home]]  |  [[Appendix A1. Coordinate System →|en.Appendix A1. Coordinate System]]

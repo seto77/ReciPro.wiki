@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.20.2. Examples]]
+
+[[← 20.1. Built-in functions|en.20.1. Built in functions]]  |  [[🏠 Home|Home]]  |  [[How to use (videos) →|en.Appendix A0. How to use]]
+
 # Macro Examples
 
 Practical examples for ReciPro macros. The first few are beginner-friendly introductions; later examples show batch operations.
@@ -158,3 +164,7 @@ ReciPro.File.SaveText(info, "spot_info.csv")
 
 - [[20. Macro|en.20. Macro]]
 - [[20.1. Built-in functions|en.20.1. Built-in functions]]
+
+---
+
+[[← 20.1. Built-in functions|en.20.1. Built in functions]]  |  [[🏠 Home|Home]]  |  [[How to use (videos) →|en.Appendix A0. How to use]]

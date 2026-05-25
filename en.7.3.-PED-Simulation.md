@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.7.3. PED Simulation]]
+
+[[← 7.2. X ray diffraction|en.7.2. X ray diffraction]]  |  [[🏠 Home|Home]]  |  [[7.4 CBED simulation →|en.7.4 CBED simulation]]
+
 # Precession Electron Diffraction (PED) Simulation
 
 Simulates diffraction patterns obtained by precessing the incident electron beam around the optic axis.
@@ -54,3 +60,7 @@ Computation time scales linearly with **Step**.
 - [[7. Diffraction simulator|en.7. Diffraction simulator]]
 - [[7.1. SAED simulation|en.7.1. SAED simulation]]
 - [[7.2. X ray diffraction|en.7.2. X ray diffraction]]
+
+---
+
+[[← 7.2. X ray diffraction|en.7.2. X ray diffraction]]  |  [[🏠 Home|Home]]  |  [[7.4 CBED simulation →|en.7.4 CBED simulation]]

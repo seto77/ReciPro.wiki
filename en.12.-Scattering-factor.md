@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.12. Scattering factor]]
+
+[[← 2. Symmetry information|en.11. Symmetry information]]  |  [[🏠 Home|Home]]  |  [[4. Rotation Geometry →|en.3. Rotation Geometry]]
+
 # Scattering Factor
 
 **Scattering Factor** lists the allowed crystal planes (reflections) of the selected crystal and calculates the **structure factor** and diffraction intensity of each. The radiation type (X-ray, electron, or neutron) can be switched, so the structure factors of the same crystal can be compared across diffraction techniques.
@@ -63,3 +69,7 @@ Each row corresponds to one reflection (or a group of symmetry-equivalent planes
 
 - [[Crystal database|en.1. Crystal database]] — defining the crystal whose structure factors are calculated.
 - [[Diffraction simulator|en.7. Diffraction simulator]] — simulating diffraction patterns using the structure factors.
+
+---
+
+[[← 2. Symmetry information|en.11. Symmetry information]]  |  [[🏠 Home|Home]]  |  [[4. Rotation Geometry →|en.3. Rotation Geometry]]

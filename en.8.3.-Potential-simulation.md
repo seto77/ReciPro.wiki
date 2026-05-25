@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.8.3. Potential simulation]]
+
+[[← 9.2. STEM simulation|en.8.2. STEM simulation]]  |  [[🏠 Home|Home]]  |  [[10. Spot ID v1 →|en.10. Spot ID]]
+
 # Potential Simulation
 
 Calculates and displays the 2D distribution of the crystal potential.
@@ -37,3 +43,7 @@ Calculates and displays the 2D distribution of the crystal potential.
 - [[8. HRTEM/STEM simulator|en.8. HRTEM/STEM simulator]]
 - [[8.1. HRTEM simulation|en.8.1. HRTEM simulation]]
 - [[8.2. STEM simulation|en.8.2. STEM simulation]]
+
+---
+
+[[← 9.2. STEM simulation|en.8.2. STEM simulation]]  |  [[🏠 Home|Home]]  |  [[10. Spot ID v1 →|en.10. Spot ID]]

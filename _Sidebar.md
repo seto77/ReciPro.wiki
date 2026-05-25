@@ -1,4 +1,6 @@
-**English**
+<details open>
+<summary><b>🌐 English</b></summary>
+
 * [[Home]]
 * [[0. Main window|en.0. Main window]]
   * [[0.1. Crystal orientation control|en.0.1. Crystal orientation control]]
@@ -29,10 +31,11 @@
   * [[Appendix A1. Coordinate System|en.Appendix A1. Coordinate System]]
   * [[Appendix A2. Detector Coordinate System|en.Appendix A2. Detector Coordinate System]]
 * [[Troubleshooting|en.Troubleshooting]]
+</details>
 
----
+<details>
+<summary><b>🌐 日本語</b></summary>
 
-**日本語**
 * [[ホーム|ja.Home]]
 * [[0. メインウィンドウ|ja.0. Main window]]
 * [[1. 結晶データベース|ja.1. Crystal database]]
@@ -62,3 +65,4 @@
   * [[Appendix A1. 座標系の定義|ja.Appendix A1. Coordinate System]]
   * [[Appendix A2. 検出器座標系|ja.Appendix A2. Detector Coordinate System]]
 * [[トラブルシューティング|ja.Troubleshooting]]
+</details>

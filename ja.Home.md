@@ -1,4 +1,8 @@
-🌐 [[English|Home]] &nbsp;|&nbsp; **日本語**
+<!-- nav -->
+
+🌐 [[English|Home]]  |  **日本語**
+
+[[0. メインウィンドウ →|ja.0. Main window]]
 
 ## 概要
 * ReciProは、MITライセンスで配布されている無料のソフトウェアです。様々な結晶学的計算や電子顕微鏡シミュレーション機能を提供します。
@@ -40,3 +44,7 @@
 
 ## ライセンス
 ReciProは [MITライセンス](https://github.com/seto77/ReciPro/blob/master/LICENSE.md) の下で配布されています。
+
+---
+
+[[0. メインウィンドウ →|ja.0. Main window]]

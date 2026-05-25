@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.12. Scattering factor]]  |  **日本語**
+
+[[← 2. 対称性情報|ja.11. Symmetry information]]  |  [[🏠 ホーム|ja.Home]]  |  [[4. 回転ジオメトリ →|ja.3. Rotation Geometry]]
+
 # 散乱因子 (Scattering Factor)
 
 **Scattering Factor** は、選択中の結晶について許される結晶面（反射）の一覧を作成し、それぞれの **構造因子** と回折強度を計算します。放射線の種類（X線・電子線・中性子線）を切り替えられるので、同じ結晶の構造因子を回折手法ごとに比較できます。
@@ -63,3 +69,7 @@
 
 - [[結晶データベース|ja.1. Crystal database]] — 構造因子の計算対象となる結晶の定義。
 - [[回折シミュレータ|ja.7. Diffraction simulator]] — 構造因子を用いた回折図形のシミュレーション。
+
+---
+
+[[← 2. 対称性情報|ja.11. Symmetry information]]  |  [[🏠 ホーム|ja.Home]]  |  [[4. 回転ジオメトリ →|ja.3. Rotation Geometry]]

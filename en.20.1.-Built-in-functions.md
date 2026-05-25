@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.20.1. Built in functions]]
+
+[[← 20. Macro|en.20. Macro]]  |  [[🏠 Home|Home]]  |  [[20.2. Examples →|en.20.2. Examples]]
+
 # Built-in Functions
 
 Complete reference of classes and functions available in ReciPro macros.
@@ -211,3 +217,7 @@ These three image-simulation classes share many members. To avoid repetition, th
 
 - [[20. Macro|en.20. Macro]]
 - [[20.2. Examples|en.20.2. Examples]]
+
+---
+
+[[← 20. Macro|en.20. Macro]]  |  [[🏠 Home|Home]]  |  [[20.2. Examples →|en.20.2. Examples]]

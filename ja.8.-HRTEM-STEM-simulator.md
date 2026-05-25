@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.8. HRTEM STEM simulator]]  |  **日本語**
+
+[[← 8. 電子飛程|ja.13. Electron trajectory]]  |  [[🏠 ホーム|ja.Home]]  |  [[9.1. HRTEMシミュレーション →|ja.8.1. HRTEM simulation]]
+
 # HRTEM / STEMシミュレータ
 
 **HRTEM/STEM シミュレータ** は、選択した結晶と方位に対するTEM格子縞像（HRTEM）・STEM像・投影ポテンシャルをシミュレーションします。**シミュレート** ボタンで実行します。
@@ -115,3 +121,7 @@ Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレン�
 より詳細な比較は PDF で参照できます: [Dr. Probe GUI (v.1.10) と ReciPro (v.4.854) のSTEMシミュレーション比較](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf)
 
 詳細は [[STEMシミュレーション|ja.8.2. STEM simulation]] を参照してください。
+
+---
+
+[[← 8. 電子飛程|ja.13. Electron trajectory]]  |  [[🏠 ホーム|ja.Home]]  |  [[9.1. HRTEMシミュレーション →|ja.8.1. HRTEM simulation]]

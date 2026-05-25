@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.0. Main window]]
+
+[[← Home|Home]]  |  [[🏠 Home|Home]]  |  [[0.1. Crystal orientation control →|en.0.1. Crystal orientation control]]
+
 # Main Window
 
 When ReciPro launches, the main window appears. From this window you select the crystal, control its rotation, and invoke various functions.
@@ -170,3 +176,7 @@ Edit lattice parameters, symmetry, and atoms. Drag & drop CIF/AMC files.
 | Powder Diffraction | Polycrystalline (powder) diffraction — enable via **Option ▸ Powder diffraction function** | - |
 
 > **Right-click a crystal** in the Crystal List for a context menu: *Rename*, *Export as CIF*, *Duplicate*, *Delete*.
+
+---
+
+[[← Home|Home]]  |  [[🏠 Home|Home]]  |  [[0.1. Crystal orientation control →|en.0.1. Crystal orientation control]]

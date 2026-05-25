@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.8.1. HRTEM simulation]]  |  **日本語**
+
+[[← 9. HRTEM/STEMシミュレータ|ja.8. HRTEM STEM simulator]]  |  [[🏠 ホーム|ja.Home]]  |  [[9.2. STEMシミュレーション →|ja.8.2. STEM simulation]]
+
 # HRTEM シミュレーション
 
 **HRTEM (High-Resolution Transmission Electron Microscopy)** シミュレーションは、高分解能TEM格子縞像を計算します。[[HRTEM/STEMシミュレータ|ja.8. HRTEM/STEM simulator]] のメインモードです。
@@ -118,3 +124,7 @@ HRTEM像は、試料を透過した電子波が対物レンズの収差の影響
 - [[HRTEM/STEMシミュレータ|ja.8. HRTEM/STEM simulator]]
 - [[STEMシミュレーション|ja.8.2. STEM simulation]]
 - [[ポテンシャルシミュレーション|ja.8.3. Potential simulation]]
+
+---
+
+[[← 9. HRTEM/STEMシミュレータ|ja.8. HRTEM STEM simulator]]  |  [[🏠 ホーム|ja.Home]]  |  [[9.2. STEMシミュレーション →|ja.8.2. STEM simulation]]

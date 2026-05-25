@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.Appendix A1. Coordinate System]]
+
+[[← How to use (videos)|en.Appendix A0. How to use]]  |  [[🏠 Home|Home]]  |  [[Appendix A2. Detector Coordinate System →|en.Appendix A2. Detector Coordinate System]]
+
 # Appendix A1. Coordinate System
 
 ## Definition of orientation
@@ -42,3 +48,7 @@ When all angles are zero, the rotation axes correspond to:
 - **Ψ** → Z-axis (3rd, lowest rotation)
 
 The three angles have a **hierarchy**: Φ is the highest rotation, followed by θ, then Ψ. The direction of a lower axis depends on the state of the upper rotations. When Φ = θ = Ψ = 15°, for example, the Φ axis still coincides with Z, but the θ and Ψ axes generally do not align with any of X, Y, or Z.
+
+---
+
+[[← How to use (videos)|en.Appendix A0. How to use]]  |  [[🏠 Home|Home]]  |  [[Appendix A2. Detector Coordinate System →|en.Appendix A2. Detector Coordinate System]]

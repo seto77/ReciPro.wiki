@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.1. Crystal database]]
+
+[[← 0.1. Crystal orientation control|en.0.1. Crystal orientation control]]  |  [[🏠 Home|Home]]  |  [[2. Symmetry information →|en.11. Symmetry information]]
+
 # Crystal Database
 
 The **Crystal Database** provides functions to search and import crystal structures from two sources, selectable with the **AMCSD** and **COD** check boxes:
@@ -38,3 +44,7 @@ Displays crystals matching search criteria. Select a crystal to transfer to Main
 ### Cell parameter search
 
 ![Cell parameter search](cap-en-auto/FormCrystalDatabase.panelSearch.searchCrystalControl.flowLayoutPanel1.groupBoxCellParameter.png)
+
+---
+
+[[← 0.1. Crystal orientation control|en.0.1. Crystal orientation control]]  |  [[🏠 Home|Home]]  |  [[2. Symmetry information →|en.11. Symmetry information]]

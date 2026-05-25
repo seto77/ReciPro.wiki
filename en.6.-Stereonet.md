@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.6. Stereonet]]
+
+[[← 5. Structure viewer|en.5. Structure viewer]]  |  [[🏠 Home|Home]]  |  [[7. Diffraction simulator →|en.7. Diffraction simulator]]
+
 # Stereonet
 
 **Stereonet** displays crystal plane and axis directions using stereographic projection.
@@ -60,3 +66,6 @@ Specify by zone axis or crystal plane indices.
 
 Set the wave source (X-ray / electron / neutron) and the wavelength or energy used for the projection.
 
+---
+
+[[← 5. Structure viewer|en.5. Structure viewer]]  |  [[🏠 Home|Home]]  |  [[7. Diffraction simulator →|en.7. Diffraction simulator]]

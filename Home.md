@@ -1,4 +1,8 @@
-🌐 **English** &nbsp;|&nbsp; [[日本語|ja.Home]]
+<!-- nav -->
+
+🌐 **English**  |  [[日本語|ja.Home]]
+
+[[0. Main window →|en.0. Main window]]
 
 ## Brief introduction
 * ReciPro is MIT-licensed free software that provides a variety of crystallographic calculations and electron microscopy simulations.
@@ -40,3 +44,7 @@
 
 ## License
 ReciPro is distributed under the [MIT License](https://github.com/seto77/ReciPro/blob/master/LICENSE.md).
+
+---
+
+[[0. Main window →|en.0. Main window]]

@@ -1,3 +1,9 @@
+<!-- nav -->
+
+🌐 [[English|en.8.2. STEM simulation]]  |  **日本語**
+
+[[← 9.1. HRTEMシミュレーション|ja.8.1. HRTEM simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[9.3. ポテンシャルシミュレーション →|ja.8.3. Potential simulation]]
+
 # STEM シミュレーション
 
 **STEM (Scanning Transmission Electron Microscopy)** シミュレーションは、走査透過電子顕微鏡像を計算します。
@@ -88,3 +94,7 @@ ReciProのSTEMシミュレーション結果は、広く使われている Dr. P
 - [[HRTEM/STEMシミュレータ|ja.8. HRTEM/STEM simulator]]
 - [[HRTEMシミュレーション|ja.8.1. HRTEM simulation]]
 - [[ポテンシャルシミュレーション|ja.8.3. Potential simulation]]
+
+---
+
+[[← 9.1. HRTEMシミュレーション|ja.8.1. HRTEM simulation]]  |  [[🏠 ホーム|ja.Home]]  |  [[9.3. ポテンシャルシミュレーション →|ja.8.3. Potential simulation]]
