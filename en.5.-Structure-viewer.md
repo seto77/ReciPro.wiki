@@ -31,6 +31,10 @@ The **Size (W×H)** box at the top right of the window sets the pixel size used 
 
 Save image, copy to clipboard (Ctrl+Shift+C), save movie (MP4).
 
+**Save movie** opens the Movie setting dialog below: set the rotation speed, recording duration, and direction (current projection, a direction index, or a lattice plane), the codec (H.264 / H.265) and encode speed, then press **OK** to generate an MP4 file.
+
+![Movie setting dialog](cap-en-auto/FormMovie.png)
+
 ### Tool menu
 
 

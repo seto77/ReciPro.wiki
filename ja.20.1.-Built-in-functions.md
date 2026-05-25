@@ -141,43 +141,87 @@ ReciProマクロで使用可能な組み込みクラスと関数の一覧です�
 
 ---
 
-## HRTEM クラス
+## HRTEM / STEM / Potential クラス
 
-HRTEMシミュレーションを操作します。
+この3つの画像シミュレーションクラスは多くのメンバーを共有します。重複を避けるため、下表ではプレースホルダを使います。
 
-| プロパティ/関数 | 説明 |
-|----------------|------|
-| `HRTEM.AccVol` | 加速電圧 (kV) |
-| `HRTEM.NumberOfDiffractedWaves` | ブロッホ波の数 |
-| `HRTEM.ImageWidth` / `ImageHeight` | 画像サイズ (pixel) |
-| `HRTEM.ImageResolution` | 解像度 (pm/pixel) |
-| `HRTEM.Beta` | 照射半角 (mrad) |
-| `HRTEM.ApertureSemiangle` | 対物絞り (mrad) |
-| `HRTEM.ApertureShiftX` / `ApertureShiftY` | 絞りシフト (mrad) |
-| `HRTEM.OpenAperture` | 絞りの開放 |
-| `HRTEM.Mode_LinearImage()` | 準コヒーレントモデル |
-| `HRTEM.Mode_TCC()` | TCCモデル |
+- **`#`** — **HRTEM**・**STEM**・**Potential** に共通。`#` を `HRTEM` / `STEM` / `Potential` に置き換えて使います（例: `STEM.Simulate()`、`Potential.AccVol`）。
+- **`$`** — **HRTEM** と **STEM** にのみ共通。`$` を `HRTEM` または `STEM` に置き換えます。
+- クラス名を明示したメンバー（`STEM.…` / `HRTEM.…`）はそのクラス専用です。**Potential** クラスは固有メンバーを持たず、`#` のメンバーのみを使います。
 
----
+### ウィンドウ制御
 
-## STEM クラス
+| 関数 | 説明 |
+|------|------|
+| `#.Open()` | 画像シミュレータウィンドウを開く |
+| `#.Close()` | 画像シミュレータウィンドウを閉じる |
+| `#.Simulate()` | 現在の設定でシミュレーションを実行 |
 
-STEMシミュレーションを操作します。
+### 顕微鏡・光学条件
 
 | プロパティ/関数 | 説明 |
 |----------------|------|
-| `STEM.AccVol` | 加速電圧 (kV) |
-| `STEM.NumberOfDiffractedWaves` | ブロッホ波の数 |
-| `STEM.ImageWidth` / `ImageHeight` | 画像サイズ (pixel) |
-| `STEM.ImageResolution` | 解像度 (pm/pixel) |
-| `STEM.ConvergenceAngle` | 収束角 (mrad) |
-| `STEM.DetectorInnerAngle` / `DetectorOuterAngle` | 検出器角度範囲 (mrad) |
-| `STEM.EffectiveSourceSize` | 有効光源サイズ (pm) |
-| `STEM.AngularResolution` | 角度分解能 (mrad) |
-| `STEM.SliceThickness` | スライス厚さ (nm) |
-| `STEM.DisplayBoth()` | 弾性+TDS表示 |
+| `#.AccVol` | 加速電圧 (kV) |
+| `$.Thickness` | 試料厚さ (nm) |
+| `$.Defocus` | デフォーカス (nm) |
+| `$.Cs` | 球面収差 Cs (mm) |
+| `$.Cc` | 色収差 Cc (mm) |
+| `$.DeltaV` | エネルギー幅 ΔV、FWHM (eV) |
+| `$.Scherzer` | シェルツァーデフォーカス (nm、取得のみ) |
+| `STEM.ConvergenceAngle` | 収束半角 (mrad) |
+| `STEM.DetectorInnerAngle` / `STEM.DetectorOuterAngle` | 環状検出器の内/外半角 (mrad) |
+| `STEM.EffectiveSourceSize` | 実効光源サイズ、FWHM (pm) |
+| `HRTEM.Beta` | 照射半角 β (ラジアン) |
+| `HRTEM.ApertureSemiangle` | 対物絞り半角 (ラジアン) |
+| `HRTEM.ApertureShiftX` / `HRTEM.ApertureShiftY` | 対物絞りシフト (ラジアン) |
+| `HRTEM.OpenAperture` | 対物絞りの開放 (true/false) |
+
+### シミュレーション設定
+
+| プロパティ/関数 | 説明 |
+|----------------|------|
+| `#.NumberOfDiffractedWaves` | 計算に取り入れる回折波(ブロッホ波)の最大数 |
+| `#.ImageWidth` / `#.ImageHeight` | 画像サイズ (pixel) |
+| `#.ImageSize(width, height)` | 画像サイズを設定 (pixel) |
+| `#.ImageResolution` | 画像解像度 (nm/pixel) |
+| `STEM.AngularResolution` | 収束ビームの角度分解能 (mrad) |
+| `STEM.SliceThickness` | TDS計算用のスライス厚さ (nm) |
+| `HRTEM.Mode_LinearImage()` | 線形像（準コヒーレント）モデルを使用 |
+| `HRTEM.Mode_TCC()` | TCC（透過相互係数）モデルを使用 |
+
+### 単一/シリーズ画像モード
+
+| プロパティ/関数 | 説明 |
+|----------------|------|
+| `$.SingleImageMode()` | 単一画像モードに切替 |
+| `$.SerialImageMode(withThickness, withDefocus)` | シリーズ画像モードに切替 |
+| `$.SerialImageThicknessStart` / `Step` / `Num` | シリーズ厚さ: 開始 (nm) / ステップ (nm) / 枚数 |
+| `$.SerialImageDefocusStart` / `Step` / `Num` | シリーズデフォーカス: 開始 (nm) / ステップ (nm) / 枚数 |
+
+### 画像プロパティ
+
+| プロパティ/関数 | 説明 |
+|----------------|------|
+| `#.UnitCellVisible` | 単位格子の表示 (true/false) |
+| `#.LabelVisible` | 画像ラベルの表示 (true/false) |
+| `#.LabelSize` | ラベルのフォントサイズ |
+| `#.ScaleBarVisible` | スケールバーの表示 (true/false) |
+| `#.ScaleBarLength` | スケールバーの長さ (nm) |
+| `#.GaussianBlurEnabled` | ガウシアンぼかしの適用 (true/false) |
+| `#.GaussianBlurFWHM` | ガウシアンぼかしの FWHM (pm) |
+| `STEM.DisplayBoth()` | 弾性 + TDS を表示 |
 | `STEM.DisplayElastic()` | 弾性のみ表示 |
-| `STEM.DisplayTDS()` | TDSのみ表示 |
+| `STEM.DisplayTDS()` | TDS（非弾性）のみ表示 |
+
+### 画像の保存
+
+| プロパティ/関数 | 説明 |
+|----------------|------|
+| `#.SaveImageAsPng(filename)` | PNG形式で保存（filename 省略時はダイアログ） |
+| `#.SaveImageAsTif(filename)` | TIFF形式で保存（filename 省略時はダイアログ） |
+| `#.SaveImageAsEmf(filename)` | EMFメタファイルで保存（filename 省略時はダイアログ） |
+| `#.SaveIndividually` | シリーズモード時に各画像を個別保存 (true/false) |
+| `#.OverprintSymbols` | 保存画像に単位格子・ラベル・スケールバーを焼き込む (true/false) |
 
 ---
 

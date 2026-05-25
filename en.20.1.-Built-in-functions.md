@@ -115,39 +115,87 @@ Complete reference of classes and functions available in ReciPro macros.
 
 ---
 
-## HRTEM class
+## HRTEM / STEM / Potential classes
+
+These three image-simulation classes share many members. To avoid repetition, the tables below use placeholders:
+
+- **`#`** — common to **HRTEM**, **STEM** and **Potential**. Replace `#` with `HRTEM`, `STEM`, or `Potential` (e.g. `STEM.Simulate()`, `Potential.AccVol`).
+- **`$`** — common to **HRTEM** and **STEM** only. Replace `$` with `HRTEM` or `STEM`.
+- Members written with an explicit class name (`STEM.…` / `HRTEM.…`) belong to that class only. The **Potential** class adds no members of its own; it uses only the `#` members.
+
+### Window control
+
+| Function | Description |
+|----------|-------------|
+| `#.Open()` | Open the Image Simulator window |
+| `#.Close()` | Close the Image Simulator window |
+| `#.Simulate()` | Run the simulation with the current settings |
+
+### Microscope / optics
 
 | Property / Function | Description |
 |---------------------|-------------|
-| `AccVol` | Accelerating voltage (kV) |
-| `NumberOfDiffractedWaves` | Number of Bloch waves |
-| `ImageWidth` / `ImageHeight` | Image size (pixels) |
-| `ImageResolution` | Resolution (pm/pixel) |
-| `Beta` | Illumination semiangle (mrad) |
-| `ApertureSemiangle` | Objective aperture (mrad) |
-| `ApertureShiftX` / `ApertureShiftY` | Aperture shift (mrad) |
-| `OpenAperture` | Aperture open state |
-| `Mode_LinearImage()` | Quasi-coherent model |
-| `Mode_TCC()` | TCC model |
+| `#.AccVol` | Accelerating voltage (kV) |
+| `$.Thickness` | Specimen thickness (nm) |
+| `$.Defocus` | Defocus (nm) |
+| `$.Cs` | Spherical aberration Cs (mm) |
+| `$.Cc` | Chromatic aberration Cc (mm) |
+| `$.DeltaV` | Energy spread ΔV, FWHM (eV) |
+| `$.Scherzer` | Scherzer defocus (nm, get only) |
+| `STEM.ConvergenceAngle` | Convergence semi-angle (mrad) |
+| `STEM.DetectorInnerAngle` / `STEM.DetectorOuterAngle` | Annular detector inner/outer semi-angle (mrad) |
+| `STEM.EffectiveSourceSize` | Effective source size, FWHM (pm) |
+| `HRTEM.Beta` | Illumination semi-angle β (radians) |
+| `HRTEM.ApertureSemiangle` | Objective-aperture semi-angle (radians) |
+| `HRTEM.ApertureShiftX` / `HRTEM.ApertureShiftY` | Objective-aperture shift (radians) |
+| `HRTEM.OpenAperture` | Objective aperture open (true/false) |
 
----
-
-## STEM class
+### Simulation properties
 
 | Property / Function | Description |
 |---------------------|-------------|
-| `AccVol` | Accelerating voltage (kV) |
-| `NumberOfDiffractedWaves` | Number of Bloch waves |
-| `ImageWidth` / `ImageHeight` | Image size (pixels) |
-| `ImageResolution` | Resolution (pm/pixel) |
-| `ConvergenceAngle` | Convergence semiangle (mrad) |
-| `DetectorInnerAngle` / `DetectorOuterAngle` | Annular detector range (mrad) |
-| `EffectiveSourceSize` | Source size FWHM (pm) |
-| `AngularResolution` | Angular step (mrad) |
-| `SliceThickness` | Slice thickness for TDS (nm) |
-| `DisplayBoth()` | Show elastic + TDS |
-| `DisplayElastic()` | Show elastic only |
-| `DisplayTDS()` | Show TDS only |
+| `#.NumberOfDiffractedWaves` | Max number of diffracted (Bloch) waves |
+| `#.ImageWidth` / `#.ImageHeight` | Image size (pixels) |
+| `#.ImageSize(width, height)` | Set the image size (pixels) |
+| `#.ImageResolution` | Image resolution (nm/pixel) |
+| `STEM.AngularResolution` | Angular resolution of the convergent beam (mrad) |
+| `STEM.SliceThickness` | Slice thickness for TDS calculation (nm) |
+| `HRTEM.Mode_LinearImage()` | Use the linear-image (quasi-coherent) model |
+| `HRTEM.Mode_TCC()` | Use the TCC (transmission cross coefficient) model |
+
+### Single / serial image mode
+
+| Property / Function | Description |
+|---------------------|-------------|
+| `$.SingleImageMode()` | Switch to single-image mode |
+| `$.SerialImageMode(withThickness, withDefocus)` | Switch to serial-image mode |
+| `$.SerialImageThicknessStart` / `Step` / `Num` | Serial thickness: start (nm) / step (nm) / count |
+| `$.SerialImageDefocusStart` / `Step` / `Num` | Serial defocus: start (nm) / step (nm) / count |
+
+### Image properties
+
+| Property / Function | Description |
+|---------------------|-------------|
+| `#.UnitCellVisible` | Show the unit cell (true/false) |
+| `#.LabelVisible` | Show the image label (true/false) |
+| `#.LabelSize` | Label font size |
+| `#.ScaleBarVisible` | Show the scale bar (true/false) |
+| `#.ScaleBarLength` | Scale-bar length (nm) |
+| `#.GaussianBlurEnabled` | Apply Gaussian blur (true/false) |
+| `#.GaussianBlurFWHM` | Gaussian-blur FWHM (pm) |
+| `STEM.DisplayBoth()` | Show both elastic and TDS components |
+| `STEM.DisplayElastic()` | Show the elastic component only |
+| `STEM.DisplayTDS()` | Show the TDS (inelastic) component only |
+
+### Save image
+
+| Property / Function | Description |
+|---------------------|-------------|
+| `#.SaveImageAsPng(filename)` | Save as PNG (dialog if filename omitted) |
+| `#.SaveImageAsTif(filename)` | Save as TIFF (dialog if filename omitted) |
+| `#.SaveImageAsEmf(filename)` | Save as EMF metafile (dialog if filename omitted) |
+| `#.SaveIndividually` | In serial mode, save each image separately (true/false) |
+| `#.OverprintSymbols` | Overprint unit cell / labels / scale bar on saved images (true/false) |
 
 ---
 
