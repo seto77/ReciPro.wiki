@@ -1,6 +1,6 @@
 # HRTEM / STEM Simulator
 
-**HRTEM simulation** simulates TEM lattice fringe images. Click **Simulate image** to run.
+The **HRTEM/STEM Simulator** simulates TEM lattice-fringe (HRTEM) images, STEM images, and projected potentials. Click **Simulate** to run.
 
 ![HRTEM/STEM Simulator](cap-en-auto/FormImageSimulator.png)
 
@@ -111,5 +111,6 @@ Computation depends on: convergence angle, Bloch wave count, angular resolution.
 
 > Set temperature factors non-zero for TDS (B = 0.5 A^2 if unsure). HAADF intensity ~ Z^2.
 
-[Comparison: Dr. Probe vs ReciPro](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf)
-![STEM comparison](https://user-images.githubusercontent.com/44538886/225209007-2c39080d-d402-4d39-8178-836bd5abee67.png)
+![STEM simulation comparison: Dr. Probe vs ReciPro](cap-en-manual/STEM_DrProbe_comparison.png)
+
+A more detailed report is available as a PDF: [Comparison of STEM simulations by Dr. Probe GUI (v1.10) and ReciPro (v4.854)](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf). See [[8.2. STEM simulation|en.8.2. STEM simulation]] for details.

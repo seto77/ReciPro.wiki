@@ -1,6 +1,6 @@
 # HRTEM / STEMシミュレータ
 
-**HRTEM simulation** は、選択した結晶と方位に対するTEM格子縞像をシミュレーションします。**Simulate image** ボタンで実行します。
+**HRTEM/STEM シミュレータ** は、選択した結晶と方位に対するTEM格子縞像（HRTEM）・STEM像・投影ポテンシャルをシミュレーションします。**シミュレート** ボタンで実行します。
 
 ![HRTEM/STEMシミュレータ](cap-ja-auto/FormImageSimulator.png)
 
@@ -18,7 +18,7 @@
 
 ![画像モード](cap-ja-auto/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxImageMode.png)
 
-**HRTEM**、**Potential**、**STEM** モードから選択。
+**HRTEM**、**ポテンシャル**、**STEM** モードから選択。
 
 ![試料特性](cap-ja-auto/FormImageSimulator.splitContainer1.flowLayoutPanelModeSelection.groupBoxSampleProperty.png)
 
@@ -30,8 +30,8 @@
 
 ![TEM条件](cap-ja-auto/FormImageSimulator.splitContainer1.groupBoxOpticalProperty.groupBoxTEMConditions.png)
 
-- **Acc. Vol.**: 加速電圧。相対論補正波長が右に表示。
-- **Defocus**: デフォーカス値。シェルツァーデフォーカスが下に表示。
+- **加速電圧 (kV)**: 加速電圧。相対論補正波長が右に表示。
+- **デフォーカス Δf**: デフォーカス値。シェルツァーデフォーカスが下に表示。
 
 ### HRTEM固有パラメータ
 
@@ -110,5 +110,8 @@ Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレン�
 
 > **重要**: 非弾性散乱強度の計算には、原子の温度因子をゼロ以外に設定する必要があります。不明な場合は B = 0.5 Å² に設定してください。
 
-[Dr. Probe GUI (v.1.10) と ReciPro (v.4.854) のSTEMシミュレーション比較](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf)
-![STEM comparison](https://user-images.githubusercontent.com/44538886/225209007-2c39080d-d402-4d39-8178-836bd5abee67.png)
+![STEMシミュレーション比較: Dr. Probe vs ReciPro](cap-ja-manual/STEM_DrProbe_comparison.png)
+
+より詳細な比較は PDF で参照できます: [Dr. Probe GUI (v.1.10) と ReciPro (v.4.854) のSTEMシミュレーション比較](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf)
+
+詳細は [[STEMシミュレーション|ja.8.2. STEM simulation]] を参照してください。

@@ -8,11 +8,11 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 | 領域 | 位置 | 説明 |
 |------|------|------|
-| **File menu** | 最上部 | ファイル操作、オプション、ヘルプ |
-| **Rotation control** | 左部 | 結晶方位の表示・設定 |
-| **Crystal List** | 中央上部 | 結晶の選択・管理 |
-| **Crystal Information** | 中央下部 | 格子定数・対称性・原子位置の編集 |
-| **Functions** | 右部 | シミュレーション・解析ウィンドウの起動 |
+| **メニューバー** | 最上部 | ファイル操作、オプション、ヘルプ |
+| **回転コントロール** | 左部 | 結晶方位の表示・設定 |
+| **結晶リスト** | 中央上部 | 結晶の選択・管理 |
+| **結晶情報** | 中央下部 | 格子定数・対称性・原子位置の編集 |
+| **機能** | 右部 | シミュレーション・解析ウィンドウの起動 |
 
 ---
 
@@ -113,7 +113,7 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ![回転ボタン](cap-ja-auto/FormMain.toolStripContainer1.panel1.groupBoxArrows.png)
 
-矢印方向に角度**Step**分だけ回転します。**Animation**をチェックすると連続回転します。
+矢印方向に角度**ステップ**分だけ回転します。**アニメーション**をチェックすると連続回転します。
 
 ### 軸・面投影
 
@@ -121,9 +121,9 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 指定した晶帯軸や結晶面の方向に結晶方位を設定します。
 
-- **固定**: チェックすると、指定した軸・面が空間的に固定された状態で回転
-- **晶帯軸**: 指定した晶帯軸 [*uvw*] をスクリーン垂直方向に設定。垂直なPlaneが設定されていれば、その方向が画面上向きに
-- **結晶面**: 指定した結晶面 (*hkl*) の法線をスクリーン垂直方向に設定。垂直なAxisが設定されていれば、その方向が画面上向きに
+- **固定**: チェックすると、指定した軸・面が空間的に固定された状態で回転します。
+- **軸方向**: 指定した晶帯軸 [*uvw*] をスクリーン垂直方向に設定します。**面方向**も設定されていれば、その方向が画面上向きになります。
+- **面方向**: 指定した結晶面 (*hkl*) の法線をスクリーン垂直方向に設定します。**軸方向**も設定されていれば、その方向が画面上向きになります。
 
 ---
 
@@ -131,7 +131,7 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 ![結晶リスト](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalList.png)
 
-読み込まれた結晶を表示（初期状態で約80結晶）。結晶を選択すると **Crystal Information** に詳細が表示され、計算対象に設定されます。
+読み込まれた結晶を表示（初期状態で約80結晶）。結晶を選択すると **結晶情報** に詳細が表示され、計算対象に設定されます。
 
 ![結晶編集ボタン](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.flowLayoutPanelCrystalEdit.png)
 
@@ -150,29 +150,29 @@ ReciProを起動すると、メインウィンドウが表示されます。こ�
 
 格子定数・対称性・原子位置を設定・表示します。CIFファイルやAMCファイルをこの領域にドラッグ＆ドロップして結晶を読み込むこともできます。
 
-> **重要**: 変更を加えた場合は必ず**Add**または**Replace**ボタンを押してください。押さないと、別の結晶を選択した際に変更内容が失われます。
+> **重要**: 変更を加えた場合は必ず**リストへ追加**または**選択結晶と入れ替え**ボタンを押してください。押さないと、別の結晶を選択した際に変更内容が失われます。
 
 ![結晶コントロール](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.png)
 
-### Basic Info タブ
+### 格子/対称性 タブ
 
-![Basic Info](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageBasicInfo.png)
+![格子/対称性](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageBasicInfo.png)
 
-### Atom タブ
+### 原子情報 タブ
 
-![Atom](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageAtom.png)
+![原子情報](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageAtom.png)
 
-### Reference タブ
+### 引用文献 タブ
 
-![Reference](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageReference.png)
+![引用文献](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageReference.png)
 
-### EOS タブ
+### 状態方程式 タブ
 
-![EOS](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageEOS.png)
+![状態方程式](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageEOS.png)
 
-### Elasticity タブ
+### 弾性定数 タブ
 
-![Elasticity](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageElasticity.png)
+![弾性定数](cap-ja-auto/FormMain.toolStripContainer1.splitContainer.groupBoxCrystalInformation.crystalControl.tabControl.tabPageElasticity.png)
 
 ---
 
