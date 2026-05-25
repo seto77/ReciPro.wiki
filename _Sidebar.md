@@ -1,68 +1,11 @@
-<details open>
-<summary><b>🌐 English</b></summary>
+**📖 Manual moved to GitHub Pages**
 
-* [[Home]]
-* [[0. Main window|en.0. Main window]]
-  * [[0.1. Crystal orientation control|en.0.1. Crystal orientation control]]
-* [[1. Crystal database|en.1. Crystal database]]
-* [[2. Symmetry information|en.11. Symmetry information]]
-* [[3. Scattering factor|en.12. Scattering factor]]
-* [[4. Rotation Geometry|en.3. Rotation Geometry]]
-* [[5. Structure viewer|en.5. Structure viewer]]
-* [[6. Stereonet|en.6. Stereonet]]
-* [[7. Diffraction simulator|en.7. Diffraction simulator]]
-  * [[7.1. SAED simulation|en.7.1. SAED simulation]]
-  * [[7.2. X ray diffraction|en.7.2. X ray diffraction]]
-  * [[7.3. PED Simulation|en.7.3. PED Simulation]]
-  * [[7.4 CBED simulation|en.7.4 CBED simulation]]
-* [[8. Electron trajectory|en.13. Electron trajectory]]
-* [[9. HRTEM/STEM simulator|en.8. HRTEM/STEM simulator]]
-  * [[9.1. HRTEM simulation|en.8.1. HRTEM simulation]]
-  * [[9.2. STEM simulation|en.8.2. STEM simulation]]
-  * [[9.3. Potential simulation|en.8.3. Potential simulation]]
-* [[10. Spot ID v1|en.10. Spot ID]]
-* [[11. Spot ID v2|en.10.1 Spot ID v2]]
-* [[12. EBSD simulation|en.14. EBSD simulation]]
-* [[20. Macro|en.20. Macro]]
-  * [[20.1. Built-in functions|en.20.1. Built-in functions]]
-  * [[20.2. Examples|en.20.2. Examples]]
-* Appendix
-  * [[How to use (videos)|en.Appendix A0. How to use]]
-  * [[Appendix A1. Coordinate System|en.Appendix A1. Coordinate System]]
-  * [[Appendix A2. Detector Coordinate System|en.Appendix A2. Detector Coordinate System]]
-* [[Troubleshooting|en.Troubleshooting]]
-</details>
+* [English](https://seto77.github.io/ReciPro/)
+* [日本語](https://seto77.github.io/ReciPro/ja/)
 
-<details>
-<summary><b>🌐 日本語</b></summary>
+---
 
-* [[ホーム|ja.Home]]
-* [[0. メインウィンドウ|ja.0. Main window]]
-* [[1. 結晶データベース|ja.1. Crystal database]]
-* [[2. 対称性情報|ja.11. Symmetry information]]
-* [[3. 散乱因子|ja.12. Scattering factor]]
-* [[4. 回転ジオメトリ|ja.3. Rotation Geometry]]
-* [[5. Structure Viewer|ja.5. Structure viewer]]
-* [[6. ステレオネット|ja.6. Stereonet]]
-* [[7. 回折シミュレータ|ja.7. Diffraction simulator]]
-  * [[7.1. SAEDシミュレーション|ja.7.1. SAED simulation]]
-  * [[7.2. X線回折シミュレーション|ja.7.2. X ray diffraction]]
-  * [[7.3. PEDシミュレーション|ja.7.3. PED Simulation]]
-  * [[7.4 CBEDシミュレーション|ja.7.4 CBED simulation]]
-* [[8. 電子飛程|ja.13. Electron trajectory]]
-* [[9. HRTEM/STEMシミュレータ|ja.8. HRTEM/STEM simulator]]
-  * [[9.1. HRTEMシミュレーション|ja.8.1. HRTEM simulation]]
-  * [[9.2. STEMシミュレーション|ja.8.2. STEM simulation]]
-  * [[9.3. ポテンシャルシミュレーション|ja.8.3. Potential simulation]]
-* [[10. Spot ID v1|ja.10. Spot ID]]
-* [[11. Spot ID v2|ja.10.1 Spot ID v2]]
-* [[12. EBSDシミュレーション|ja.14. EBSD simulation]]
-* [[20. マクロ|ja.20. Macro]]
-  * [[20.1. 組み込み関数一覧|ja.20.1. Built-in functions]]
-  * [[20.2. マクロの使用例|ja.20.2. Examples]]
-* 付録
-  * [[How to use（動画）|ja.Appendix A0. How to use]]
-  * [[Appendix A1. 座標系の定義|ja.Appendix A1. Coordinate System]]
-  * [[Appendix A2. 検出器座標系|ja.Appendix A2. Detector Coordinate System]]
-* [[トラブルシューティング|ja.Troubleshooting]]
-</details>
+**📖 マニュアルは GitHub Pages へ移転**
+
+* [English](https://seto77.github.io/ReciPro/)
+* [日本語](https://seto77.github.io/ReciPro/ja/)
