@@ -77,7 +77,7 @@ STEMシミュレーションは計算コストが高いため、以下のパラ�
 
 ReciProのSTEMシミュレーション結果は、広く使われている Dr. Probe GUI (v.1.10) と良好に一致することが確認されています。下図は、BF・ABF・LAADF・HAADF 検出器について厚さシリーズ（2.96～60.05 nm）で両者を比較したものです（左: 収差なし、右: Cs = 0.2 mm, デフォーカス = −25.9 nm）。すべての検出器・厚さで両者はよく一致します。
 
-![STEM シミュレーション比較: Dr. Probe vs ReciPro](cap-ja-manual/STEM_DrProbe_comparison.png)
+![STEM シミュレーション比較: Dr. Probe vs ReciPro](references/STEM_DrProbe_comparison.png)
 
 より詳細な比較は PDF で参照できます: [Comparison of STEM simulations by Dr. Probe GUI (v.1.10) and ReciPro (v.4.854)](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf)
 

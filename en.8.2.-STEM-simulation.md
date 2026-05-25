@@ -60,7 +60,7 @@ A convergent electron beam is scanned across the specimen. Transmitted and scatt
 
 ReciPro's STEM simulations have been confirmed to agree closely with the widely used Dr. Probe GUI (v1.10). The figure below compares the two for BF, ABF, LAADF and HAADF detectors over a thickness series (2.96–60.05 nm), both aberration-free (left) and with Cs = 0.2 mm, defocus = −25.9 nm (right). The two codes agree across all detector types and thicknesses.
 
-![STEM simulation comparison: Dr. Probe vs ReciPro](cap-en-manual/STEM_DrProbe_comparison.png)
+![STEM simulation comparison: Dr. Probe vs ReciPro](references/STEM_DrProbe_comparison.png)
 
 A more detailed report is available as a PDF: [Comparison of STEM simulations by Dr. Probe GUI (v1.10) and ReciPro (v4.854)](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf).
 

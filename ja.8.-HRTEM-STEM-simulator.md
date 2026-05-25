@@ -110,7 +110,7 @@ Cs, Cc, beta, delta-E。レンズ関数（PCTF、空間・時間コヒーレン�
 
 > **重要**: 非弾性散乱強度の計算には、原子の温度因子をゼロ以外に設定する必要があります。不明な場合は B = 0.5 Å² に設定してください。
 
-![STEMシミュレーション比較: Dr. Probe vs ReciPro](cap-ja-manual/STEM_DrProbe_comparison.png)
+![STEMシミュレーション比較: Dr. Probe vs ReciPro](references/STEM_DrProbe_comparison.png)
 
 より詳細な比較は PDF で参照できます: [Dr. Probe GUI (v.1.10) と ReciPro (v.4.854) のSTEMシミュレーション比較](https://github.com/seto77/ReciPro/files/10976084/ComparisonSTEMsimulations.pdf)
 
